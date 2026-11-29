@@ -70,5 +70,41 @@
     "job_url": "https://weworkremotely.com/remote-jobs/ritual-software-engineer-intern",
     "detected_at": "2026-11-25T16:27:26.434Z",
     "status": "new"
+  },
+  {
+    "id": "alert_9a6d19c5283962fe",
+    "company": "Pinterest",
+    "careers_url": "https://weworkremotely.com/remote-jobs/pinterest-solutions-engineer-intern-2027-usa",
+    "matching_text": "Remote Solutions Engineer Intern 2027 (USA) at Pinterest Global Payroll Find Jobs Top 100 Remote Companies Top Trending Remote Jobs New!",
+    "job_url": "https://weworkremotely.com/remote-jobs/pinterest-solutions-engineer-intern-2027-usa",
+    "detected_at": "2026-11-29T14:44:51.949Z",
+    "status": "new"
+  },
+  {
+    "id": "alert_d9e3df4ddf98fd15",
+    "company": "Chapel Hill Denham",
+    "careers_url": "https://chapelhilldenham.com/careers",
+    "matching_text": "New early-careers job link posted: https://chapelhilldenham.com/careers/internships/",
+    "job_url": "https://chapelhilldenham.com/careers/internships/",
+    "detected_at": "2026-11-29T14:44:52.407Z",
+    "status": "new"
+  },
+  {
+    "id": "alert_5c2663f8f2b8bc37",
+    "company": "Chapel Hill Denham",
+    "careers_url": "https://chapelhilldenham.com/careers",
+    "matching_text": "New early-careers job link posted: /careers/internships/",
+    "job_url": "https://chapelhilldenham.com/careers/internships/",
+    "detected_at": "2026-11-29T14:44:52.407Z",
+    "status": "new"
+  },
+  {
+    "id": "alert_de6072a51e1d781b",
+    "company": "Chapel Hill Denham",
+    "careers_url": "https://chapelhilldenham.com/careers",
+    "matching_text": "New early-careers job link posted: /careers-at-chapel-hill-denham/internships/",
+    "job_url": "https://chapelhilldenham.com/careers-at-chapel-hill-denham/internships/",
+    "detected_at": "2026-11-29T14:44:52.407Z",
+    "status": "new"
   }
 ]

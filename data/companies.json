@@ -152,8 +152,8 @@
     ],
     "notes": "Investment and wealth platform with top-tier UI design culture. Has an active campus ambassador and summer engineering internship program.",
     "status": "verified",
-    "watching_status": "watching",
-    "http_status": 200,
+    "watching_status": "unverified",
+    "http_status": 405,
     "last_change_seen": "2026-11-22 (Page modified)",
     "alert_count": 1
   },
@@ -200,7 +200,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-11-28 (Page modified)",
+    "last_change_seen": "2026-11-29 (Page modified)",
     "alert_count": 0
   },
   {
@@ -334,8 +334,8 @@
     ],
     "notes": "Fintech payment subsidiary of Guaranty Trust Holding Company (GTCO). Modern cloud-native payment infrastructure in Victoria Island, Lagos.",
     "status": "verified",
-    "watching_status": "watching",
-    "http_status": 200,
+    "watching_status": "manual check",
+    "http_status": 403,
     "last_change_seen": "Initial snapshot captured",
     "alert_count": 0
   },
@@ -675,7 +675,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-11-28 (Page modified)",
+    "last_change_seen": "2026-11-29 (Page modified)",
     "alert_count": 0
   },
   {
@@ -877,7 +877,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-11-28 (Page modified)",
+    "last_change_seen": "2026-11-29 (Page modified)",
     "alert_count": 0
   },
   {
@@ -968,7 +968,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-11-27 (Page modified)",
+    "last_change_seen": "2026-11-29 (Page modified)",
     "alert_count": 0
   },
   {
@@ -1082,7 +1082,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-11-27 (Page modified)",
+    "last_change_seen": "2026-11-29 (Page modified)",
     "alert_count": 0
   },
   {
@@ -1216,8 +1216,8 @@
     ],
     "notes": "Nigeria's largest telecommunications enterprise with headquarters in Ikoyi, Lagos. Runs formal graduate and student SIWES programs across digital, MoMo fintech, and cloud engineering.",
     "status": "verified",
-    "watching_status": "unverified",
-    "http_status": "timeout",
+    "watching_status": "watching",
+    "http_status": 200,
     "last_change_seen": "Initial snapshot captured",
     "alert_count": 0
   },
@@ -1398,7 +1398,7 @@
     "notes": "Pioneer fiber-optic internet broadband company based in Victoria Island, Lagos. Hires student software engineering trainees.",
     "status": "unverified",
     "watching_status": "unverified",
-    "http_status": "timeout",
+    "http_status": 404,
     "last_change_seen": "Unreachable / connection error"
   },
   {
@@ -1670,7 +1670,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-11-28 (Page modified)",
+    "last_change_seen": "2026-11-29 (Page modified)",
     "alert_count": 0
   },
   {
@@ -1849,8 +1849,8 @@
     ],
     "notes": "Last-mile on-demand logistics and delivery tech platform in Ilupeju, Lagos. Develops geolocation and dispatch software.",
     "status": "unverified",
-    "watching_status": "watching",
-    "http_status": 200,
+    "watching_status": "unverified",
+    "http_status": "network_error",
     "last_change_seen": "2026-11-13 (Page modified)",
     "alert_count": 0
   },
@@ -2773,7 +2773,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-11-28 (Page modified)",
+    "last_change_seen": "2026-11-29 (Page modified)",
     "alert_count": 0
   },
   {
@@ -3833,7 +3833,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-11-28 (Page modified)",
+    "last_change_seen": "2026-11-29 (Page modified)",
     "alert_count": 0
   },
   {
@@ -3923,8 +3923,8 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-11-28 (Page modified)",
-    "alert_count": 0
+    "last_change_seen": "2026-11-29 (Page modified)",
+    "alert_count": 3
   },
   {
     "id": "comp_9472a55d088a480d",
@@ -4033,8 +4033,8 @@
       }
     ],
     "status": "possible",
-    "watching_status": "watching",
-    "http_status": 200,
+    "watching_status": "unverified",
+    "http_status": 419,
     "last_change_seen": "2026-11-28 (Page modified)",
     "alert_count": 0
   },
@@ -4058,7 +4058,30 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-11-28 (Page modified)",
+    "last_change_seen": "2026-11-29 (Page modified)",
+    "alert_count": 1
+  },
+  {
+    "id": "comp_78dfd4d79bda7ef8",
+    "name": "Pinterest",
+    "careers_url": "https://weworkremotely.com/remote-jobs/pinterest-solutions-engineer-intern-2027-usa",
+    "city": "Anywhere in the World",
+    "region": "Anywhere in the World",
+    "takes_interns": true,
+    "evidence_url": "https://weworkremotely.com/remote-jobs/pinterest-solutions-engineer-intern-2027-usa",
+    "notes": "Lists active verified role: Solutions Engineer Intern 2027 (USA)",
+    "contacts": [
+      {
+        "name": "Pinterest Technical Talent Lead",
+        "role": "Engineering Recruiter",
+        "email": null,
+        "source_url": "https://weworkremotely.com/remote-jobs/pinterest-solutions-engineer-intern-2027-usa"
+      }
+    ],
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Initial snapshot captured",
     "alert_count": 1
   }
 ]
