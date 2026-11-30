@@ -152,8 +152,8 @@
     ],
     "notes": "Investment and wealth platform with top-tier UI design culture. Has an active campus ambassador and summer engineering internship program.",
     "status": "verified",
-    "watching_status": "unverified",
-    "http_status": 405,
+    "watching_status": "watching",
+    "http_status": 200,
     "last_change_seen": "2026-11-22 (Page modified)",
     "alert_count": 1
   },
@@ -200,7 +200,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-11-29 (Page modified)",
+    "last_change_seen": "2026-11-30 (Page modified)",
     "alert_count": 0
   },
   {
@@ -334,8 +334,8 @@
     ],
     "notes": "Fintech payment subsidiary of Guaranty Trust Holding Company (GTCO). Modern cloud-native payment infrastructure in Victoria Island, Lagos.",
     "status": "verified",
-    "watching_status": "manual check",
-    "http_status": 403,
+    "watching_status": "watching",
+    "http_status": 200,
     "last_change_seen": "Initial snapshot captured",
     "alert_count": 0
   },
@@ -650,8 +650,8 @@
     ],
     "notes": "Enterprise payment gateway powering major African retailers and airlines. Headquartered in Victoria Island, Lagos.",
     "status": "unverified",
-    "watching_status": "watching",
-    "http_status": 200,
+    "watching_status": "unverified",
+    "http_status": "network_error",
     "last_change_seen": "2026-11-12 (Page modified)",
     "alert_count": 0
   },
@@ -673,8 +673,8 @@
     ],
     "notes": "Omnichannel payment network operating thousands of POS agent terminals across Nigeria. Tech teams in Ikeja, Lagos.",
     "status": "verified",
-    "watching_status": "watching",
-    "http_status": 200,
+    "watching_status": "unverified",
+    "http_status": "network_error",
     "last_change_seen": "2026-11-29 (Page modified)",
     "alert_count": 0
   },
@@ -877,7 +877,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-11-29 (Page modified)",
+    "last_change_seen": "2026-11-30 (Page modified)",
     "alert_count": 0
   },
   {
@@ -968,7 +968,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-11-29 (Page modified)",
+    "last_change_seen": "2026-11-30 (Page modified)",
     "alert_count": 0
   },
   {
@@ -1082,7 +1082,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-11-29 (Page modified)",
+    "last_change_seen": "2026-11-30 (Page modified)",
     "alert_count": 0
   },
   {
@@ -1216,8 +1216,8 @@
     ],
     "notes": "Nigeria's largest telecommunications enterprise with headquarters in Ikoyi, Lagos. Runs formal graduate and student SIWES programs across digital, MoMo fintech, and cloud engineering.",
     "status": "verified",
-    "watching_status": "watching",
-    "http_status": 200,
+    "watching_status": "unverified",
+    "http_status": "timeout",
     "last_change_seen": "Initial snapshot captured",
     "alert_count": 0
   },
@@ -1645,8 +1645,8 @@
     ],
     "notes": "Home concierge and subscription lifestyle platform in Lagos founded by Andela alumni. Renowned engineering craftsmanship in React, React Native, and Node.js.",
     "status": "verified",
-    "watching_status": "unverified",
-    "http_status": "network_error",
+    "watching_status": "watching",
+    "http_status": 200,
     "last_change_seen": "Initial snapshot captured",
     "alert_count": 0
   },
@@ -1693,7 +1693,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-11-27 (Page modified)",
+    "last_change_seen": "2026-11-30 (Page modified)",
     "alert_count": 0
   },
   {
@@ -1849,8 +1849,8 @@
     ],
     "notes": "Last-mile on-demand logistics and delivery tech platform in Ilupeju, Lagos. Develops geolocation and dispatch software.",
     "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": "network_error",
+    "watching_status": "watching",
+    "http_status": 200,
     "last_change_seen": "2026-11-13 (Page modified)",
     "alert_count": 0
   },
@@ -2231,7 +2231,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-11-26 (Page modified)",
+    "last_change_seen": "2026-11-30 (Page modified)",
     "alert_count": 0
   },
   {
@@ -2298,7 +2298,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-11-18 (Page modified)",
+    "last_change_seen": "2026-11-30 (Page modified)",
     "alert_count": 0
   },
   {
@@ -3740,8 +3740,8 @@
     ],
     "notes": "Core national payment and clearing infrastructure owned by Central Bank of Nigeria and licensed commercial banks. Based in Victoria Island; takes top SIWES students.",
     "status": "verified",
-    "watching_status": "watching",
-    "http_status": 200,
+    "watching_status": "unverified",
+    "http_status": 503,
     "last_change_seen": "2026-11-19 (Page modified)",
     "alert_count": 0
   },
@@ -4012,7 +4012,7 @@
     ],
     "status": "unverified",
     "watching_status": "unverified",
-    "http_status": 419,
+    "http_status": "network_error",
     "last_change_seen": "Unreachable / connection error"
   },
   {
@@ -4058,7 +4058,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-11-29 (Page modified)",
+    "last_change_seen": "2026-11-30 (Page modified)",
     "alert_count": 1
   },
   {
@@ -4076,6 +4076,29 @@
         "role": "Engineering Recruiter",
         "email": null,
         "source_url": "https://weworkremotely.com/remote-jobs/pinterest-solutions-engineer-intern-2027-usa"
+      }
+    ],
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "2026-11-30 (Page modified)",
+    "alert_count": 1
+  },
+  {
+    "id": "comp_f464ec1156f0b909",
+    "name": "IndieKidz GmbH",
+    "careers_url": "https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/unpaid-internship-ai-stable-diffusion-generative-ai-image-generation-berlin-414857",
+    "city": "Worldwide Remote",
+    "region": "Worldwide Remote",
+    "takes_interns": true,
+    "evidence_url": "https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/unpaid-internship-ai-stable-diffusion-generative-ai-image-generation-berlin-414857",
+    "notes": "Lists active verified role: Unpaid Internship- AI-Stable diffusion & Generative AI Image generation",
+    "contacts": [
+      {
+        "name": "IndieKidz GmbH Technical Talent Lead",
+        "role": "Engineering Recruiter",
+        "email": null,
+        "source_url": "https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/unpaid-internship-ai-stable-diffusion-generative-ai-image-generation-berlin-414857"
       }
     ],
     "status": "verified",
