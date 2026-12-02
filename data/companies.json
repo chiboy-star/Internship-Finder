@@ -63,7 +63,7 @@
     "notes": "Fastest-growing business banking platform in Africa. Frequently runs engineering internship academies and accepts SIWES/undergraduate interns in Lagos.",
     "status": "unverified",
     "watching_status": "unverified",
-    "http_status": 404,
+    "http_status": "timeout",
     "last_change_seen": "Access restricted (403 Forbidden)"
   },
   {
@@ -152,8 +152,8 @@
     ],
     "notes": "Investment and wealth platform with top-tier UI design culture. Has an active campus ambassador and summer engineering internship program.",
     "status": "verified",
-    "watching_status": "watching",
-    "http_status": 200,
+    "watching_status": "unverified",
+    "http_status": 405,
     "last_change_seen": "2026-11-22 (Page modified)",
     "alert_count": 1
   },
@@ -200,7 +200,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-11-30 (Page modified)",
+    "last_change_seen": "2026-12-02 (Page modified)",
     "alert_count": 0
   },
   {
@@ -334,8 +334,8 @@
     ],
     "notes": "Fintech payment subsidiary of Guaranty Trust Holding Company (GTCO). Modern cloud-native payment infrastructure in Victoria Island, Lagos.",
     "status": "verified",
-    "watching_status": "watching",
-    "http_status": 200,
+    "watching_status": "manual check",
+    "http_status": 403,
     "last_change_seen": "Initial snapshot captured",
     "alert_count": 0
   },
@@ -495,7 +495,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-11-26 (Page modified)",
+    "last_change_seen": "2026-12-02 (Page modified)",
     "alert_count": 0
   },
   {
@@ -877,7 +877,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-11-30 (Page modified)",
+    "last_change_seen": "2026-12-02 (Page modified)",
     "alert_count": 0
   },
   {
@@ -968,7 +968,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-11-30 (Page modified)",
+    "last_change_seen": "2026-12-02 (Page modified)",
     "alert_count": 0
   },
   {
@@ -1082,7 +1082,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-11-30 (Page modified)",
+    "last_change_seen": "2026-12-02 (Page modified)",
     "alert_count": 0
   },
   {
@@ -1216,8 +1216,8 @@
     ],
     "notes": "Nigeria's largest telecommunications enterprise with headquarters in Ikoyi, Lagos. Runs formal graduate and student SIWES programs across digital, MoMo fintech, and cloud engineering.",
     "status": "verified",
-    "watching_status": "unverified",
-    "http_status": "timeout",
+    "watching_status": "watching",
+    "http_status": 200,
     "last_change_seen": "Initial snapshot captured",
     "alert_count": 0
   },
@@ -1624,7 +1624,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-11-26 (Page modified)",
+    "last_change_seen": "2026-12-02 (Page modified)",
     "alert_count": 0
   },
   {
@@ -1849,8 +1849,8 @@
     ],
     "notes": "Last-mile on-demand logistics and delivery tech platform in Ilupeju, Lagos. Develops geolocation and dispatch software.",
     "status": "unverified",
-    "watching_status": "watching",
-    "http_status": 200,
+    "watching_status": "unverified",
+    "http_status": "network_error",
     "last_change_seen": "2026-11-13 (Page modified)",
     "alert_count": 0
   },
@@ -3088,7 +3088,7 @@
     "status": "unverified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-11-27 (Page modified)",
+    "last_change_seen": "2026-12-02 (Page modified)",
     "alert_count": 0
   },
   {
@@ -3201,7 +3201,7 @@
     "status": "unverified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-11-28 (Page modified)",
+    "last_change_seen": "2026-12-02 (Page modified)",
     "alert_count": 0
   },
   {
@@ -3516,7 +3516,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "2026-12-02 (Page modified)",
     "alert_count": 0
   },
   {
@@ -3539,7 +3539,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "2026-12-02 (Page modified)",
     "alert_count": 0
   },
   {
@@ -3740,8 +3740,8 @@
     ],
     "notes": "Core national payment and clearing infrastructure owned by Central Bank of Nigeria and licensed commercial banks. Based in Victoria Island; takes top SIWES students.",
     "status": "verified",
-    "watching_status": "unverified",
-    "http_status": 503,
+    "watching_status": "watching",
+    "http_status": 200,
     "last_change_seen": "2026-11-19 (Page modified)",
     "alert_count": 0
   },
@@ -3855,7 +3855,7 @@
     "notes": "Global financial services and insurance group in Victoria Island, Lagos. Hires computer science students for software development SIWES.",
     "status": "unverified",
     "watching_status": "unverified",
-    "http_status": 404,
+    "http_status": "timeout",
     "last_change_seen": "Unreachable / connection error"
   },
   {
@@ -4012,7 +4012,7 @@
     ],
     "status": "unverified",
     "watching_status": "unverified",
-    "http_status": "network_error",
+    "http_status": 419,
     "last_change_seen": "Unreachable / connection error"
   },
   {
@@ -4033,9 +4033,9 @@
       }
     ],
     "status": "possible",
-    "watching_status": "unverified",
-    "http_status": 419,
-    "last_change_seen": "2026-11-28 (Page modified)",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "2026-12-02 (Page modified)",
     "alert_count": 0
   },
   {
@@ -4058,7 +4058,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-11-30 (Page modified)",
+    "last_change_seen": "2026-12-02 (Page modified)",
     "alert_count": 1
   },
   {
@@ -4081,7 +4081,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-11-30 (Page modified)",
+    "last_change_seen": "2026-12-02 (Page modified)",
     "alert_count": 1
   },
   {
@@ -4104,7 +4104,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "2026-12-02 (Page modified)",
     "alert_count": 1
   }
 ]
