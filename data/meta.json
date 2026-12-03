@@ -1,39 +1,39 @@
 {
-  "last_run": "2026-12-02T00:42:05.095Z",
+  "last_run": "2026-12-03T05:53:52.430Z",
   "gemini_status": "unverified mode",
-  "total_listings_fetched": 9882,
-  "stage_a_passed": 110,
+  "total_listings_fetched": 9916,
+  "stage_a_passed": 112,
   "stage_c_passed": 3,
-  "total_rejected": 9879,
+  "total_rejected": 9913,
   "rejected_counts": {
-    "DUPLICATE_LISTING": 1347,
-    "NON_INTERN_OR_FULLTIME_ROLE": 2588,
-    "NOT_AN_INTERNSHIP": 1365,
-    "ONSITE_OUTSIDE_NIGERIA": 4306,
-    "WRONG_SEASON_OR_YEAR": 25,
-    "ADVANCED_DEGREE_REQUIRED": 141,
-    "NOT_INTERNSHIP": 6,
-    "NOT_SOFTWARE_ENGINEERING": 41,
-    "REGION_LOCKED": 60
+    "DUPLICATE_LISTING": 1404,
+    "NON_INTERN_OR_FULLTIME_ROLE": 2573,
+    "NOT_AN_INTERNSHIP": 1377,
+    "ONSITE_OUTSIDE_NIGERIA": 4286,
+    "WRONG_SEASON_OR_YEAR": 24,
+    "ADVANCED_DEGREE_REQUIRED": 140,
+    "NOT_INTERNSHIP": 7,
+    "NOT_SOFTWARE_ENGINEERING": 40,
+    "REGION_LOCKED": 62
   },
   "sources": {
     "greenhouse": {
-      "count": 2586,
+      "count": 2611,
       "error": null,
       "status": "success"
     },
     "lever": {
-      "count": 303,
+      "count": 304,
       "error": null,
       "status": "success"
     },
     "ashby": {
-      "count": 343,
+      "count": 336,
       "error": null,
       "status": "success"
     },
     "github-community": {
-      "count": 5194,
+      "count": 5166,
       "error": null,
       "status": "success"
     },
@@ -48,12 +48,12 @@
       "status": "success"
     },
     "hackernews": {
-      "count": 11,
+      "count": 30,
       "error": null,
       "status": "success"
     },
     "weworkremotely": {
-      "count": 529,
+      "count": 553,
       "error": null,
       "status": "success"
     },
@@ -71,17 +71,17 @@
   "funnel": {
     "greenhouse": {
       "source": "greenhouse",
-      "fetched": 2586,
-      "duplicate": 424,
-      "stage_a_reject": 2153,
+      "fetched": 2611,
+      "duplicate": 452,
+      "stage_a_reject": 2150,
       "stage_c_reject": 9,
       "check_eligibility": 0,
       "verified": 0
     },
     "lever": {
       "source": "lever",
-      "fetched": 303,
-      "duplicate": 144,
+      "fetched": 304,
+      "duplicate": 145,
       "stage_a_reject": 158,
       "stage_c_reject": 1,
       "check_eligibility": 0,
@@ -89,19 +89,19 @@
     },
     "ashby": {
       "source": "ashby",
-      "fetched": 343,
+      "fetched": 336,
       "duplicate": 9,
-      "stage_a_reject": 330,
+      "stage_a_reject": 323,
       "stage_c_reject": 4,
       "check_eligibility": 0,
       "verified": 0
     },
     "github-community": {
       "source": "github-community",
-      "fetched": 5194,
-      "duplicate": 706,
-      "stage_a_reject": 4399,
-      "stage_c_reject": 89,
+      "fetched": 5166,
+      "duplicate": 703,
+      "stage_a_reject": 4373,
+      "stage_c_reject": 90,
       "check_eligibility": 0,
       "verified": 0
     },
@@ -117,26 +117,26 @@
     "arbeitnow": {
       "source": "arbeitnow",
       "fetched": 900,
-      "duplicate": 34,
-      "stage_a_reject": 866,
-      "stage_c_reject": 0,
+      "duplicate": 64,
+      "stage_a_reject": 835,
+      "stage_c_reject": 1,
       "check_eligibility": 0,
       "verified": 0
     },
     "hackernews": {
       "source": "hackernews",
-      "fetched": 11,
+      "fetched": 30,
       "duplicate": 0,
-      "stage_a_reject": 10,
+      "stage_a_reject": 29,
       "stage_c_reject": 1,
       "check_eligibility": 0,
       "verified": 0
     },
     "weworkremotely": {
       "source": "weworkremotely",
-      "fetched": 529,
-      "duplicate": 29,
-      "stage_a_reject": 494,
+      "fetched": 553,
+      "duplicate": 30,
+      "stage_a_reject": 517,
       "stage_c_reject": 3,
       "check_eligibility": 0,
       "verified": 3
