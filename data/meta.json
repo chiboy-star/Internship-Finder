@@ -1,24 +1,24 @@
 {
-  "last_run": "2026-12-03T05:53:52.430Z",
+  "last_run": "2026-12-04T06:34:24.400Z",
   "gemini_status": "unverified mode",
-  "total_listings_fetched": 9916,
-  "stage_a_passed": 112,
+  "total_listings_fetched": 9833,
+  "stage_a_passed": 109,
   "stage_c_passed": 3,
-  "total_rejected": 9913,
+  "total_rejected": 9830,
   "rejected_counts": {
-    "DUPLICATE_LISTING": 1404,
-    "NON_INTERN_OR_FULLTIME_ROLE": 2573,
-    "NOT_AN_INTERNSHIP": 1377,
-    "ONSITE_OUTSIDE_NIGERIA": 4286,
-    "WRONG_SEASON_OR_YEAR": 24,
-    "ADVANCED_DEGREE_REQUIRED": 140,
+    "DUPLICATE_LISTING": 1358,
+    "NOT_AN_INTERNSHIP": 1400,
+    "NON_INTERN_OR_FULLTIME_ROLE": 2603,
+    "ONSITE_OUTSIDE_NIGERIA": 4199,
+    "WRONG_SEASON_OR_YEAR": 23,
+    "ADVANCED_DEGREE_REQUIRED": 141,
     "NOT_INTERNSHIP": 7,
     "NOT_SOFTWARE_ENGINEERING": 40,
-    "REGION_LOCKED": 62
+    "REGION_LOCKED": 59
   },
   "sources": {
     "greenhouse": {
-      "count": 2611,
+      "count": 2595,
       "error": null,
       "status": "success"
     },
@@ -28,17 +28,17 @@
       "status": "success"
     },
     "ashby": {
-      "count": 336,
+      "count": 340,
       "error": null,
       "status": "success"
     },
     "github-community": {
-      "count": 5166,
+      "count": 5043,
       "error": null,
       "status": "success"
     },
     "remotive": {
-      "count": 16,
+      "count": 15,
       "error": null,
       "status": "success"
     },
@@ -48,12 +48,12 @@
       "status": "success"
     },
     "hackernews": {
-      "count": 30,
+      "count": 37,
       "error": null,
       "status": "success"
     },
     "weworkremotely": {
-      "count": 553,
+      "count": 599,
       "error": null,
       "status": "success"
     },
@@ -71,9 +71,9 @@
   "funnel": {
     "greenhouse": {
       "source": "greenhouse",
-      "fetched": 2611,
-      "duplicate": 452,
-      "stage_a_reject": 2150,
+      "fetched": 2595,
+      "duplicate": 455,
+      "stage_a_reject": 2131,
       "stage_c_reject": 9,
       "check_eligibility": 0,
       "verified": 0
@@ -81,35 +81,35 @@
     "lever": {
       "source": "lever",
       "fetched": 304,
-      "duplicate": 145,
-      "stage_a_reject": 158,
+      "duplicate": 144,
+      "stage_a_reject": 159,
       "stage_c_reject": 1,
       "check_eligibility": 0,
       "verified": 0
     },
     "ashby": {
       "source": "ashby",
-      "fetched": 336,
+      "fetched": 340,
       "duplicate": 9,
-      "stage_a_reject": 323,
+      "stage_a_reject": 327,
       "stage_c_reject": 4,
       "check_eligibility": 0,
       "verified": 0
     },
     "github-community": {
       "source": "github-community",
-      "fetched": 5166,
-      "duplicate": 703,
-      "stage_a_reject": 4373,
-      "stage_c_reject": 90,
+      "fetched": 5043,
+      "duplicate": 666,
+      "stage_a_reject": 4290,
+      "stage_c_reject": 87,
       "check_eligibility": 0,
       "verified": 0
     },
     "remotive": {
       "source": "remotive",
-      "fetched": 16,
+      "fetched": 15,
       "duplicate": 1,
-      "stage_a_reject": 15,
+      "stage_a_reject": 14,
       "stage_c_reject": 0,
       "check_eligibility": 0,
       "verified": 0
@@ -117,26 +117,26 @@
     "arbeitnow": {
       "source": "arbeitnow",
       "fetched": 900,
-      "duplicate": 64,
-      "stage_a_reject": 835,
-      "stage_c_reject": 1,
+      "duplicate": 50,
+      "stage_a_reject": 850,
+      "stage_c_reject": 0,
       "check_eligibility": 0,
       "verified": 0
     },
     "hackernews": {
       "source": "hackernews",
-      "fetched": 30,
-      "duplicate": 0,
-      "stage_a_reject": 29,
-      "stage_c_reject": 1,
+      "fetched": 37,
+      "duplicate": 1,
+      "stage_a_reject": 34,
+      "stage_c_reject": 2,
       "check_eligibility": 0,
       "verified": 0
     },
     "weworkremotely": {
       "source": "weworkremotely",
-      "fetched": 553,
-      "duplicate": 30,
-      "stage_a_reject": 517,
+      "fetched": 599,
+      "duplicate": 32,
+      "stage_a_reject": 561,
       "stage_c_reject": 3,
       "check_eligibility": 0,
       "verified": 3

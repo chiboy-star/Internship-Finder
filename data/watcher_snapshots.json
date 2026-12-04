@@ -6,7 +6,7 @@
     "job_links": [],
     "text_sample": "403 Forbidden - Marked for manual review",
     "http_status": 403,
-    "last_checked": "2026-12-03T05:54:02.128Z",
+    "last_checked": "2026-12-04T06:34:49.300Z",
     "last_change_seen": "Access restricted (403 Forbidden)"
   },
   "Moniepoint": {
@@ -16,7 +16,7 @@
     "job_links": [],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:02.337Z",
+    "last_checked": "2026-12-04T06:34:49.527Z",
     "last_change_seen": "Access restricted (403 Forbidden)"
   },
   "Piggyvest": {
@@ -31,27 +31,22 @@
     ],
     "text_sample": "About Piggyvest Save Piggybank Automated Savings Safelock Fixed Savings Target Savings Goal-oriented Savings Flex Naira Flexible Savings Flex Dollar Dollar Savings House Money Semi Strict Wallet Invest Stories FAQs Resources Blog Reports Comics Calculator Newsletter Ebook Create free account Sign in",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:02.459Z",
+    "last_checked": "2026-12-04T06:34:49.557Z",
     "last_change_seen": "2026-11-16 (Page modified)"
   },
   "Helium Health": {
     "company": "Helium Health",
     "careers_url": "https://heliumhealth.com/careers",
-    "content_hash": "dbdd2d74181e38fb",
+    "content_hash": "3173d0a33009998b",
     "job_links": [
       "https://heliumhealth.com/careers/",
       "https://heliumhealth.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fheliumhealth.com%2Fcareers%2F",
-      "https://heliumhealth.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fheliumhealth.com%2Fcareers%2F&#038;format=xml",
-      "https://heliumhealth.com/career/senior-finance-analyst/",
-      "https://heliumhealth.com/career/growth-analyst-oyo-state/",
-      "https://heliumhealth.com/career/growth-analyst-delta-state/",
-      "https://heliumhealth.com/career/public-health-implementation-officer-kano-state/",
-      "https://heliumhealth.com/career/join-our-talent-network/"
+      "https://heliumhealth.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fheliumhealth.com%2Fcareers%2F&#038;format=xml"
     ],
     "text_sample": "Join Our Mission in Transforming Healthcare | Careers at Helium Health HeliumWallet Products Our Provider Digitization Suite HeliumOS HeliumDoc MyHelium Our Financial Solutions HeliumCredit HeliumWallet Our Public Health &#038; Data Partnerships Public Health Data and Insights About About Us Blog Ca",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:02.963Z",
-    "last_change_seen": "2026-12-03 (Page modified)"
+    "last_checked": "2026-12-04T06:34:49.984Z",
+    "last_change_seen": "2026-12-04 (Page modified)"
   },
   "OPay Nigeria": {
     "company": "OPay Nigeria",
@@ -62,7 +57,7 @@
     ],
     "text_sample": "OPay ｜ We are Beyond Banking ☰ Business Company About Us Contact Us CSR Corporate Social Responsibility Education OPay Scholars Play4aChild Infrastructure Campus Upgrade Empowerment Women Empowerment Newsroom Careers Business Company About Us Contact Us CSR Corporate Social Responsibility Education ",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:03.547Z",
+    "last_checked": "2026-12-04T06:34:50.564Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "Bamboo": {
@@ -76,7 +71,7 @@
     ],
     "text_sample": "Careers at Bamboo | Invest Bamboo Start with as low as $10 and invest in your dreams Invest Save Private Clients Institutions Learn Get Started Get Started Work at Bamboo Build the Future of Investing for Africa Fast-paced, impact-driven, and built for people who want to do work that matters. See op",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:03.066Z",
+    "last_checked": "2026-12-04T06:34:50.091Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "FairMoney": {
@@ -86,7 +81,7 @@
     "job_links": [],
     "text_sample": "FairMoney - Own Your Financial Journey Home Personal Loans FlexiCredit Consumer Loan Asset Finance Savings FairLock FairSave FairTarget FairDollar Banking Business Business Banking Business Contact Business FAQs Business Terms and Conditions Business Privacy Policy Business Whistleblower Policy Abou",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:02.800Z",
+    "last_checked": "2026-12-04T06:34:49.918Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "Carbon (OneFi)": {
@@ -96,7 +91,7 @@
     "job_links": [],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:02.802Z",
+    "last_checked": "2026-12-04T06:34:49.938Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "PalmPay": {
@@ -106,7 +101,7 @@
     "job_links": [],
     "text_sample": "Connection 500",
     "http_status": 500,
-    "last_checked": "2026-12-03T05:54:03.217Z",
+    "last_checked": "2026-12-04T06:34:50.410Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Cowrywise": {
@@ -120,7 +115,7 @@
     ],
     "text_sample": "Connection 405",
     "http_status": 405,
-    "last_checked": "2026-12-03T05:54:02.377Z",
+    "last_checked": "2026-12-04T06:34:49.591Z",
     "last_change_seen": "2026-11-22 (Page modified)"
   },
   "Flutterwave": {
@@ -134,7 +129,7 @@
     ],
     "text_sample": "Flutterwave Careers Menu Icon Enterprise Payment solutions Grow your business Payment solutions Grow your business Accept online payments Easily receive online payments from around the world in different currencies. Payout &amp; Transfers Experience effortless cross-border payouts and transfers in v",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:05.687Z",
+    "last_checked": "2026-12-04T06:34:52.796Z",
     "last_change_seen": "2026-11-26 (Page modified)"
   },
   "Interswitch Group": {
@@ -147,7 +142,7 @@
     ],
     "text_sample": "Connection network_error",
     "http_status": "network_error",
-    "last_checked": "2026-12-03T05:54:02.808Z",
+    "last_checked": "2026-12-04T06:34:50.008Z",
     "last_change_seen": "2026-11-22 (Page modified)"
   },
   "Squad by HabariPay": {
@@ -159,7 +154,7 @@
     ],
     "text_sample": "403 Forbidden - Marked for manual review",
     "http_status": 403,
-    "last_checked": "2026-12-03T05:54:02.910Z",
+    "last_checked": "2026-12-04T06:34:50.044Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "Kuda Bank": {
@@ -169,7 +164,7 @@
     "job_links": [],
     "text_sample": "Connection 406",
     "http_status": 406,
-    "last_checked": "2026-12-03T05:54:04.050Z",
+    "last_checked": "2026-12-04T06:34:51.170Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Eversend": {
@@ -183,7 +178,7 @@
     ],
     "text_sample": "Careers — build borderless money infrastructure · Eversend Personal ⌄ Business ⌄ Platform ⌄ Pricing Company ⌄ Business log in Get the app Careers at Eversend Build the account and infrastructure for money that crosses borders. We’re a small team building the account people use to move money across b",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:03.123Z",
+    "last_checked": "2026-12-04T06:34:50.303Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "Raenest": {
@@ -193,7 +188,7 @@
     "job_links": [],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:03.559Z",
+    "last_checked": "2026-12-04T06:34:50.726Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Brass": {
@@ -209,7 +204,7 @@
     ],
     "text_sample": "Connection network_error",
     "http_status": "network_error",
-    "last_checked": "2026-12-03T05:54:03.166Z",
+    "last_checked": "2026-12-04T06:34:50.256Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "Geegpay": {
@@ -219,7 +214,7 @@
     "job_links": [],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:03.561Z",
+    "last_checked": "2026-12-04T06:34:50.924Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "OnePipe": {
@@ -229,7 +224,7 @@
     "job_links": [],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:03.731Z",
+    "last_checked": "2026-12-04T06:34:51.094Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "LemFi (RightCard)": {
@@ -257,7 +252,7 @@
     ],
     "text_sample": "LemFi careers: ambition belongs here. See open roles EN Search roles Roles ambition belongs here Everyone at LemFi is committed to something greater. Join a team of AMBITIOUS people Most of what exists at LemFi was built by those that didn&#39;t wait to be asked. Learn about LemFi &gt; our values Ou",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:03.331Z",
+    "last_checked": "2026-12-04T06:34:50.427Z",
     "last_change_seen": "2026-11-12 (Page modified)"
   },
   "Paga": {
@@ -267,7 +262,7 @@
     "job_links": [],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:04.270Z",
+    "last_checked": "2026-12-04T06:34:51.331Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Grey (Aboki Africa)": {
@@ -282,7 +277,7 @@
     ],
     "text_sample": "BambooHR",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:04.222Z",
+    "last_checked": "2026-12-04T06:34:51.248Z",
     "last_change_seen": "2026-12-03 (Page modified)"
   },
   "VBank (VFD Microfinance Bank)": {
@@ -298,7 +293,7 @@
     ],
     "text_sample": "Careers - VFD Microfinance Bank Skip to content Retail Business VRewards Rewards – Data Page Rewards – Bill Payments Rewards – Savings Rewards – Airtime Page Open Banking Company Company About us Read about who we are, our vision and why you should bank with us. Careers If you have always wanted to ",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:03.931Z",
+    "last_checked": "2026-12-04T06:34:51.257Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "Bujeti": {
@@ -308,7 +303,7 @@
     "job_links": [],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:03.992Z",
+    "last_checked": "2026-12-04T06:34:51.349Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Nomba": {
@@ -321,7 +316,7 @@
     ],
     "text_sample": "Careers at Nomba: Build the future of African business .js but their .tsx-extension preloads aren't rewritten), which triggers index.html's error handler and force-reloads the page on first navigation. --> Skip to content Products Business accounts One account to receive, send, and manage all your b",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:02.770Z",
+    "last_checked": "2026-12-04T06:34:49.951Z",
     "last_change_seen": "2026-11-12 (Page modified)"
   },
   "SeerBit": {
@@ -335,7 +330,7 @@
     ],
     "text_sample": "Connection network_error",
     "http_status": "network_error",
-    "last_checked": "2026-12-03T05:54:04.217Z",
+    "last_checked": "2026-12-04T06:34:51.332Z",
     "last_change_seen": "2026-11-12 (Page modified)"
   },
   "Bloc": {
@@ -345,7 +340,7 @@
     "job_links": [],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:04.584Z",
+    "last_checked": "2026-12-04T06:34:51.672Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Remita (SystemSpecs)": {
@@ -355,7 +350,7 @@
     "job_links": [],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:05.205Z",
+    "last_checked": "2026-12-04T06:34:52.356Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Anchor": {
@@ -365,7 +360,7 @@
     "job_links": [],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:04.389Z",
+    "last_checked": "2026-12-04T06:34:51.580Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Baxi (Capricorn Digital / MFS Africa)": {
@@ -375,7 +370,7 @@
     "job_links": [],
     "text_sample": "Connection network_error",
     "http_status": "network_error",
-    "last_checked": "2026-12-03T05:54:04.245Z",
+    "last_checked": "2026-12-04T06:34:51.525Z",
     "last_change_seen": "2026-11-29 (Page modified)"
   },
   "CredPal": {
@@ -385,18 +380,18 @@
     "job_links": [],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:04.857Z",
+    "last_checked": "2026-12-04T06:34:52.044Z",
     "last_change_seen": "Access restricted (403 Forbidden)"
   },
   "Zenith Bank (Innovation & Digital Banking Lab)": {
     "company": "Zenith Bank (Innovation & Digital Banking Lab)",
     "careers_url": "https://www.zenithbank.com/careers",
-    "content_hash": "226170159e3937e8",
+    "content_hash": "2f9a5792dc9d6517",
     "job_links": [],
-    "text_sample": "Request unsuccessful. Incapsula incident ID: 1414000840057182864-247682410341602574",
+    "text_sample": "Request unsuccessful. Incapsula incident ID: 958000120870533269-958960665618154294",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:07.756Z",
-    "last_change_seen": "2026-12-03 (Page modified)"
+    "last_checked": "2026-12-04T06:34:52.594Z",
+    "last_change_seen": "2026-12-04 (Page modified)"
   },
   "Guaranty Trust Bank (GTCO / Habari)": {
     "company": "Guaranty Trust Bank (GTCO / Habari)",
@@ -405,7 +400,7 @@
     "job_links": [],
     "text_sample": "Connection network_error",
     "http_status": "network_error",
-    "last_checked": "2026-12-03T05:54:11.332Z",
+    "last_checked": "2026-12-04T06:34:56.641Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "Korapay": {
@@ -418,7 +413,7 @@
     ],
     "text_sample": "Kora - Accept Payments, Make Payouts &amp; Scale Across Africa NG SELECT LANGUAGE English Français 普通话 SELECT YOUR REGION International Nigeria Cameroon Ghana South Africa Kenya Egypt Ivory Coast Products Our Solutions Our Solution is your one stop shop to making financial payments from and across A",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:04.448Z",
+    "last_checked": "2026-12-04T06:34:51.496Z",
     "last_change_seen": "2026-12-03 (Page modified)"
   },
   "NowNow Digital Systems": {
@@ -428,7 +423,7 @@
     "job_links": [],
     "text_sample": "403 Forbidden - Marked for manual review",
     "http_status": 403,
-    "last_checked": "2026-12-03T05:54:04.789Z",
+    "last_checked": "2026-12-04T06:34:52.587Z",
     "last_change_seen": "Access restricted (403 Forbidden)"
   },
   "Renmoney": {
@@ -438,7 +433,7 @@
     "job_links": [],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:04.855Z",
+    "last_checked": "2026-12-04T06:34:52.416Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "First Bank of Nigeria (Digital Lab)": {
@@ -448,7 +443,7 @@
     "job_links": [],
     "text_sample": "Connection network_error",
     "http_status": "network_error",
-    "last_checked": "2026-12-03T05:54:06.238Z",
+    "last_checked": "2026-12-04T06:34:53.160Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "United Bank for Africa (UBA / Leo AI)": {
@@ -465,7 +460,7 @@
     ],
     "text_sample": "UBA Careers Skip to content Home Link Logo An icon representing a home, used as a link to the homepage. Home About Us Investors Our Impact Media Support Global Reach Change Language & Country Country Language America Benin Burkina Faso Cameroon Chad Congo Côte d'Ivoire DRC France Gabon Ghana Guinea ",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:10.346Z",
+    "last_checked": "2026-12-04T06:34:57.024Z",
     "last_change_seen": "2026-12-02 (Page modified)"
   },
   "Sudo Africa": {
@@ -475,7 +470,7 @@
     "job_links": [],
     "text_sample": "--> _$udo | Modern card issuing and payments for Africa --> --> --> --> --> Products Developers Pricing Support Company Root App Squad Sign in Home Products Cards Accounts Cloud Card Developers Overview Documentation Status GitHub Company About Us Careers Blog Pricing Support Contact Help Center Res",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:07.003Z",
+    "last_checked": "2026-12-04T06:34:53.526Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "Wema Bank (ALAT by Wema)": {
@@ -485,7 +480,7 @@
     "job_links": [],
     "text_sample": "Wema Bank",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:07.844Z",
+    "last_checked": "2026-12-04T06:34:54.340Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "First City Monument Bank (FCMB / Hub One)": {
@@ -497,7 +492,7 @@
     ],
     "text_sample": "FCMB HOME PERSONAL BUSINESS CORPORATE Today’s Share Price: ₦10.65 Today’s Share Price: ₦10.65 OPEN AN ACCOUNT INTERNET BANKING CONTACT US OPEN AN ACCOUNT Personal Business INTERNET BANKING Personal Business Corporate CONTACT US PERSONAL BANKING Current Accounts Classic Current Account Premium Curren",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:08.321Z",
+    "last_checked": "2026-12-04T06:34:54.934Z",
     "last_change_seen": "2026-12-02 (Page modified)"
   },
   "Union Bank of Nigeria": {
@@ -507,7 +502,7 @@
     "job_links": [],
     "text_sample": "Connection network_error",
     "http_status": "network_error",
-    "last_checked": "2026-12-03T05:54:11.546Z",
+    "last_checked": "2026-12-04T06:34:58.345Z",
     "last_change_seen": "Access restricted (403 Forbidden)"
   },
   "Wallets Africa": {
@@ -517,7 +512,7 @@
     "job_links": [],
     "text_sample": "Spring in Africa - Our wallet - Go global with Spring Investing in Innovation Spring for Businesses Login Sign up Leap into tomorrow's banking Receive money from anyone anywhere with just your username Sign up Spring Receive money seamlessly Easily create custom payment links for seamless transactio",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:05.185Z",
+    "last_checked": "2026-12-04T06:34:52.790Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "Sterling Bank (Sterling Tech)": {
@@ -534,7 +529,7 @@
     ],
     "text_sample": "Careers -- End of the comment --> Skip to content Personal Self Service Open Account Open Account Manage Account Manage Account E-BANKING Download OneBank Mobile App Download OneBank Mobile App Accounts Savings Accounts Savings Accounts Current Accounts Current Accounts Investment Accounts Investmen",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:07.681Z",
+    "last_checked": "2026-12-04T06:34:54.444Z",
     "last_change_seen": "2026-11-27 (Page modified)"
   },
   "Fidelity Bank Nigeria": {
@@ -549,7 +544,7 @@
     ],
     "text_sample": "Careers At Fidelity - Fidelity Bank Plc | Career Opportunity Skip to content ONLINE BANKING Online Banking Personal Corporate Login Register | Open New Account Login Register | Open New Account X Open An Account Open Personal Account Open Business Account Reactivate Dormant Account X Home About Us I",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:07.530Z",
+    "last_checked": "2026-12-04T06:34:54.370Z",
     "last_change_seen": "2026-11-20 (Page modified)"
   },
   "Stanbic IBTC Bank (Blue Lab & Tech Academy)": {
@@ -559,7 +554,7 @@
     "job_links": [],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:07.359Z",
+    "last_checked": "2026-12-04T06:34:54.682Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Providus Bank": {
@@ -571,7 +566,7 @@
     ],
     "text_sample": "Careers | ProvidusUnity Bank PROVIDUSUNITY BANK Future Forward PROVIDUSUNITY BANK Future Forward Careers Join a team where your career and well being thrive. Discover a workplace where your growth is nurtured and your contributions are valued. ProvidusUnity Bank is committed to fostering an environm",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:08.173Z",
+    "last_checked": "2026-12-04T06:34:54.751Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "Access Bank (Digital Innovation Lab)": {
@@ -595,7 +590,7 @@
     ],
     "text_sample": "403 Forbidden - Marked for manual review",
     "http_status": 403,
-    "last_checked": "2026-12-03T05:54:05.359Z",
+    "last_checked": "2026-12-04T06:34:52.668Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "Sycamore": {
@@ -609,7 +604,7 @@
     ],
     "text_sample": "Sycamore Careers | Join our team to build a future void of financial barriers - Sycamore.ng | Careers Page Products Company Blog Support Loading... Shape the Future of Finance with us. SYCMRK467B See open positions Life at Sycamore We care for our own At Sycamore, we’re more than just a team; we’re ",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:08.089Z",
+    "last_checked": "2026-12-04T06:34:53.680Z",
     "last_change_seen": "2026-11-17 (Page modified)"
   },
   "Fincra": {
@@ -624,7 +619,7 @@
     ],
     "text_sample": "Careers - Fincra Skip to main content Search Close Search Login Menu Products Payments Payin Pay-Out APIs Conversions Banking as a Service Virtual Accounts Multicurrency Accounts Commerce Checkout New Payment Links Value Added Services Identity Verification Usecase Ecommerce Financial Institutions F",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:05.386Z",
+    "last_checked": "2026-12-04T06:34:52.950Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "Airtel Nigeria": {
@@ -634,7 +629,7 @@
     "job_links": [],
     "text_sample": "Airtel: Prepaid | Postpaid | 5G You need to enable JavaScript to run this app.",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:10.101Z",
+    "last_checked": "2026-12-04T06:34:55.471Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "MainOne (Equinix Company)": {
@@ -644,7 +639,7 @@
     "job_links": [],
     "text_sample": "403 Forbidden - Marked for manual review",
     "http_status": 403,
-    "last_checked": "2026-12-03T05:54:10.424Z",
+    "last_checked": "2026-12-04T06:34:55.494Z",
     "last_change_seen": "Access restricted (403 Forbidden)"
   },
   "Medallion Data Centres (Digital Realty)": {
@@ -654,7 +649,7 @@
     "job_links": [],
     "text_sample": "Connection network_error",
     "http_status": "network_error",
-    "last_checked": "2026-12-03T05:54:10.516Z",
+    "last_checked": "2026-12-04T06:34:55.638Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Jaiz Bank": {
@@ -664,7 +659,7 @@
     "job_links": [],
     "text_sample": "Jaiz Bank - with you for life. Jaiz Bank",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:08.247Z",
+    "last_checked": "2026-12-04T06:34:54.600Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "Titan Trust Bank": {
@@ -674,7 +669,7 @@
     "job_links": [],
     "text_sample": "Connection network_error",
     "http_status": "network_error",
-    "last_checked": "2026-12-03T05:54:11.835Z",
+    "last_checked": "2026-12-04T06:35:01.701Z",
     "last_change_seen": "Access restricted (403 Forbidden)"
   },
   "Spectranet 4G LTE": {
@@ -688,7 +683,7 @@
     ],
     "text_sample": "Careers – Join Spectranet Nigeria Nigeria's first 4G LTE network Call us 0800 234 5678 Shop Locations CSR Coverage Checks Inquiries Eazy Payment Light Dark Product and Services WiFi devices fiber on Air Home Fiber Data SIM Enterprise Business WiTel Plans Data Plans Plans Unlimited Plans doMORE Plans",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:13.975Z",
+    "last_checked": "2026-12-04T06:35:00.799Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "Globacom (Glo)": {
@@ -701,7 +696,7 @@
     ],
     "text_sample": "CAREERS Personal Business Heritage Series Ghana Quick Info NEW GLO Foundation Support Recharge Data Airtime Self Care Glo Life Sign In Heritage Series Ghana Partner GLO Foundation Self Care Case Studies Special Offers Sign In Shop Now Ghana Ghana Voice Voice Voice Voice Overview Tariff Plans Tariff ",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:12.466Z",
+    "last_checked": "2026-12-04T06:34:56.765Z",
     "last_change_seen": "2026-11-17 (Page modified)"
   },
   "FiberOne Broadband": {
@@ -711,7 +706,7 @@
     "job_links": [],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:13.038Z",
+    "last_checked": "2026-12-04T06:35:00.357Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Smile Communications": {
@@ -724,7 +719,7 @@
     ],
     "text_sample": "Careers JavaScript seems to be disabled in your browser. For the best experience on our site, be sure to turn on Javascript in your browser. Smile Communications is using Cookies Smile website uses cookies, including third party cookies, and similar technologies (collectively, \"cookies\") to improve ",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:13.231Z",
+    "last_checked": "2026-12-04T06:35:00.055Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "e.Stream Networks": {
@@ -734,7 +729,7 @@
     "job_links": [],
     "text_sample": "Connection network_error",
     "http_status": "network_error",
-    "last_checked": "2026-12-03T05:54:14.733Z",
+    "last_checked": "2026-12-04T06:35:01.359Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Rack Centre": {
@@ -746,7 +741,7 @@
     ],
     "text_sample": "Contact Rack Centre Nigeria HOME ABOUT SITE EXPANSION Lagos Data Centre Campus Expansion Facility DATA CENTRE CAMPUS – LGS-1 DATA CENTRE CAMPUS – LGS-2 EXPANSION THE LEADERSHIP TEAM AWARDS &#038; CERTIFICATIONS DATA CENTRE SERVICES COLOCATION REMOTE HANDS CLOUD SERVICES FINANCIAL SERVICES CONNECTIVI",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:11.608Z",
+    "last_checked": "2026-12-04T06:34:58.453Z",
     "last_change_seen": "2026-11-23 (Page modified)"
   },
   "Galaxy Backbone": {
@@ -766,7 +761,7 @@
     ],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:18.045Z",
+    "last_checked": "2026-12-04T06:35:00.721Z",
     "last_change_seen": "2026-11-18 (Page modified)"
   },
   "MTN Nigeria": {
@@ -776,7 +771,7 @@
     "job_links": [],
     "text_sample": "Connection timeout",
     "http_status": "timeout",
-    "last_checked": "2026-12-03T05:54:16.844Z",
+    "last_checked": "2026-12-04T06:35:03.447Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "Taj Bank": {
@@ -790,7 +785,7 @@
     ],
     "text_sample": "Careers - TAJBank Official Website Skip to content GET IN TOUCH: +2349087937417, +2347008252265, +2342012272906 tajconnect@tajbank.com Licensed by the Central Bank of Nigeria Facebook page opens in new window X page opens in new window Instagram page opens in new window YouTube page opens in new win",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:11.947Z",
+    "last_checked": "2026-12-04T06:34:57.120Z",
     "last_change_seen": "2026-11-27 (Page modified)"
   },
   "Swift Networks": {
@@ -800,7 +795,7 @@
     "job_links": [],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:14.569Z",
+    "last_checked": "2026-12-04T06:35:00.789Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Wellahealth": {
@@ -810,7 +805,7 @@
     "job_links": [],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:15.510Z",
+    "last_checked": "2026-12-04T06:35:01.998Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "ipNX Nigeria": {
@@ -818,9 +813,9 @@
     "careers_url": "https://ipnxnigeria.net/careers",
     "content_hash": "unreachable",
     "job_links": [],
-    "text_sample": "Connection 404",
-    "http_status": 404,
-    "last_checked": "2026-12-03T05:54:17.740Z",
+    "text_sample": "Connection 500",
+    "http_status": 500,
+    "last_checked": "2026-12-04T06:35:02.099Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Jumia Nigeria": {
@@ -855,7 +850,7 @@
     ],
     "text_sample": "All opportunities | Careers | Jumia Group About Us About Us Harnessing technology to make people&#39;s lives easier in Africa What We Do Serving consumers and empowering businesses Locations The countries we serve Leadership Meet our leaders Business Business Jumia is built around two main pillars: ",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:16.217Z",
+    "last_checked": "2026-12-04T06:35:02.467Z",
     "last_change_seen": "2026-12-03 (Page modified)"
   },
   "Eden Life": {
@@ -865,7 +860,7 @@
     "job_links": [],
     "text_sample": "Eden | Live your best life with ease",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:16.389Z",
+    "last_checked": "2026-12-04T06:35:02.777Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "Reliance Health": {
@@ -875,21 +870,21 @@
     "job_links": [],
     "text_sample": "reliancehealthinc.com — established .com domain (6y) Listing ID · ReliancehealthInc.com Home .com ReliancehealthInc.com Premium domain · For sale Reliancehealth Inc .com Expired .com domain for sale 17 characters · 6 years old · Charity A short, memorable, established domain ready to power your char",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:15.537Z",
+    "last_checked": "2026-12-04T06:35:01.901Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "Remedial Health": {
     "company": "Remedial Health",
     "careers_url": "https://remedialhealth.com/careers",
-    "content_hash": "80b460ae9fac4be8",
+    "content_hash": "a9c8945c0e067967",
     "job_links": [
       "https://careers.remedialhealth.com",
-      "/packs/css/job_board_application-e7d194b7.chunk.css"
+      "/packs/css/job_board_application-67ba78e5.chunk.css"
     ],
     "text_sample": "Jobs at Remedial Health Remedial Health subscribe#hideSubscriptionModal\"> Subscribe to updates Enter an email address to receive updates whenever we post new job openings. Email address Subscribe subscribe#hideSubscriptionModal\">Cancel Confirm your email Check your inbox for an email containing a li",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:15.580Z",
-    "last_change_seen": "2026-11-24 (Page modified)"
+    "last_checked": "2026-12-04T06:35:02.179Z",
+    "last_change_seen": "2026-12-04 (Page modified)"
   },
   "Liquid Intelligent Technologies Nigeria": {
     "company": "Liquid Intelligent Technologies Nigeria",
@@ -905,7 +900,7 @@
     ],
     "text_sample": "Careers - Job Opportunities | Liquid Intelligent Technologies Skip to content Home Services Global South Africa DRC (FR) Digital Services Cloud services Managed solutions Cyber security solutions IOT Infrastructure Solutions Connectivity solutions International wholesale Wholesale products Data Cent",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:18.197Z",
+    "last_checked": "2026-12-04T06:35:04.880Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "MAX.ng (Metro Africa Xpress)": {
@@ -915,7 +910,7 @@
     "job_links": [],
     "text_sample": "Connection network_error",
     "http_status": "network_error",
-    "last_checked": "2026-12-03T05:54:17.011Z",
+    "last_checked": "2026-12-04T06:35:02.514Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Chowdeck": {
@@ -930,7 +925,7 @@
     ],
     "text_sample": "BambooHR",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:16.082Z",
+    "last_checked": "2026-12-04T06:35:02.444Z",
     "last_change_seen": "2026-12-03 (Page modified)"
   },
   "Konga": {
@@ -942,7 +937,7 @@
     ],
     "text_sample": "Careers | Konga Online Sell on Konga Konga Outlets Download App Help Login/ Sign Up Home Email Support help@konga.com Phone Support 07080635700, 02018883435 Whatsapp 08094605555 Get Latest Deals Subscribe About Konga Contact Us About Us Careers Become an Affiliate Our Blog Terms of Use Payment Konga",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:17.015Z",
+    "last_checked": "2026-12-04T06:35:03.332Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "Omnibiz": {
@@ -952,7 +947,7 @@
     "job_links": [],
     "text_sample": "OmniBiz You need to enable JavaScript to run this app.",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:17.166Z",
+    "last_checked": "2026-12-04T06:35:03.005Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "Sabi": {
@@ -962,7 +957,7 @@
     "job_links": [],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:18.149Z",
+    "last_checked": "2026-12-04T06:35:02.681Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "TradeDepot": {
@@ -972,7 +967,7 @@
     "job_links": [],
     "text_sample": "TradeDepot Home You need to enable JavaScript to run this app.",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:16.288Z",
+    "last_checked": "2026-12-04T06:35:02.370Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "Gokada": {
@@ -985,7 +980,7 @@
     ],
     "text_sample": "Connection network_error",
     "http_status": "network_error",
-    "last_checked": "2026-12-03T05:54:17.658Z",
+    "last_checked": "2026-12-04T06:35:03.747Z",
     "last_change_seen": "2026-11-13 (Page modified)"
   },
   "Topship": {
@@ -995,7 +990,7 @@
     "job_links": [],
     "text_sample": "Topship Africa: Local & International Delivery Service You need to enable JavaScript to run this app.",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:19.335Z",
+    "last_checked": "2026-12-04T06:35:04.277Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "uLesson Education": {
@@ -1005,7 +1000,7 @@
     "job_links": [],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:19.415Z",
+    "last_checked": "2026-12-04T06:35:04.338Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Glovo Nigeria": {
@@ -1031,7 +1026,7 @@
     ],
     "text_sample": "About Us - Glovo Search for: Saved jobs 0 About Us Life at Glovo Our Teams Tech @ Glovo Careers Redefining what’s possible. At Glovo, we’re a tech company on a mission: transforming the way people get what they want, exactly when they want it &#8211; whether it’s food, essentials, or anything in bet",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:17.130Z",
+    "last_checked": "2026-12-04T06:35:03.662Z",
     "last_change_seen": "2026-11-29 (Page modified)"
   },
   "Sendbox": {
@@ -1041,7 +1036,7 @@
     "job_links": [],
     "text_sample": "Connection network_error",
     "http_status": "network_error",
-    "last_checked": "2026-12-03T05:54:18.769Z",
+    "last_checked": "2026-12-04T06:35:03.861Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "9mobile (EMTS)": {
@@ -1051,7 +1046,7 @@
     "job_links": [],
     "text_sample": "Connection timeout",
     "http_status": "timeout",
-    "last_checked": "2026-12-03T05:54:17.248Z",
+    "last_checked": "2026-12-04T06:35:03.752Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "PrepClass": {
@@ -1061,7 +1056,7 @@
     "job_links": [],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:19.923Z",
+    "last_checked": "2026-12-04T06:35:05.021Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Semicolon Africa": {
@@ -1071,7 +1066,7 @@
     "job_links": [],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:19.677Z",
+    "last_checked": "2026-12-04T06:35:04.944Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Decagon": {
@@ -1084,7 +1079,7 @@
     ],
     "text_sample": "Decagon Honours Program Home The Program Career Accelerator Fees Contact Apply 404 Page Not Found Sorry, the page you&#x27;re looking for doesn&#x27;t exist or has been moved. 🏠 Go Home ← Go Back Preparing the next generation of African leaders. Four years. One complete education. Apply Now Pages H",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:20.278Z",
+    "last_checked": "2026-12-04T06:35:05.734Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "Catapult (Catapult.ng)": {
@@ -1094,7 +1089,7 @@
     "job_links": [],
     "text_sample": "Connection network_error",
     "http_status": "network_error",
-    "last_checked": "2026-12-03T05:54:20.351Z",
+    "last_checked": "2026-12-04T06:35:06.645Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "SmallSmall (RentSmallSmall)": {
@@ -1104,7 +1099,7 @@
     "job_links": [],
     "text_sample": "SmallSmall --> inside ) -->",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:20.341Z",
+    "last_checked": "2026-12-04T06:35:05.786Z",
     "last_change_seen": "2026-11-20 (Page modified)"
   },
   "CutStruct Technology": {
@@ -1114,7 +1109,7 @@
     "job_links": [],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:20.204Z",
+    "last_checked": "2026-12-04T06:35:05.637Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Bumpa": {
@@ -1124,7 +1119,7 @@
     "job_links": [],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:20.820Z",
+    "last_checked": "2026-12-04T06:35:06.890Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Alerzo": {
@@ -1134,7 +1129,7 @@
     "job_links": [],
     "text_sample": "Connection timeout",
     "http_status": "timeout",
-    "last_checked": "2026-12-03T05:54:25.289Z",
+    "last_checked": "2026-12-04T06:35:11.371Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Estate Intel": {
@@ -1144,7 +1139,7 @@
     "job_links": [],
     "text_sample": "undefined - Real Estate Market Research and Data for Africa oga | Estate Intel - Real Estate Market Research and Data for Nigerian and Africa",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:20.483Z",
+    "last_checked": "2026-12-04T06:35:05.967Z",
     "last_change_seen": "2026-11-13 (Page modified)"
   },
   "Shuttlers": {
@@ -1154,7 +1149,7 @@
     "job_links": [],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:20.717Z",
+    "last_checked": "2026-12-04T06:35:05.907Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Vendease": {
@@ -1164,7 +1159,7 @@
     "job_links": [],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:21.061Z",
+    "last_checked": "2026-12-04T06:35:06.234Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Kobo360": {
@@ -1174,7 +1169,7 @@
     "job_links": [],
     "text_sample": "Connection timeout",
     "http_status": "timeout",
-    "last_checked": "2026-12-03T05:54:26.131Z",
+    "last_checked": "2026-12-04T06:35:11.777Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Moove Africa": {
@@ -1184,7 +1179,7 @@
     "job_links": [],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:21.167Z",
+    "last_checked": "2026-12-04T06:35:08.140Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "AltSchool Africa / TalentQL": {
@@ -1199,7 +1194,7 @@
     ],
     "text_sample": "Corporate Training &amp; Team Upskilling | AltSchool Africa Skip to content APPLY TODAY ENROLLMENT FOR DECEMBER 2026 COHORT ONGOING&nbsp; Search Programs Schools Pathways For Business Impact Login Join for free Programs View All Explore AltSchool's learning programs Flexible, structured programs bui",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:24.044Z",
+    "last_checked": "2026-12-04T06:35:08.131Z",
     "last_change_seen": "2026-11-26 (Page modified)"
   },
   "Cregital": {
@@ -1207,9 +1202,9 @@
     "careers_url": "https://cregital.com/careers",
     "content_hash": "unreachable",
     "job_links": [],
-    "text_sample": "Connection network_error",
-    "http_status": "network_error",
-    "last_checked": "2026-12-03T05:54:22.354Z",
+    "text_sample": "Connection timeout",
+    "http_status": "timeout",
+    "last_checked": "2026-12-04T06:35:14.907Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Softcom (Eyowo)": {
@@ -1219,7 +1214,7 @@
     "job_links": [],
     "text_sample": "Connection timeout",
     "http_status": "timeout",
-    "last_checked": "2026-12-03T05:54:30.362Z",
+    "last_checked": "2026-12-04T06:35:17.139Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Venture Garden Group (VGG)": {
@@ -1229,7 +1224,7 @@
     "job_links": [],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:22.221Z",
+    "last_checked": "2026-12-04T06:35:09.026Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Anakle": {
@@ -1239,7 +1234,7 @@
     "job_links": [],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:21.364Z",
+    "last_checked": "2026-12-04T06:35:08.354Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Andela Nigeria": {
@@ -1251,7 +1246,7 @@
     ],
     "text_sample": "Work. Learn. Connect. Grow. Solutions Solutions Agentic engineering assessment Assess Agentic engineering assessment Measure how engineers work with AI and what will help teams move forward. Explore the assessment Assessment methodology The three-part assessment Diagnostic report Build agentic engin",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:21.358Z",
+    "last_checked": "2026-12-04T06:35:08.185Z",
     "last_change_seen": "2026-11-30 (Page modified)"
   },
   "eTranzact International Plc": {
@@ -1261,7 +1256,7 @@
     "job_links": [],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:22.516Z",
+    "last_checked": "2026-12-04T06:35:09.471Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Terragon Group": {
@@ -1275,7 +1270,7 @@
     ],
     "text_sample": "Careers - Terragon Group Terragon Group Solutions INDUSTRIES Financial Services Increase customer lifetime value FMCG Improve customer experience Retail Increase repeat purchase OBJECTIVES Reach &amp; Awareness Reach more people with less spend Acquisition &amp; Growth Convert more leads Retention &",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:22.379Z",
+    "last_checked": "2026-12-04T06:35:09.512Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "Co-Creation Hub (CcHUB)": {
@@ -1290,7 +1285,7 @@
     ],
     "text_sample": "Careers - Co-creation HUB Africa (CcHUB) : Co-creation HUB Africa (CcHUB) --> --> --> ­ ­ ­ ­ Security Verification Please verify you're human to continue Loading verification... One-time verification: This verification will be remembered permanently About us Meet the team Board Members Areas of Foc",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:23.619Z",
+    "last_checked": "2026-12-04T06:35:09.947Z",
     "last_change_seen": "2026-11-13 (Page modified)"
   },
   "Delivery Associates Nigeria": {
@@ -1321,7 +1316,7 @@
     ],
     "text_sample": "Careers | Delivery Associates Impact Areas Impact Areas Education Education Government Government Health Health Philanthropy Philanthropy Sustainability Sustainability Capabilities Capabilities AI AI Strategy Strategy Program Management Program Management Delivery Delivery Measurement &amp; Evaluati",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:21.389Z",
+    "last_checked": "2026-12-04T06:35:08.162Z",
     "last_change_seen": "2026-11-30 (Page modified)"
   },
   "Genesys Tech Hub": {
@@ -1331,7 +1326,7 @@
     "job_links": [],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:23.861Z",
+    "last_checked": "2026-12-04T06:35:08.652Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Chams Holding Plc": {
@@ -1341,7 +1336,7 @@
     "job_links": [],
     "text_sample": "Connection network_error",
     "http_status": "network_error",
-    "last_checked": "2026-12-03T05:54:23.018Z",
+    "last_checked": "2026-12-04T06:35:13.205Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Vatebra Limited": {
@@ -1355,7 +1350,7 @@
     ],
     "text_sample": "Careers | Vatebra Company Company About Vatebra Subsidiaries ISO Policy Privacy Policy Blog Services Careers Contact Talk To Our Team Africa presence Nigeria HQ Ghana Presence Kenya Presence Sierra Leone Presence Liberia Presence Gambia Presence Enterprise technology partner building secure, scalabl",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:23.467Z",
+    "last_checked": "2026-12-04T06:35:13.283Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "Zone (formerly AppZone)": {
@@ -1376,7 +1371,7 @@
     ],
     "text_sample": "Careers | Zone Payment Network Talent Community See Open Roles Who We Are Connect to the future Join us to build the bridge to an exciting and audacious new world powered entirely by digital equivalents of processes, information, assets, communication, and intelligence. Explore Open Roles &quot;Join",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:22.704Z",
+    "last_checked": "2026-12-04T06:35:09.245Z",
     "last_change_seen": "2026-11-19 (Page modified)"
   },
   "Sidmach Technologies": {
@@ -1393,7 +1388,7 @@
     ],
     "text_sample": "Careers - Sidmach Product Spotlight: eStudy - Official WASSCE (SC/PC) Preparatory Tool for Students Home Company About Mission, Vision and Values Board of Directors Management Team Why Work wth Us Careers Our Solutions Education eStudy Edustat Portal Academy Luminate Results Verification Custom Solu",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:27.084Z",
+    "last_checked": "2026-12-04T06:35:15.787Z",
     "last_change_seen": "2026-12-03 (Page modified)"
   },
   "Quanteq Technology Services": {
@@ -1403,7 +1398,7 @@
     "job_links": [],
     "text_sample": "Connection network_error",
     "http_status": "network_error",
-    "last_checked": "2026-12-03T05:54:24.116Z",
+    "last_checked": "2026-12-04T06:35:13.538Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Ventures Platform": {
@@ -1416,7 +1411,7 @@
     ],
     "text_sample": "Ventures Platform | Careers Ventures Platform Closes Pan-African Fund II at $84M Read more Arrow Right Home About Our Team 2023 Impact Report Founders Support How we Invest Portfolio Stories Careers Apply Arrow Right The world needs you to make an impact More than just your payslip! We are building ",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:22.225Z",
+    "last_checked": "2026-12-04T06:35:09.131Z",
     "last_change_seen": "2026-11-12 (Page modified)"
   },
   "Signal Alliance Technology Holding": {
@@ -1426,7 +1421,7 @@
     "job_links": [],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:24.985Z",
+    "last_checked": "2026-12-04T06:35:14.175Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Inlaks Computers": {
@@ -1443,7 +1438,7 @@
     ],
     "text_sample": "Careers - Inlaks | Information Technology Systems Integrator 1611 Adeola Hopewell Street, Victoria Island, Lagos, Nigeria +2347026680111 info@inlaks.com www.inlaks.com Primary Menu Home About About Inlaks Business Philosophy Our Policies Our Team Board of Directors Management Awards &#038; Achieveme",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:23.684Z",
+    "last_checked": "2026-12-04T06:35:13.349Z",
     "last_change_seen": "2026-11-23 (Page modified)"
   },
   "Precise Financial Systems (PFS)": {
@@ -1453,7 +1448,7 @@
     "job_links": [],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:22.734Z",
+    "last_checked": "2026-12-04T06:35:11.617Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Future Software Craft (Futuresoft)": {
@@ -1467,7 +1462,7 @@
     ],
     "text_sample": "CAREERS &#8211; Welcome To Futuresoft Nigeria Yaba, Lagos Nigeria 9am - 5:30pm Mon - Fri info@futuresoft-ng.com +2348186572391 GET A FREE QUOTE Home Services A Full Service Marketing Digital Marketing Strategy Website Design &#038; Development Brand Strategy &#038; Design B Social Media Marketing &#",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:24.141Z",
+    "last_checked": "2026-12-04T06:35:14.388Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "Computer Warehouse Group (CWG Plc)": {
@@ -1495,7 +1490,7 @@
     ],
     "text_sample": "Company About CWG CWG at a glance Awards Award-winning solutions, powering pan-Africa Partners Empowering growth through expert insights and advisory Mission, Vision &amp; Values Supporting Innovation and a Forward Thinking Africa Impact Empowering tech frontiers Regions Our companies, our success L",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:25.576Z",
+    "last_checked": "2026-12-04T06:35:13.218Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "The Nest Innovation Technology Park": {
@@ -1505,7 +1500,7 @@
     "job_links": [],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:25.806Z",
+    "last_checked": "2026-12-04T06:35:15.751Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Impact Hub Lagos": {
@@ -1515,7 +1510,7 @@
     "job_links": [],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:25.886Z",
+    "last_checked": "2026-12-04T06:35:15.450Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Wennovate": {
@@ -1525,7 +1520,7 @@
     "job_links": [],
     "text_sample": "Connection network_error",
     "http_status": "network_error",
-    "last_checked": "2026-12-03T05:54:25.608Z",
+    "last_checked": "2026-12-04T06:35:15.854Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "DevCenter Innovation": {
@@ -1541,7 +1536,7 @@
     ],
     "text_sample": "Hire a Vetted, Performance-Managed Developer | Gigson Custom code > Head) --> Skip to content Looking for work? Go to Gigson for developers → Gigson by Devcenter Forward deployed engineers Managed developers Customers Hire a developer Menu Forward deployed engineers Managed developers Customers Hire",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:24.132Z",
+    "last_checked": "2026-12-04T06:35:15.701Z",
     "last_change_seen": "2026-11-14 (Page modified)"
   },
   "Tenece Professional Services": {
@@ -1568,7 +1563,7 @@
     ],
     "text_sample": "Careers - Tenece Professional Services Limited Skip to content Tenece Professional Services Limited Home About Us Who We Are Our Team Awards Careers Products &#038; Services Partners Clients Media News Blog Home About Us Who We Are Our Team Awards Careers Products &#038; Services Partners Clients Me",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:25.059Z",
+    "last_checked": "2026-12-04T06:35:15.241Z",
     "last_change_seen": "2026-11-26 (Page modified)"
   },
   "Layer3 Nigeria": {
@@ -1581,7 +1576,7 @@
     ],
     "text_sample": "Leading Technology Solutions Provider in Nigeria | Layer3 Enterprise Small business Individuals Company Industries Solutions Contact Us Join our team We are people's people We're a mission-driven team with a passion for making career resources more accessible so everyone has what they need to succee",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:27.277Z",
+    "last_checked": "2026-12-04T06:35:16.695Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "Chipper Cash (Nigeria Tech Hub)": {
@@ -1595,7 +1590,7 @@
     ],
     "text_sample": "Give The World New Ways to Transact Products Payments Send &amp; Receive Cash Cash Transfer in a Few Taps Chipper Card Digital Card for Your Digital Life Investing Invest: Stocks Start Investing with USD Business Enterprise Bulk Payments and Collections across Africa Zoona Remittances and Cash Servi",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:25.977Z",
+    "last_checked": "2026-12-04T06:35:16.599Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "LoftyInc Allied Partners": {
@@ -1605,7 +1600,7 @@
     "job_links": [],
     "text_sample": "Connection network_error",
     "http_status": "network_error",
-    "last_checked": "2026-12-03T05:54:26.341Z",
+    "last_checked": "2026-12-04T06:35:16.931Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Aladdin Digital Bank": {
@@ -1615,7 +1610,7 @@
     "job_links": [],
     "text_sample": "",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:26.574Z",
+    "last_checked": "2026-12-04T06:35:16.604Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "Leadspace": {
@@ -1625,7 +1620,7 @@
     "job_links": [],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:26.036Z",
+    "last_checked": "2026-12-04T06:35:16.013Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Netcom Africa": {
@@ -1640,7 +1635,7 @@
     ],
     "text_sample": "Careers &#8211; Netcom Africa Skip to content About Us About Us Clients Services ENTERPRISE SECURITY MANAGED IT SERVICES IT Consultancy On-site Support Remote IT Support STRATEGY ANALYTICS INFRASTRUCTURE SERVICES ENTERPRISE TECHNOLOGY Industries News Blog Careers Contact Menu About Us About Us Clien",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:26.323Z",
+    "last_checked": "2026-12-04T06:35:16.530Z",
     "last_change_seen": "2026-11-29 (Page modified)"
   },
   "Swipha (Swiss Pharma)": {
@@ -1650,7 +1645,7 @@
     "job_links": [],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:26.207Z",
+    "last_checked": "2026-12-04T06:35:16.951Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Google for Startups Accelerator Africa (Lagos Hub)": {
@@ -1660,7 +1655,7 @@
     "job_links": [],
     "text_sample": "Google for Startups Accelerator: Africa for Startups Jump to content for Startups Programs Cloud credits Products Gemini Gemini kit Gemini multimedia library Alumni About Stories Directory About us Programs Cloud credits Products Gemini Gemini Go further faster with Gemini Gemini kit Gemini multimed",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:25.840Z",
+    "last_checked": "2026-12-04T06:35:16.850Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "Klasha": {
@@ -1670,7 +1665,7 @@
     "job_links": [],
     "text_sample": "403 Forbidden - Marked for manual review",
     "http_status": 403,
-    "last_checked": "2026-12-03T05:54:26.466Z",
+    "last_checked": "2026-12-04T06:35:17.023Z",
     "last_change_seen": "Access restricted (403 Forbidden)"
   },
   "ARM Labs Lagos Techstars Accelerator": {
@@ -1682,7 +1677,7 @@
     ],
     "text_sample": "Startup Accelerator Programs &amp; Funding | Techstars Join Us Portfolio Locations I Am... Resources About Techstars Apply Today ACCELERATORS Techstars Accelerators Whether you&#x27;re building in a specialized industry or a thriving startup city, Techstars Accelerators connect you with the network,",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:25.814Z",
+    "last_checked": "2026-12-04T06:35:17.066Z",
     "last_change_seen": "2026-12-03 (Page modified)"
   },
   "Yellow Card Financial (Nigeria)": {
@@ -1692,7 +1687,7 @@
     "job_links": [],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:26.993Z",
+    "last_checked": "2026-12-04T06:35:17.264Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Kippa": {
@@ -1702,20 +1697,20 @@
     "job_links": [],
     "text_sample": "Connection network_error",
     "http_status": "network_error",
-    "last_checked": "2026-12-03T05:54:26.524Z",
+    "last_checked": "2026-12-04T06:35:17.086Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Smile Identity (Nigeria)": {
     "company": "Smile Identity (Nigeria)",
     "careers_url": "https://www.usesmileid.com/careers",
-    "content_hash": "aff075aef410381e",
+    "content_hash": "6242b48ea361404f",
     "job_links": [
       "/careers"
     ],
     "text_sample": "AI-powered Identity Verification for the Next Billion Users Cookie Preferences We value your privacy We use cookies to provide secure identity verification, analyze site traffic, and improve your experience. Necessary Always Active Required for core site functions and fraud prevention. Analytics Hel",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:27.174Z",
-    "last_change_seen": "2026-11-20 (Page modified)"
+    "last_checked": "2026-12-04T06:35:17.676Z",
+    "last_change_seen": "2026-12-04 (Page modified)"
   },
   "Microsoft ADC (African Development Centre)": {
     "company": "Microsoft ADC (African Development Centre)",
@@ -1733,7 +1728,7 @@
     ],
     "text_sample": "Home | Microsoft Careers https://uhf.microsoft.com/en-US/shell/html/MSActionCenter?headerId=GlobalCareersPCSHeaderprod https://careers.microsoft.com/bin/msft/searchheader https://careers.microsoft.com/v2/global/en/sign-in.html https://careers.microsoft.com/v2/ca/fr/connexion.html https://cdn.careers",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:26.195Z",
+    "last_checked": "2026-12-04T06:35:17.223Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "Herconomy": {
@@ -1743,7 +1738,7 @@
     "job_links": [],
     "text_sample": "403 Forbidden - Marked for manual review",
     "http_status": 403,
-    "last_checked": "2026-12-03T05:54:27.082Z",
+    "last_checked": "2026-12-04T06:35:17.519Z",
     "last_change_seen": "Access restricted (403 Forbidden)"
   },
   "Luno Nigeria": {
@@ -1780,7 +1775,7 @@
     ],
     "text_sample": "Luno Careers - Bigger picture thinking by bigger picture people Individual Business Market Sign in Sign up Buy and sell crypto Invest in tokenised stocks Diversify with bundles Spend with crypto Use the rand on-chain Stake &amp; grow crypto Earn with crypto Shariah-compliant crypto investing Anthrop",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:26.651Z",
+    "last_checked": "2026-12-04T06:35:17.118Z",
     "last_change_seen": "2026-12-02 (Page modified)"
   },
   "Brassical Tech": {
@@ -1790,7 +1785,7 @@
     "job_links": [],
     "text_sample": "--> Brassical - Estonia's Premier Entertainment Brass Band",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:27.496Z",
+    "last_checked": "2026-12-04T06:35:18.134Z",
     "last_change_seen": "2026-11-12 (Page modified)"
   },
   "Duplo": {
@@ -1813,7 +1808,7 @@
     ],
     "text_sample": "Duplo Careers: Join Our Thriving Team Skip to content Products Close Products Open Products Features Close Features Open Features Company Close Company Open Company Pricing Resources Close Resources Open Resources Contact Us Products Explore Duplo’s range of powerful end-to-end products that resonat",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:31.007Z",
+    "last_checked": "2026-12-04T06:35:21.506Z",
     "last_change_seen": "2026-11-25 (Page modified)"
   },
   "Pivo Africa": {
@@ -1823,7 +1818,7 @@
     "job_links": [],
     "text_sample": "The Pokies Net Casino ✔️ Online Pokies Australia for Real Money The Pokies Net Casino Australia: thepokies net 119 in 2026 🎰 Play at The Pokies Net Casino Pokies Net casino combines traditional reel entertainment, contemporary video slots and browser-based gaming within a website developed around A",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:28.092Z",
+    "last_checked": "2026-12-04T06:35:18.729Z",
     "last_change_seen": "2026-12-02 (Page modified)"
   },
   "Releaf": {
@@ -1833,7 +1828,7 @@
     "job_links": [],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:28.008Z",
+    "last_checked": "2026-12-04T06:35:18.155Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "SeamlessHR": {
@@ -1847,7 +1842,7 @@
     ],
     "text_sample": "Become a Seamstar - SeamlessHR Skip to content Product Close Product Open Product For Office-Based Teams HRMS One management system to streamline all HR processes. Performance Enable a performance driven culture. Time Management Keep your workforce accountable. Payroll Payroll management and financi",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:28.188Z",
+    "last_checked": "2026-12-04T06:35:18.760Z",
     "last_change_seen": "2026-11-12 (Page modified)"
   },
   "Bento Africa": {
@@ -1857,7 +1852,7 @@
     "job_links": [],
     "text_sample": "Connection timeout",
     "http_status": "timeout",
-    "last_checked": "2026-12-03T05:54:36.082Z",
+    "last_checked": "2026-12-04T06:35:26.140Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Termii": {
@@ -1871,7 +1866,7 @@
     ],
     "text_sample": "Careers: Build the infrastructure institutions run on · Termii Skip to content Product Industries Devs Pricing Company Resources Sign in Get started Careers at Termii Build the infrastructure institutions run on. At Termii, we&#39;re building communications infrastructure that powers businesses acro",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:27.443Z",
+    "last_checked": "2026-12-04T06:35:17.733Z",
     "last_change_seen": "2026-11-26 (Page modified)"
   },
   "Ventures Platform Foundation": {
@@ -1881,7 +1876,7 @@
     "job_links": [],
     "text_sample": "Connection network_error",
     "http_status": "network_error",
-    "last_checked": "2026-12-03T05:54:27.894Z",
+    "last_checked": "2026-12-04T06:35:18.401Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Sendchamp": {
@@ -1891,7 +1886,7 @@
     "job_links": [],
     "text_sample": "Sendchamp - Communication platform for SMS, Voice, Whatsapp &amp; OTPs Products CHANNELS SMS Send SMS seamlessly at the best rate via the best route to your customers Email Send emails to your customers with high deliverability Whatsapp Engage your customers via Whatsapp at ease Voice Add voice capa",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:27.891Z",
+    "last_checked": "2026-12-04T06:35:17.918Z",
     "last_change_seen": "2026-11-12 (Page modified)"
   },
   "Engage (Engage Messaging)": {
@@ -1901,7 +1896,7 @@
     "job_links": [],
     "text_sample": "Connection timeout",
     "http_status": "timeout",
-    "last_checked": "2026-12-03T05:54:36.277Z",
+    "last_checked": "2026-12-04T06:35:26.520Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Vigipay": {
@@ -1911,7 +1906,7 @@
     "job_links": [],
     "text_sample": "vigipay.com&nbsp;-&nbsp;This website is for sale!&nbsp;-&nbsp;Payment Gateway,Cross Border Payments,FinTech Security,Fraud Prevention Software,Secure B2B Payments Resources and Information.",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:28.362Z",
+    "last_checked": "2026-12-04T06:35:18.272Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "DevCareer": {
@@ -1921,7 +1916,7 @@
     "job_links": [],
     "text_sample": "--> DevCareer",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:28.371Z",
+    "last_checked": "2026-12-04T06:35:18.784Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "MyCover.ai": {
@@ -1931,7 +1926,7 @@
     "job_links": [],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:28.810Z",
+    "last_checked": "2026-12-04T06:35:19.119Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Farmcrowdy": {
@@ -1941,7 +1936,7 @@
     "job_links": [],
     "text_sample": "Connection network_error",
     "http_status": "network_error",
-    "last_checked": "2026-12-03T05:54:28.404Z",
+    "last_checked": "2026-12-04T06:35:18.808Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Octamile": {
@@ -1956,7 +1951,7 @@
     ],
     "text_sample": "Careers at Octamile Inc. --> Products Embedded Insurance APIs for non-insurance businesses to sell Insurance Automated Claims Fast-track your Claims Vehicle History and Valuation Get vehicle history and real-time market value Inspections AI vehicle inspection from a browser link Insurance Reminder S",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:28.313Z",
+    "last_checked": "2026-12-04T06:35:18.675Z",
     "last_change_seen": "2026-11-14 (Page modified)"
   },
   "OneCard Nigeria": {
@@ -1966,7 +1961,7 @@
     "job_links": [],
     "text_sample": "Connection network_error",
     "http_status": "network_error",
-    "last_checked": "2026-12-03T05:54:29.043Z",
+    "last_checked": "2026-12-04T06:35:19.479Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Casava": {
@@ -1982,7 +1977,7 @@
     ],
     "text_sample": "Careers at Casava Skip to content Personal Device ₦400,000 for ₦231 a week Health From ₦1,600 a month Accident From ₦1,042 a month Auto Car third party ₦15,000 a year Home insurance ₦4M for ₦770 a week Building From ₦129,655 a year in Lagos Travel 15 days in Europe for ₦27,500 Term Life ₦2.5M for ₦1",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:29.357Z",
+    "last_checked": "2026-12-04T06:35:19.731Z",
     "last_change_seen": "2026-12-03 (Page modified)"
   },
   "ThriveAgric": {
@@ -1992,9 +1987,9 @@
     "job_links": [
       "/about-us/career-page"
     ],
-    "text_sample": "Connection 404",
-    "http_status": 404,
-    "last_checked": "2026-12-03T05:54:28.502Z",
+    "text_sample": "404: This page could not be found About Us Vision &amp; Mission Theory of Change Management Values Advisors Join The Family Our Work What We Do Our Technology Our Process Our Impact Farmer Stories Partner Stories Impact Map Our Resources Hectare Reports Gallery FAQ Press &amp; Media Contact Us About",
+    "http_status": 200,
+    "last_checked": "2026-12-04T06:35:19.141Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "Upperlink Limited": {
@@ -2004,7 +1999,7 @@
     "job_links": [],
     "text_sample": "Upperlink - Payments Gateway Provider and Domain Names Registrar",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:30.660Z",
+    "last_checked": "2026-12-04T06:35:20.341Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "Ingressive For Good (I4G)": {
@@ -2014,7 +2009,7 @@
     "job_links": [],
     "text_sample": "Connection timeout",
     "http_status": "timeout",
-    "last_checked": "2026-12-03T05:54:36.894Z",
+    "last_checked": "2026-12-04T06:35:27.134Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Rubies Bank (Highstreet Microfinance)": {
@@ -2024,7 +2019,7 @@
     "job_links": [],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:29.855Z",
+    "last_checked": "2026-12-04T06:35:20.824Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "CoralPay Technologies": {
@@ -2034,7 +2029,7 @@
     "job_links": [],
     "text_sample": "CoralPay",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:30.168Z",
+    "last_checked": "2026-12-04T06:35:20.755Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "Curacel": {
@@ -2057,7 +2052,7 @@
     ],
     "text_sample": "Curacel - AI-powered Insurance Infrastructure Webinar Put AI Agents to Work in Insurance in 2027! ↗ Home Products Curacel Support AI Automate claims support and routing with AI-powered chat. Curacel Extract AI Turn claim documents into structured data instantly Grow Travel Get the perfect travel ins",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:28.741Z",
+    "last_checked": "2026-12-04T06:35:19.088Z",
     "last_change_seen": "2026-12-02 (Page modified)"
   },
   "Verve International": {
@@ -2067,7 +2062,7 @@
     "job_links": [],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:32.777Z",
+    "last_checked": "2026-12-04T06:35:21.741Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Coronation Merchant Bank": {
@@ -2077,7 +2072,7 @@
     "job_links": [],
     "text_sample": "Connection network_error",
     "http_status": "network_error",
-    "last_checked": "2026-12-03T05:54:31.147Z",
+    "last_checked": "2026-12-04T06:35:21.627Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Sparkle Nigeria": {
@@ -2089,7 +2084,7 @@
     ],
     "text_sample": "Careers @ Sparkle - a lifestyle and financial ecosystem providing seamless solutions to Nigeria’s retailers, SMEs and individuals. Personal Business Events Features Features Sparkle as a Service Our most important feature (Coming Soon) Sparkle API Documentation Setup and build fintech apps (Coming S",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:30.792Z",
+    "last_checked": "2026-12-04T06:35:21.324Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "Quickteller": {
@@ -2099,7 +2094,7 @@
     "job_links": [],
     "text_sample": "Quickteller You need to enable JavaScript on your browser to run Quickteller or download Quickteller mobile app from Google Play or App Store If you are using Opera mini mobile browser, follow these steps to enable JavaScript: Step 1: Click on the Opera mini icon on the lower right of your screen St",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:32.477Z",
+    "last_checked": "2026-12-04T06:35:23.108Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "Kuda Microfinance Bank": {
@@ -2109,7 +2104,7 @@
     "job_links": [],
     "text_sample": "Connection 406",
     "http_status": 406,
-    "last_checked": "2026-12-03T05:54:30.415Z",
+    "last_checked": "2026-12-04T06:35:20.716Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Stanbic IBTC Pension Managers": {
@@ -2124,15 +2119,14 @@
     ],
     "text_sample": "Give us your feedback Please help us improve the site experience for future visits by taking 2 minutes to complete this short survey Click here > Give us your feedback --> Careers Visit our other global sites Select your country Americas Argentina Brazil United States of America Europe &amp; Asia Pa",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:33.460Z",
+    "last_checked": "2026-12-04T06:35:22.388Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "Chapel Hill Denham": {
     "company": "Chapel Hill Denham",
     "careers_url": "https://chapelhilldenham.com/careers",
-    "content_hash": "1947d627a8d6e741",
+    "content_hash": "2595a7eb96210ff3",
     "job_links": [
-      "https://admin.nigeriasme.ng/careers/",
       "https://chapelhilldenham.com/careers/",
       "https://chapelhilldenham.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fchapelhilldenham.com%2Fcareers%2F",
       "https://chapelhilldenham.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fchapelhilldenham.com%2Fcareers%2F&#038;format=xml",
@@ -2145,10 +2139,10 @@
       "/careers-at-chapel-hill-denham/management-development-programme/",
       "/careers-at-chapel-hill-denham/internships/"
     ],
-    "text_sample": "Careers at Chapel Hill Denham - Chapel Hill Denham &#10005; The Firm Overview Our Culture and Values Leadership Awards What We Do Investment Banking Investment Management Securities Trading Alternative Investments Wealth Management Our Impact News &#038; Insights News Insights Press Releases Careers",
+    "text_sample": "Careers at Chapel Hill Denham - Chapel Hill Denham --> --> --> --> --> --> --> --> &#10005; The Firm Overview Our Culture and Values Leadership Awards What We Do Investment Banking Investment Management Securities Trading Alternative Investments Wealth Management Our Impact News &#038; Insights News",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:33.919Z",
-    "last_change_seen": "2026-12-03 (Page modified)"
+    "last_checked": "2026-12-04T06:35:23.168Z",
+    "last_change_seen": "2026-12-04 (Page modified)"
   },
   "Africa Prudential Plc": {
     "company": "Africa Prudential Plc",
@@ -2157,7 +2151,7 @@
     "job_links": [],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:32.998Z",
+    "last_checked": "2026-12-04T06:35:22.980Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "FBNQuest Merchant Bank": {
@@ -2172,18 +2166,21 @@
     ],
     "text_sample": "Careers | Quest Merchant Bank Skip to main content About Our Solutions Resources News &amp; Insights Bank with Us Contact Us Loading... Quest Merchant Bank delivers premier merchant banking solutions across Corporate and Investment Banking, Wealth Management, and Global Markets. Licensed by Central ",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:32.280Z",
+    "last_checked": "2026-12-04T06:35:22.828Z",
     "last_change_seen": "Initial snapshot captured"
   },
   "UNICEF - REMOTE backend dev - Digital Inclusion Di": {
     "company": "UNICEF - REMOTE backend dev - Digital Inclusion Di",
     "careers_url": "https://news.ycombinator.com/item?id=50349615",
-    "content_hash": "unreachable",
-    "job_links": [],
-    "text_sample": "Connection 419",
-    "http_status": 419,
-    "last_checked": "2026-12-03T05:54:33.181Z",
-    "last_change_seen": "Unreachable / connection error"
+    "content_hash": "8a671590ed247e07",
+    "job_links": [
+      "jobs",
+      "https:&#x2F;&#x2F;jobs.unicef.org&#x2F;en-us&#x2F;job&#x2F;596538&#x2F;consultancy-connectivity-credits-backend-software-engineering-consultantdigital-impact-divisiongeneva-ch6-months-remote"
+    ],
+    "text_sample": "UNICEF - REMOTE backend dev - Digital Inclusion Division, Connectivity Credits W... | Hacker News Hacker News new | past | comments | ask | show | jobs | submit login harrywilsontypi 30 days ago | parent | context | favorite | on: Ask HN: Who is hiring? (November 2026) UNICEF - REMOTE backend dev - ",
+    "http_status": 200,
+    "last_checked": "2026-12-04T06:35:23.289Z",
+    "last_change_seen": "2026-12-04 (Page modified)"
   },
   "Leadway Assurance (Leadway Tech Hub)": {
     "company": "Leadway Assurance (Leadway Tech Hub)",
@@ -2195,7 +2192,7 @@
     ],
     "text_sample": "Careers and Job Opportunities at Leadway Assurance (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.data-privacy-src= 'https://www.googletagmanager.com",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:34.353Z",
+    "last_checked": "2026-12-04T06:35:23.498Z",
     "last_change_seen": "2026-11-29 (Page modified)"
   },
   "Nibss (Nigeria Inter-Bank Settlement System)": {
@@ -2210,7 +2207,7 @@
     ],
     "text_sample": "Careers - NIBSS Home About-NIBSS Service Payment Services NIBSS Pay NACS (Cheques) NIBSS Instant Payment (NIP) National Payment Stack (NPS) Collections mCash+ Central Pay e-BillsPay NIBSS Direct Debit (NDD) NIBSS Universal Switch NQR Data &#038; Identity Services Name Enquiry VerifyNow USSD Validati",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:35.873Z",
+    "last_checked": "2026-12-04T06:35:25.393Z",
     "last_change_seen": "2026-11-19 (Page modified)"
   },
   "Central Securities Clearing System (CSCS Plc)": {
@@ -2220,7 +2217,7 @@
     "job_links": [],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:36.068Z",
+    "last_checked": "2026-12-04T06:35:27.890Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "AXA Mansard (Digital Innovation Team)": {
@@ -2230,7 +2227,7 @@
     "job_links": [],
     "text_sample": "Connection 404",
     "http_status": 404,
-    "last_checked": "2026-12-03T05:54:32.518Z",
+    "last_checked": "2026-12-04T06:35:23.027Z",
     "last_change_seen": "Unreachable / connection error"
   },
   "Nigerian Exchange Group (NGX Group)": {
@@ -2244,27 +2241,27 @@
       "/careers/our-philosophy/",
       "/careers/"
     ],
-    "text_sample": "Connection timeout",
-    "http_status": "timeout",
-    "last_checked": "2026-12-03T05:54:41.778Z",
+    "text_sample": "Careers - Nigerian Exchange Group Nigerian Exchange Group Nigerian Exchange NGX Regulation NGX Real Estate Facebook Twitter Instagram Linkedin Youtube +234 (700) 225-5649 contactcenter@ngxgroup.com Investor Relations Services Markets Regulation Real Estate Corporate Citizenship Careers Media About A",
+    "http_status": 200,
+    "last_checked": "2026-12-04T06:35:29.883Z",
     "last_change_seen": "2026-11-24 (Page modified)"
   },
   "Location: India (currently travelling within India": {
     "company": "Location: India (currently travelling within India",
     "careers_url": "https://news.ycombinator.com/item?id=50479091",
-    "content_hash": "a830c951d275d215",
+    "content_hash": "67223a08e5cd588b",
     "job_links": [
       "jobs"
     ],
-    "text_sample": "Location: India (currently travelling within India; IST, UTC+5:30) Remote: Yes –... | Hacker News Hacker News new | past | comments | ask | show | jobs | submit login ishanichugh 19 days ago | parent | context | favorite | on: Ask HN: Who is hiring? (November 2026) Location: India (currently travell",
+    "text_sample": "Location: India (currently travelling within India; IST, UTC+5:30) Remote: Yes –... | Hacker News Hacker News new | past | comments | ask | show | jobs | submit login ishanichugh 20 days ago | parent | context | favorite | on: Ask HN: Who is hiring? (November 2026) Location: India (currently travell",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:33.322Z",
-    "last_change_seen": "2026-12-03 (Page modified)"
+    "last_checked": "2026-12-04T06:35:23.335Z",
+    "last_change_seen": "2026-12-04 (Page modified)"
   },
   "Ritual": {
     "company": "Ritual",
     "careers_url": "https://weworkremotely.com/remote-jobs/ritual-software-engineer-intern",
-    "content_hash": "1aff577480fe04f2",
+    "content_hash": "fea5258941498901",
     "job_links": [
       "https://weworkremotely.com/remote-jobs.rss",
       "https://weworkremotely.com/remote-jobs/ritual-software-engineer-intern",
@@ -2297,13 +2294,13 @@
     ],
     "text_sample": "Remote Software Engineer Intern at Ritual Global Payroll Find Jobs Top 100 Remote Companies Top Trending Remote Jobs New! Search by Job Category Programming Full-Stack Programming Front-End Programming Back-End Programming Software Development Design All Design Jobs Product Design UX/UI Design Devop",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:33.586Z",
-    "last_change_seen": "2026-12-03 (Page modified)"
+    "last_checked": "2026-12-04T06:35:23.420Z",
+    "last_change_seen": "2026-12-04 (Page modified)"
   },
   "Pinterest": {
     "company": "Pinterest",
     "careers_url": "https://weworkremotely.com/remote-jobs/pinterest-solutions-engineer-intern-2027-usa",
-    "content_hash": "6d76219d0d121d9f",
+    "content_hash": "c563d61b99beb28f",
     "job_links": [
       "https://weworkremotely.com/remote-jobs.rss",
       "https://weworkremotely.com/remote-jobs/pinterest-solutions-engineer-intern-2027-usa",
@@ -2340,13 +2337,13 @@
     ],
     "text_sample": "Remote Solutions Engineer Intern 2027 (USA) at Pinterest Global Payroll Find Jobs Top 100 Remote Companies Top Trending Remote Jobs New! Search by Job Category Programming Full-Stack Programming Front-End Programming Back-End Programming Software Development Design All Design Jobs Product Design UX/",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:33.944Z",
-    "last_change_seen": "2026-12-03 (Page modified)"
+    "last_checked": "2026-12-04T06:35:23.714Z",
+    "last_change_seen": "2026-12-04 (Page modified)"
   },
   "IndieKidz GmbH": {
     "company": "IndieKidz GmbH",
     "careers_url": "https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/unpaid-internship-ai-stable-diffusion-generative-ai-image-generation-berlin-414857",
-    "content_hash": "06ac60794e10f26c",
+    "content_hash": "519aad8c2b6b1050",
     "job_links": [
       "https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/unpaid-internship-ai-stable-diffusion-generative-ai-image-generation-berlin-414857",
       "https://www.arbeitnow.com/visa-sponsorship-jobs",
@@ -2401,7 +2398,7 @@
     ],
     "text_sample": "Unpaid Internship- AI-Stable diffusion &amp; Generative AI Image generation – IndieKidz GmbH – Berlin | Remote | Arbeitnow Arbeitnow is now in the UK , France and Switzerland Dismiss Close menu Popular Locations Categories Blog About Popular Jobs with Visa Sponsorship Jobs with Salary 4 day work wee",
     "http_status": 200,
-    "last_checked": "2026-12-03T05:54:34.498Z",
-    "last_change_seen": "2026-12-03 (Page modified)"
+    "last_checked": "2026-12-04T06:35:23.750Z",
+    "last_change_seen": "2026-12-04 (Page modified)"
   }
 }

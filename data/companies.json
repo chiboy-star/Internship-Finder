@@ -200,7 +200,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-12-03 (Page modified)",
+    "last_change_seen": "2026-12-04 (Page modified)",
     "alert_count": 0
   },
   {
@@ -877,7 +877,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-12-03 (Page modified)",
+    "last_change_seen": "2026-12-04 (Page modified)",
     "alert_count": 0
   },
   {
@@ -1398,7 +1398,7 @@
     "notes": "Pioneer fiber-optic internet broadband company based in Victoria Island, Lagos. Hires student software engineering trainees.",
     "status": "unverified",
     "watching_status": "unverified",
-    "http_status": 404,
+    "http_status": 500,
     "last_change_seen": "Unreachable / connection error"
   },
   {
@@ -1601,7 +1601,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-11-24 (Page modified)",
+    "last_change_seen": "2026-12-04 (Page modified)",
     "alert_count": 0
   },
   {
@@ -2253,7 +2253,7 @@
     "notes": "Premier digital design and web development agency in Victoria Island, Lagos. Famous for building top fintech corporate portals and accessible web apps.",
     "status": "unverified",
     "watching_status": "unverified",
-    "http_status": "network_error",
+    "http_status": "timeout",
     "last_change_seen": "Unreachable / connection error"
   },
   {
@@ -3043,7 +3043,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-11-20 (Page modified)",
+    "last_change_seen": "2026-12-04 (Page modified)",
     "alert_count": 0
   },
   {
@@ -3560,8 +3560,8 @@
     ],
     "notes": "Agricultural technology enterprise building proprietary farm management software (AOS) and commodity supply chains. Lagos technology office.",
     "status": "verified",
-    "watching_status": "unverified",
-    "http_status": 404,
+    "watching_status": "watching",
+    "http_status": 200,
     "last_change_seen": "Initial snapshot captured",
     "alert_count": 0
   },
@@ -3923,7 +3923,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-12-03 (Page modified)",
+    "last_change_seen": "2026-12-04 (Page modified)",
     "alert_count": 3
   },
   {
@@ -3988,8 +3988,8 @@
     ],
     "notes": "Premier stock exchange and securities clearing infrastructure in Marina, Lagos. High-frequency market data feeds and trading platform software.",
     "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": "timeout",
+    "watching_status": "watching",
+    "http_status": 200,
     "last_change_seen": "2026-11-24 (Page modified)",
     "alert_count": 0
   },
@@ -4011,9 +4011,10 @@
       }
     ],
     "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": 419,
-    "last_change_seen": "Unreachable / connection error"
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "2026-12-04 (Page modified)",
+    "alert_count": 0
   },
   {
     "id": "comp_b6c069c9f2e08409",
@@ -4035,7 +4036,7 @@
     "status": "possible",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-12-03 (Page modified)",
+    "last_change_seen": "2026-12-04 (Page modified)",
     "alert_count": 0
   },
   {
@@ -4058,7 +4059,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-12-03 (Page modified)",
+    "last_change_seen": "2026-12-04 (Page modified)",
     "alert_count": 1
   },
   {
@@ -4081,7 +4082,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-12-03 (Page modified)",
+    "last_change_seen": "2026-12-04 (Page modified)",
     "alert_count": 1
   },
   {
@@ -4104,7 +4105,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-12-03 (Page modified)",
+    "last_change_seen": "2026-12-04 (Page modified)",
     "alert_count": 1
   }
 ]
