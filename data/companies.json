@@ -86,7 +86,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-11-16 (Page modified)",
+    "last_change_seen": "2026-12-05 (Page modified)",
     "alert_count": 0
   },
   {
@@ -200,7 +200,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-12-04 (Page modified)",
+    "last_change_seen": "2026-12-05 (Page modified)",
     "alert_count": 0
   },
   {
@@ -495,7 +495,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-12-03 (Page modified)",
+    "last_change_seen": "2026-12-05 (Page modified)",
     "alert_count": 0
   },
   {
@@ -877,7 +877,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-12-04 (Page modified)",
+    "last_change_seen": "2026-12-05 (Page modified)",
     "alert_count": 0
   },
   {
@@ -1264,7 +1264,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-11-17 (Page modified)",
+    "last_change_seen": "2026-12-05 (Page modified)",
     "alert_count": 0
   },
   {
@@ -1375,7 +1375,7 @@
     "notes": "Public digital infrastructure and cloud services operator with tech operations in Lagos. Regularly accepts university SIWES students.",
     "status": "verified",
     "watching_status": "unverified",
-    "http_status": 404,
+    "http_status": "network_error",
     "last_change_seen": "2026-11-18 (Page modified)",
     "alert_count": 0
   },
@@ -1398,7 +1398,7 @@
     "notes": "Pioneer fiber-optic internet broadband company based in Victoria Island, Lagos. Hires student software engineering trainees.",
     "status": "unverified",
     "watching_status": "unverified",
-    "http_status": 500,
+    "http_status": 404,
     "last_change_seen": "Unreachable / connection error"
   },
   {
@@ -1624,7 +1624,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-12-03 (Page modified)",
+    "last_change_seen": "2026-12-05 (Page modified)",
     "alert_count": 0
   },
   {
@@ -1693,7 +1693,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-12-03 (Page modified)",
+    "last_change_seen": "2026-12-05 (Page modified)",
     "alert_count": 0
   },
   {
@@ -1849,8 +1849,8 @@
     ],
     "notes": "Last-mile on-demand logistics and delivery tech platform in Ilupeju, Lagos. Develops geolocation and dispatch software.",
     "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": "network_error",
+    "watching_status": "watching",
+    "http_status": 200,
     "last_change_seen": "2026-11-13 (Page modified)",
     "alert_count": 0
   },
@@ -2253,7 +2253,7 @@
     "notes": "Premier digital design and web development agency in Victoria Island, Lagos. Famous for building top fintech corporate portals and accessible web apps.",
     "status": "unverified",
     "watching_status": "unverified",
-    "http_status": "timeout",
+    "http_status": "network_error",
     "last_change_seen": "Unreachable / connection error"
   },
   {
@@ -2569,7 +2569,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-12-03 (Page modified)",
+    "last_change_seen": "2026-12-05 (Page modified)",
     "alert_count": 0
   },
   {
@@ -2614,7 +2614,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "2026-12-05 (Page modified)",
     "alert_count": 1
   },
   {
@@ -2861,9 +2861,10 @@
     ],
     "notes": "Startup workspace and community hub in Yaba and Ojodu, Lagos hosting hundreds of Nigerian tech founders and developer collectives.",
     "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable / connection error"
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "2026-12-05 (Page modified)",
+    "alert_count": 0
   },
   {
     "id": "comp_015578181e3bc489",
@@ -3088,7 +3089,7 @@
     "status": "unverified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-12-02 (Page modified)",
+    "last_change_seen": "2026-12-05 (Page modified)",
     "alert_count": 0
   },
   {
@@ -3201,7 +3202,7 @@
     "status": "unverified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-12-02 (Page modified)",
+    "last_change_seen": "2026-12-05 (Page modified)",
     "alert_count": 0
   },
   {
@@ -3742,7 +3743,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-11-19 (Page modified)",
+    "last_change_seen": "2026-12-05 (Page modified)",
     "alert_count": 0
   },
   {
@@ -3785,8 +3786,8 @@
     ],
     "notes": "Consumer payment and bill presentment platform powered by Interswitch in Victoria Island, Lagos. Recruits frontend and mobile developers.",
     "status": "verified",
-    "watching_status": "watching",
-    "http_status": 200,
+    "watching_status": "unverified",
+    "http_status": "network_error",
     "last_change_seen": "Initial snapshot captured",
     "alert_count": 0
   },
@@ -3855,7 +3856,7 @@
     "notes": "Global financial services and insurance group in Victoria Island, Lagos. Hires computer science students for software development SIWES.",
     "status": "unverified",
     "watching_status": "unverified",
-    "http_status": 404,
+    "http_status": "timeout",
     "last_change_seen": "Unreachable / connection error"
   },
   {
@@ -4013,7 +4014,7 @@
     "status": "unverified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-12-04 (Page modified)",
+    "last_change_seen": "2026-12-05 (Page modified)",
     "alert_count": 0
   },
   {
@@ -4034,8 +4035,8 @@
       }
     ],
     "status": "possible",
-    "watching_status": "watching",
-    "http_status": 200,
+    "watching_status": "unverified",
+    "http_status": 429,
     "last_change_seen": "2026-12-04 (Page modified)",
     "alert_count": 0
   },
@@ -4059,7 +4060,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-12-04 (Page modified)",
+    "last_change_seen": "2026-12-05 (Page modified)",
     "alert_count": 1
   },
   {
@@ -4082,7 +4083,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-12-04 (Page modified)",
+    "last_change_seen": "2026-12-05 (Page modified)",
     "alert_count": 1
   },
   {
@@ -4105,7 +4106,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "2026-12-04 (Page modified)",
+    "last_change_seen": "2026-12-05 (Page modified)",
     "alert_count": 1
   }
 ]
