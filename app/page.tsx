@@ -690,6 +690,72 @@ export default function FeedPage() {
         </div>
       ) : (
         <>
+          {/* Step I: "Also search here" Saved-Search Links Box on Lagos Tab (No Scraping) */}
+          {activeTab === 'lagos' && (
+            <section className="mb-6 p-5 sm:p-6 rounded-[12px] border border-hairline-light dark:border-hairline-dark bg-background-light/80 dark:bg-background-dark/80 space-y-4">
+              <div className="flex flex-wrap items-center justify-between gap-2 border-b border-hairline-light dark:border-hairline-dark pb-3">
+                <div>
+                  <span className="editorial-label text-brass-light dark:text-brass-dark">Also Search Here</span>
+                  <h2 className="font-serif text-lg sm:text-xl font-bold text-ink-light dark:text-ink-dark mt-0.5">
+                    Saved Searches — LinkedIn &amp; Nigerian Job Boards
+                  </h2>
+                </div>
+                <span className="text-[11px] text-muted-light dark:text-muted-dark">
+                  Direct search links only (no scraping)
+                </span>
+              </div>
+
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div className="space-y-2">
+                  <span className="editorial-label text-[10px] block">LinkedIn Saved Searches (Lagos)</span>
+                  <div className="flex flex-wrap gap-2">
+                    {[
+                      { label: 'software engineering intern Lagos', url: 'https://www.linkedin.com/jobs/search/?keywords=software%20engineering%20intern&location=Lagos%2C%20Nigeria' },
+                      { label: 'SIWES software Lagos', url: 'https://www.linkedin.com/jobs/search/?keywords=SIWES%20software&location=Lagos%2C%20Nigeria' },
+                      { label: 'frontend developer intern Lagos', url: 'https://www.linkedin.com/jobs/search/?keywords=frontend%20developer%20intern&location=Lagos%2C%20Nigeria' },
+                      { label: 'backend intern Lagos', url: 'https://www.linkedin.com/jobs/search/?keywords=backend%20intern&location=Lagos%2C%20Nigeria' },
+                    ].map((s) => (
+                      <a
+                        key={s.label}
+                        href={s.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center space-x-1.5 px-3 py-1.5 rounded-[8px] border border-hairline-light dark:border-hairline-dark hover:border-brass-light text-xs font-medium text-ink-light dark:text-ink-dark transition-colors"
+                      >
+                        <span>{s.label}</span>
+                        <ExternalLink className="w-3 h-3 text-brass-light dark:text-brass-dark shrink-0" />
+                      </a>
+                    ))}
+                  </div>
+                </div>
+
+                <div className="space-y-2">
+                  <span className="editorial-label text-[10px] block">Nigerian Job Boards</span>
+                  <div className="flex flex-wrap gap-2">
+                    {[
+                      { label: 'Jobberman (Lagos Tech Intern)', url: 'https://www.jobberman.com/jobs/software-data/lagos?q=intern' },
+                      { label: 'MyJobMag (Software Intern Lagos)', url: 'https://www.myjobmag.com/search/jobs?q=software+intern&location=Lagos' },
+                      { label: 'HotNigerianJobs (Software Intern)', url: 'https://www.hotnigerianjobs.com/search?q=software+intern+lagos' },
+                      { label: 'JobGurus (Software Intern Lagos)', url: 'https://www.jobgurus.com.ng/jobs/search?q=software+intern+lagos' },
+                      { label: 'NgCareers (Software Intern Lagos)', url: 'https://ngcareers.com/jobs?q=software+intern&l=Lagos' },
+                    ].map((s) => (
+                      <a
+                        key={s.label}
+                        href={s.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center space-x-1.5 px-3 py-1.5 rounded-[8px] border border-hairline-light dark:border-hairline-dark hover:border-brass-light text-xs font-medium text-ink-light dark:text-ink-dark transition-colors"
+                      >
+                        <span>{s.label}</span>
+                        <ExternalLink className="w-3 h-3 text-brass-light dark:text-brass-dark shrink-0" />
+                      </a>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            </section>
+          )}
+
           {/* Filter Bar (Hick's law compliant with mobile bottom sheet) */}
           <FilterBar
             filters={filters}

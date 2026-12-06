@@ -8,27 +8,27 @@ interface Company {
   careers_url: string;
   city: string;
   region: string;
-  takes_interns: boolean | 'unknown';
-  evidence_url?: string;
-  contacts: any[];
-  notes?: string;
   status?: string;
+  watching_status?: 'watching' | 'manual check' | 'unverified' | 'no site found';
   http_status?: number | string;
-  applicant_system?: string;
-  watching_status?: 'watching' | 'manual check' | 'unverified';
   last_change_seen?: string;
   alert_count?: number;
+  [key: string]: any;
 }
 
-interface Snapshot {
+interface BaselineLink {
   company: string;
-  careers_url: string;
+  text: string;
+  url: string;
+  link_type: 'detail page' | 'form' | 'mailto';
+}
+
+interface WatcherSnapshot {
+  url: string;
+  company: string;
+  fetched_at: string;
   content_hash: string;
-  job_links: string[];
-  text_sample: string;
-  http_status: number | string;
-  last_checked: string;
-  last_change_seen: string;
+  detail_links: Array<{ text: string; url: string; link_type: 'detail page' | 'form' | 'mailto' }>;
 }
 
 interface WatcherAlert {
@@ -41,299 +41,288 @@ interface WatcherAlert {
   status: 'new' | 'reviewed';
 }
 
-function hashContent(text: string): string {
-  return crypto.createHash('sha256').update(text).digest('hex').slice(0, 16);
+const DATA_DIR = path.join(process.cwd(), 'data');
+const COMPANIES_FILE = path.join(DATA_DIR, 'companies.json');
+const SNAPSHOTS_FILE = path.join(DATA_DIR, 'watcher_snapshots.json');
+const BASELINE_FILE = path.join(DATA_DIR, 'watcher_baseline.json');
+const ALERTS_FILE = path.join(DATA_DIR, 'alerts.json');
+
+const WATCHER_CONTACT = process.env.WATCHER_CONTACT?.trim();
+const USER_AGENT = WATCHER_CONTACT
+  ? `InternshipFinder/2.0 (Polite Careers Watcher; contact: ${WATCHER_CONTACT})`
+  : 'InternshipFinder/2.0 (Polite Careers Watcher)';
+
+const INTERN_KEYWORD_RE = /\b(intern|interns|internship|internships|siwes|industrial\s+attachment|student\s+trainee|trainee|co-op|coop)\b/i;
+
+function hashString(str: string): string {
+  return crypto.createHash('sha256').update(str).digest('hex').substring(0, 16);
 }
 
-const INTERN_REGEX = /\b(intern|interns|internship|internships|siwes|industrial attachment|attachment|student trainee|student intern|trainee)\b/i;
+function loadJson<T>(filePath: string, fallback: T): T {
+  try {
+    if (fs.existsSync(filePath)) return JSON.parse(fs.readFileSync(filePath, 'utf-8'));
+  } catch {}
+  return fallback;
+}
+
+function saveJson(filePath: string, data: any) {
+  fs.writeFileSync(filePath, JSON.stringify(data, null, 2), 'utf-8');
+}
+
+function decodeEntities(s: string): string {
+  return (s || '')
+    .replace(/&amp;/gi, '&')
+    .replace(/&nbsp;/gi, ' ')
+    .replace(/&#x27;|&#39;|&apos;/gi, "'")
+    .replace(/&quot;/gi, '"')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+/**
+ * Strips scripts, styles, and FAQ / testimonial / blog / blockquote blocks before extracting links.
+ */
+function stripIgnoredBlocks(html: string): string {
+  return html
+    .replace(/<script[\s\S]*?<\/script>/gi, ' ')
+    .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+    .replace(/<noscript[\s\S]*?<\/noscript>/gi, ' ')
+    .replace(/<blockquote[\s\S]*?<\/blockquote>/gi, ' ')
+    .replace(/<(section|div|article|aside|footer)[^>]*(?:class|id)=["'][^"']*(?:faq|accordion|testimonial|review|quote|blog|news|story|stories|footer)[^"']*["'][^>]*>[\s\S]*?<\/\1>/gi, ' ');
+}
+
+function classifyLink(rawHref: string, baseCareersUrl: string): { url: string; link_type: 'detail page' | 'form' | 'mailto' } | null {
+  if (!rawHref || rawHref.startsWith('#') || rawHref.startsWith('javascript:')) return null;
+  if (rawHref.toLowerCase().startsWith('mailto:')) {
+    return { url: rawHref.trim(), link_type: 'mailto' };
+  }
+  try {
+    const u = new URL(rawHref, baseCareersUrl);
+    const b = new URL(baseCareersUrl);
+    if (!['http:', 'https:'].includes(u.protocol)) return null;
+    if (/(facebook|twitter|x\.com|instagram|youtube|tiktok|linkedin\.com\/company)/i.test(u.hostname)) return null;
+    if (/\/(blog|news|faq|about|privacy|terms|legal|press|stories|testimonials)\b/i.test(u.pathname)) return null;
+
+    const absUrl = u.toString();
+    // Form or application contact link (e.g. Google Forms, Typeform, Airtable, /contact, /apply)
+    if (
+      /(docs\.google\.com\/forms|forms\.gle|typeform\.com|airtable\.com\/shr|jotform\.com|tally\.so|surveymonkey)/i.test(absUrl) ||
+      /\/(contact|apply|application|register|submit|internship-form)\b/i.test(u.pathname)
+    ) {
+      return { url: absUrl, link_type: 'form' };
+    }
+
+    const normU = `${u.origin}${u.pathname.replace(/\/+$/, '')}`.toLowerCase();
+    const normB = `${b.origin}${b.pathname.replace(/\/+$/, '')}`.toLowerCase();
+    const hasJobQuery = ['gh_jid', 'jobid', 'job_id', 'jid', 'id', 'req_id', 'posting_id'].some((k) => u.searchParams.has(k));
+    if (normU === normB && !hasJobQuery) return null;
+    if ((u.pathname === '/' || u.pathname === '') && !hasJobQuery) return null;
+
+    const isExternalAts = /(greenhouse\.io|lever\.co|ashbyhq\.com|workable\.com|bamboohr\.com|smartrecruiters\.com|recruitee\.com|teamtailor\.com|myworkdayjobs\.com|breezy\.hr|zohorecruit)/i.test(u.hostname);
+    const pathDepth = u.pathname.split('/').filter(Boolean).length;
+    if (isExternalAts || hasJobQuery || pathDepth >= 2 || /\/(intern|internship|trainee|siwes|graduate)/i.test(u.pathname)) {
+      return { url: absUrl, link_type: 'detail page' };
+    }
+    return null;
+  } catch {
+    return null;
+  }
+}
+
+function extractInternshipDetailLinks(html: string, baseUrl: string): Array<{ text: string; url: string; link_type: 'detail page' | 'form' | 'mailto' }> {
+  const cleaned = stripIgnoredBlocks(html);
+  const found: Array<{ text: string; url: string; link_type: 'detail page' | 'form' | 'mailto' }> = [];
+  const seen = new Set<string>();
+
+  const anchorRe = /<a\b[^>]*href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi;
+  let m: RegExpExecArray | null;
+  while ((m = anchorRe.exec(cleaned)) !== null) {
+    const rawHref = (m[1] || '').trim();
+    const text = decodeEntities(m[2].replace(/<[^>]+>/g, ' '));
+    if (text.length < 4 || text.length > 180) continue;
+    if (!INTERN_KEYWORD_RE.test(text) && !INTERN_KEYWORD_RE.test(rawHref)) continue;
+    if (/^(do you|how do|what is|can i|faq)\b/i.test(text) || text.endsWith('?')) continue;
+
+    const classified = classifyLink(rawHref, baseUrl);
+    if (!classified) continue;
+    const key = `${classified.url.toLowerCase()}|${text.toLowerCase()}`;
+    if (!seen.has(key)) {
+      seen.add(key);
+      found.push({ text, url: classified.url, link_type: classified.link_type });
+    }
+  }
+
+  return found;
+}
+
+async function fetchWithHardTimeout(url: string, timeoutMs = 8000): Promise<{ ok: boolean; status: number | string; html: string }> {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(new Error('timeout')), timeoutMs);
+  try {
+    const res = await fetch(url, {
+      headers: { 'User-Agent': USER_AGENT, Accept: 'text/html,application/xhtml+xml,*/*;q=0.8' },
+      signal: controller.signal,
+      redirect: 'follow',
+    });
+    if (!res.ok) {
+      try { await res.body?.cancel(); } catch {}
+      return { ok: false, status: res.status, html: '' };
+    }
+    const html = await res.text();
+    return { ok: true, status: res.status, html };
+  } catch (e: any) {
+    return { ok: false, status: e?.name === 'AbortError' ? 'timeout' : 'network_error', html: '' };
+  } finally {
+    clearTimeout(timer);
+  }
+}
 
 export async function runCareersWatcher() {
   console.log('========================================================================================');
-  console.log('STEP C: CAREERS-PAGE WATCHER (Polite Snapshotting, Diffing & Keyword Alerts)');
+  console.log('STEP E: CAREERS-PAGE WATCHER (Diff-Only Alerts, No FAQ/Testimonials, Detail Links Only)');
   console.log('========================================================================================');
 
-  const dataDir = path.join(process.cwd(), 'data');
-  const companiesPath = path.join(dataDir, 'companies.json');
-  const snapshotsPath = path.join(dataDir, 'watcher_snapshots.json');
-  const alertsPath = path.join(dataDir, 'alerts.json');
+  const companies = loadJson<Company[]>(COMPANIES_FILE, []);
+  const prevSnapshots = loadJson<Record<string, WatcherSnapshot>>(SNAPSHOTS_FILE, {});
+  const forceBaseline = process.env.WATCHER_RESET_BASELINE === 'true';
+  const isFirstBaselineRun =
+    forceBaseline ||
+    Object.keys(prevSnapshots).length === 0 ||
+    Object.values(prevSnapshots).every((s: any) => !Array.isArray(s.detail_links));
 
-  const companies: Company[] = fs.existsSync(companiesPath)
-    ? JSON.parse(fs.readFileSync(companiesPath, 'utf8'))
-    : [];
+  // If upgrading or resetting baseline, start fresh
+  const snapshots: Record<string, WatcherSnapshot> = isFirstBaselineRun ? {} : { ...prevSnapshots };
+  const existingAlerts = isFirstBaselineRun ? [] : loadJson<WatcherAlert[]>(ALERTS_FILE, []);
+  const newAlertsThisRun: WatcherAlert[] = [];
+  const baselineVisibleLinks: BaselineLink[] = [];
 
-  const previousSnapshots: Record<string, Snapshot> = fs.existsSync(snapshotsPath)
-    ? JSON.parse(fs.readFileSync(snapshotsPath, 'utf8'))
-    : {};
-
-  const existingAlerts: WatcherAlert[] = fs.existsSync(alertsPath)
-    ? JSON.parse(fs.readFileSync(alertsPath, 'utf8'))
-    : [];
-
-  const newSnapshots: Record<string, Snapshot> = { ...previousSnapshots };
-  const newAlerts: WatcherAlert[] = [...existingAlerts];
-  const alertIds = new Set(existingAlerts.map(a => a.id));
-
-  let watchingCount = 0;
+  let watchedCount = 0;
   let manualCheckCount = 0;
-  let unverifiedCount = 0;
-  let newAlertCount = 0;
+  let unreachableCount = 0;
+  let baselineCapturedCount = 0;
 
+  let idx = 0;
   const CONCURRENCY = 10;
-  let currentIndex = 0;
-
-  console.log(`Watching ${companies.length} companies from data/companies.json...`);
 
   async function worker() {
-    while (currentIndex < companies.length) {
-      const idx = currentIndex++;
-      const company = companies[idx];
-      const url = company.careers_url;
-
-      if (!url) {
-        company.watching_status = 'unverified';
-        unverifiedCount++;
+    while (idx < companies.length) {
+      const i = idx++;
+      const comp = companies[i];
+      const url = comp.careers_url;
+      if (!url || !url.startsWith('http')) {
+        comp.watching_status = 'no site found';
+        unreachableCount++;
         continue;
       }
 
-      let httpStatus: number | string = 'failed';
-      let html = '';
-      let isReachable = false;
-      let is403 = false;
+      const res = await fetchWithHardTimeout(url, 8000);
+      comp.http_status = res.status;
 
-      try {
-        const res = await fetch(url, {
-          headers: {
-            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) InternshipFinder/2.0 (Polite Careers Page Watcher; contact: chinemerem.madueke@pau.edu.ng)',
-            'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
-          },
-          signal: AbortSignal.timeout(9000),
-          redirect: 'follow',
-        });
-        httpStatus = res.status;
-        if (res.status === 403) {
-          is403 = true;
-        } else if (res.ok) {
-          isReachable = true;
-          html = await res.text();
-        }
-      } catch (err: any) {
-        httpStatus = err.name === 'TimeoutError' ? 'timeout' : 'network_error';
-      }
-
-      const now = new Date().toISOString();
-      const prev = previousSnapshots[company.name];
-
-      if (is403) {
-        company.watching_status = 'manual check';
-        company.http_status = 403;
+      if (res.status === 403) {
+        comp.watching_status = 'manual check';
+        comp.last_change_seen = 'Access restricted (403 Forbidden)';
         manualCheckCount++;
-
-        newSnapshots[company.name] = {
-          company: company.name,
-          careers_url: url,
-          content_hash: prev ? prev.content_hash : 'status_403',
-          job_links: prev ? prev.job_links : [],
-          text_sample: '403 Forbidden - Marked for manual review',
-          http_status: 403,
-          last_checked: now,
-          last_change_seen: prev ? prev.last_change_seen : 'Access restricted (403 Forbidden)',
-        };
-        company.last_change_seen = newSnapshots[company.name].last_change_seen;
         continue;
       }
 
-      if (!isReachable) {
-        company.watching_status = 'unverified';
-        company.http_status = httpStatus;
-        unverifiedCount++;
-
-        newSnapshots[company.name] = {
-          company: company.name,
-          careers_url: url,
-          content_hash: prev ? prev.content_hash : 'unreachable',
-          job_links: prev ? prev.job_links : [],
-          text_sample: `Connection ${httpStatus}`,
-          http_status: httpStatus,
-          last_checked: now,
-          last_change_seen: prev ? prev.last_change_seen : 'Unreachable / connection error',
-        };
-        company.last_change_seen = newSnapshots[company.name].last_change_seen;
+      if (!res.ok) {
+        comp.watching_status = comp.watching_status === 'no site found' ? 'no site found' : 'unverified';
+        comp.last_change_seen = `Unreachable (${res.status})`;
+        unreachableCount++;
         continue;
       }
 
-      // Reached HTTP 200
-      watchingCount++;
-      company.watching_status = 'watching';
-      company.http_status = 200;
+      watchedCount++;
+      comp.watching_status = 'watching';
+      comp.status = 'verified';
 
-      // Extract job links and readable text
-      const linkMatches = Array.from(html.matchAll(/href="([^"]+)"/g)).map(m => m[1]);
-      const jobLinks = Array.from(new Set(
-        linkMatches.filter(href =>
-          href.includes('job') ||
-          href.includes('career') ||
-          href.includes('position') ||
-          href.includes('greenhouse') ||
-          href.includes('lever') ||
-          href.includes('workable') ||
-          href.includes('bamboohr') ||
-          href.includes('ashby')
-        )
-      )).slice(0, 50);
+      const detailLinks = extractInternshipDetailLinks(res.html, url);
+      const contentHash = hashString(detailLinks.map((l) => `${l.text}|${l.url}`).sort().join('\n') || res.html.slice(0, 2000));
+      const prev = snapshots[url];
 
-      const cleanText = html
-        .replace(/<script[\s\S]*?<\/script>/gi, ' ')
-        .replace(/<style[\s\S]*?<\/style>/gi, ' ')
-        .replace(/<[^>]+>/g, ' ')
-        .replace(/\s+/g, ' ')
-        .trim();
-
-      const contentHash = hashContent(cleanText + jobLinks.join('|'));
-      let lastChangeSeen = prev ? prev.last_change_seen : 'Initial snapshot captured';
-
-      // Compare with previous snapshot
-      if (prev && prev.content_hash !== contentHash) {
-        // Difference detected
-        lastChangeSeen = `${now.split('T')[0]} (Page modified)`;
-
-        // Identify new links
-        const prevLinks = new Set(prev.job_links || []);
-        const newLinks = jobLinks.filter(l => !prevLinks.has(l));
-
-        // Check for new intern links or new intern text
-        let foundMatch = false;
-        for (const link of newLinks) {
-          if (INTERN_REGEX.test(link)) {
-            foundMatch = true;
-            const alertId = `alert_${hashContent(company.name + link)}`;
-            if (!alertIds.has(alertId)) {
-              alertIds.add(alertId);
-              newAlertCount++;
-              newAlerts.push({
+      if (!prev) {
+        // Baseline capture — list in baseline summary, do NOT alert on them again later
+        baselineCapturedCount++;
+        for (const l of detailLinks) {
+          baselineVisibleLinks.push({ company: comp.name, text: l.text, url: l.url, link_type: l.link_type });
+        }
+        comp.last_change_seen = `Baseline captured (${new Date().toISOString().slice(0, 10)})`;
+        comp.alert_count = 0;
+      } else {
+        const prevUrls = new Set((prev.detail_links || []).map((l) => l.url.toLowerCase()));
+        const addedLinks = detailLinks.filter((l) => !prevUrls.has(l.url.toLowerCase()));
+        if (addedLinks.length > 0) {
+          comp.last_change_seen = `New internship link(s) detected (${new Date().toISOString().slice(0, 10)})`;
+          for (const link of addedLinks) {
+            const alertId = `alert_${hashString(`${comp.name}|${link.url}`)}`;
+            if (!existingAlerts.some((a) => a.id === alertId)) {
+              const alert: WatcherAlert = {
                 id: alertId,
-                company: company.name,
+                company: comp.name,
                 careers_url: url,
-                matching_text: `New early-careers job link posted: ${link}`,
-                job_url: link.startsWith('http') ? link : new URL(link, url).toString(),
-                detected_at: now,
+                matching_text: link.text,
+                job_url: link.url,
+                detected_at: new Date().toISOString(),
                 status: 'new',
-              });
+              };
+              newAlertsThisRun.push(alert);
+              existingAlerts.push(alert);
             }
           }
-        }
-
-        // Check clean text for intern mentions
-        const textDiffSentences = cleanText.split(/(?<=[.?!])\s+/);
-        for (const sentence of textDiffSentences) {
-          if (INTERN_REGEX.test(sentence) && sentence.length < 200) {
-            const alertId = `alert_${hashContent(company.name + sentence)}`;
-            if (!alertIds.has(alertId)) {
-              alertIds.add(alertId);
-              newAlertCount++;
-              newAlerts.push({
-                id: alertId,
-                company: company.name,
-                careers_url: url,
-                matching_text: sentence.trim(),
-                job_url: url,
-                detected_at: now,
-                status: 'new',
-              });
-            }
-            break;
-          }
-        }
-      } else if (!prev) {
-        // First run: check if existing page has active intern keywords
-        const sentences = cleanText.split(/(?<=[.?!])\s+/);
-        const matchSentence = sentences.find(s => INTERN_REGEX.test(s) && s.length < 200);
-        if (matchSentence) {
-          const alertId = `alert_${hashContent(company.name + matchSentence)}`;
-          if (!alertIds.has(alertId)) {
-            alertIds.add(alertId);
-            newAlertCount++;
-            newAlerts.push({
-              id: alertId,
-              company: company.name,
-              careers_url: url,
-              matching_text: matchSentence.trim(),
-              job_url: url,
-              detected_at: now,
-              status: 'new',
-            });
-          }
+          comp.alert_count = existingAlerts.filter((a) => a.company === comp.name).length;
+        } else if (prev.content_hash !== contentHash) {
+          comp.last_change_seen = `Page changed, no new intern links (${new Date().toISOString().slice(0, 10)})`;
         }
       }
 
-      company.last_change_seen = lastChangeSeen;
-      company.alert_count = newAlerts.filter(a => a.company === company.name).length;
-
-      newSnapshots[company.name] = {
-        company: company.name,
-        careers_url: url,
+      snapshots[url] = {
+        url,
+        company: comp.name,
+        fetched_at: new Date().toISOString(),
         content_hash: contentHash,
-        job_links: jobLinks,
-        text_sample: cleanText.slice(0, 300),
-        http_status: 200,
-        last_checked: now,
-        last_change_seen: lastChangeSeen,
+        detail_links: detailLinks,
       };
     }
   }
 
-  const workers = Array.from({ length: CONCURRENCY }, () => worker());
-  await Promise.all(workers);
+  console.log(`Watching ${companies.length} companies (concurrency=${CONCURRENCY}, 8s hard timeout)...`);
+  await Promise.all(Array.from({ length: CONCURRENCY }, () => worker()));
 
-  // Write updated files
-  fs.writeFileSync(snapshotsPath, JSON.stringify(newSnapshots, null, 2));
-  fs.writeFileSync(alertsPath, JSON.stringify(newAlerts, null, 2));
-  fs.writeFileSync(companiesPath, JSON.stringify(companies, null, 2));
+  saveJson(SNAPSHOTS_FILE, snapshots);
+  saveJson(ALERTS_FILE, existingAlerts);
+  saveJson(COMPANIES_FILE, companies);
+  if (isFirstBaselineRun || baselineVisibleLinks.length > 0) {
+    saveJson(BASELINE_FILE, { captured_at: new Date().toISOString(), links: baselineVisibleLinks });
+  }
 
   console.log('\n========================================================================================');
-  console.log('CAREERS WATCHER RUN RESULTS:');
-  console.log('========================================================================================');
-  console.log(`- Total Companies Audited      : ${companies.length}`);
-  console.log(`- Actively Watched (HTTP 200)  : ${watchingCount}`);
-  console.log(`- Marked "Manual Check" (403)  : ${manualCheckCount}`);
-  console.log(`- Unverified / Connection Error: ${unverifiedCount}`);
-  console.log(`- Total Alerts Stored          : ${newAlerts.length} (${newAlertCount} detected in this run)`);
-
-  console.log('\nSample Companies in "Watching" State with Last Change Seen:');
-  const sampleWatching = companies.filter(c => c.watching_status === 'watching').slice(0, 5);
-  sampleWatching.forEach((c, idx) => {
-    console.log(`  ${idx + 1}. [${c.name}] Careers: ${c.careers_url}`);
-    console.log(`     Last Change: ${c.last_change_seen} | Alerts: ${c.alert_count || 0}`);
-  });
-
-  console.log('\nSample Companies Marked "Manual Check" (403 Forbidden):');
-  const sample403 = companies.filter(c => c.watching_status === 'manual check').slice(0, 5);
-  sample403.forEach((c, idx) => {
-    console.log(`  ${idx + 1}. [${c.name}] Careers: ${c.careers_url} (HTTP 403 Forbidden - Manual check)`);
-  });
-
-  if (newAlerts.length > 0) {
-    console.log('\nActive Internship Alerts Detected on Watched Pages:');
-    newAlerts.slice(0, 5).forEach((a, idx) => {
-      console.log(`  [Alert ${idx + 1}] Company: ${a.company}`);
-      console.log(`    Snippet : "${a.matching_text}"`);
-      console.log(`    Link    : ${a.job_url}`);
+  console.log('WATCHER SUMMARY:');
+  console.log(`- Mode                         : ${isFirstBaselineRun ? 'BASELINE CAPTURE (first run)' : 'DIFF CHECK'}`);
+  console.log(`- Actively Watched (HTTP 200)  : ${watchedCount}`);
+  console.log(`- Manual Check (HTTP 403)      : ${manualCheckCount}`);
+  console.log(`- Unreachable / No Site Found  : ${unreachableCount}`);
+  console.log(`- New Baselines Captured       : ${baselineCapturedCount}`);
+  console.log(`- Baseline Visible Intern Links: ${baselineVisibleLinks.length}`);
+  console.log(`- New Diff Alerts This Run     : ${newAlertsThisRun.length}`);
+  console.log(`- Total Active Alerts Stored   : ${existingAlerts.length}`);
+  if (baselineVisibleLinks.length > 0) {
+    console.log('\nBaseline Visible Internship/Trainee/SIWES Links (shown once in baseline summary; will not re-alert):');
+    baselineVisibleLinks.forEach((b, i) => {
+      console.log(`  ${i + 1}. [${b.company}] "${b.text}" -> ${b.url} (${b.link_type})`);
     });
   }
-  console.log('========================================================================================\n');
-
-  return {
-    total: companies.length,
-    watchingCount,
-    manualCheckCount,
-    unverifiedCount,
-    totalAlerts: newAlerts.length,
-    sampleWatching,
-    sample403,
-    sampleAlerts: newAlerts.slice(0, 5),
-  };
+  if (existingAlerts.length > 0) {
+    console.log('\nActive Diff Alerts:');
+    existingAlerts.forEach((a, i) => {
+      console.log(`  ${i + 1}. [${a.company}] "${a.matching_text}" -> ${a.job_url}`);
+    });
+  }
+  console.log('========================================================================================');
 }
 
 if (require.main === module) {
-  runCareersWatcher();
+  runCareersWatcher().catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });
 }
-

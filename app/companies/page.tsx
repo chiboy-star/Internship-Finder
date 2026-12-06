@@ -31,16 +31,30 @@ import { cn } from '@/lib/utils';
 import { toast } from 'sonner';
 
 export type OutreachStatus = 'To contact' | 'Contacted' | 'Replied' | 'Closed';
+export type SoftwareRelevant = 'Yes' | 'No' | 'Unknown';
+
+interface BaselineLead {
+  company: string;
+  text: string;
+  url: string;
+  link_type: 'detail page' | 'form' | 'mailto';
+}
 
 interface OutreachRecord {
   status: OutreachStatus;
   follow_up_date?: string;
   notes?: string;
+  checked?: boolean;
+  software_relevant?: SoftwareRelevant;
 }
 
 export default function CompaniesPage() {
   const queryClient = useQueryClient();
-  const { data: feedData, isLoading } = useQuery<{ companies: Company[]; alerts?: WatcherAlert[] }>({
+  const { data: feedData, isLoading } = useQuery<{
+    companies: Company[];
+    alerts?: WatcherAlert[];
+    watcher_baseline?: { captured_at?: string; links?: BaselineLead[] };
+  }>({
     queryKey: ['feed-data'],
     queryFn: async () => {
       const res = await fetch('/api/data');
@@ -51,15 +65,17 @@ export default function CompaniesPage() {
 
   const companies = feedData?.companies || [];
   const alerts = feedData?.alerts || [];
+  const baselineLeads = feedData?.watcher_baseline?.links || [];
 
   const [searchQuery, setSearchQuery] = useState('');
   const [pitchTargetCompany, setPitchTargetCompany] = useState<Company | null>(null);
   const [showAddForm, setShowAddForm] = useState(false);
+  const [showGraduateTrainee, setShowGraduateTrainee] = useState(false);
   const [watchFilter, setWatchFilter] = useState<'all' | 'watching' | 'manual_check' | 'alerts'>('all');
   const [outreachFilter, setOutreachFilter] = useState<'all' | OutreachStatus>('all');
   const [outreachMap, setOutreachMap] = useState<Record<string, OutreachRecord>>({});
 
-  // Load outreach tracker state from localStorage
+  // Load outreach tracker & leads state from shared localStorage
   useEffect(() => {
     try {
       const saved = localStorage.getItem('internship_outreach_tracker');
@@ -70,6 +86,31 @@ export default function CompaniesPage() {
       console.error('Failed to parse outreach tracker storage:', err);
     }
   }, []);
+
+  const updateLeadRecord = (leadKey: string, patch: Partial<OutreachRecord>) => {
+    setOutreachMap((prev) => {
+      const current = prev[leadKey] || { status: 'To contact', checked: false, software_relevant: 'Unknown', notes: '' };
+      const updated: Record<string, OutreachRecord> = {
+        ...prev,
+        [leadKey]: { ...current, ...patch },
+      };
+      try {
+        localStorage.setItem('internship_outreach_tracker', JSON.stringify(updated));
+      } catch (err) {
+        console.error(err);
+      }
+      return updated;
+    });
+  };
+
+  const visibleLeads = useMemo(() => {
+    return baselineLeads.filter((lead) => {
+      if (showGraduateTrainee) return true;
+      return !/graduate\s*trainee|graduate-trainee/i.test(`${lead.text} ${lead.url}`);
+    });
+  }, [baselineLeads, showGraduateTrainee]);
+
+  const hiddenGradCount = baselineLeads.length - visibleLeads.length;
 
   const updateOutreach = (companyId: string, status: OutreachStatus, follow_up_date?: string) => {
     setOutreachMap((prev) => {
@@ -317,6 +358,128 @@ export default function CompaniesPage() {
           </div>
         )}
       </div>
+
+      {/* Leads Panel (from data/watcher_baseline.json, persisted in shared outreach localStorage) */}
+      <section className="mb-8 p-6 sm:p-8 rounded-[16px] border border-brass-light/40 dark:border-brass-dark/40 bg-background-light dark:bg-background-dark shadow-sm">
+        <div className="flex flex-wrap items-center justify-between gap-4 mb-5 pb-4 border-b border-hairline-light dark:border-hairline-dark">
+          <div>
+            <span className="editorial-label text-brass-light dark:text-brass-dark">Watcher Baseline Leads</span>
+            <h2 className="font-serif text-2xl sm:text-3xl font-bold tracking-tight text-ink-light dark:text-ink-dark mt-0.5">
+              Leads ({visibleLeads.length})
+            </h2>
+            <p className="text-xs text-muted-light dark:text-muted-dark mt-1">
+              Internship, SIWES, and attachment links found on watched company pages. Checked state, software relevance, and notes save automatically.
+            </p>
+          </div>
+
+          <label className="inline-flex items-center space-x-2 text-xs font-medium text-ink-light dark:text-ink-dark cursor-pointer select-none px-3 py-1.5 rounded-[8px] border border-hairline-light dark:border-hairline-dark">
+            <input
+              type="checkbox"
+              checked={showGraduateTrainee}
+              onChange={(e) => setShowGraduateTrainee(e.target.checked)}
+              className="rounded border-hairline-light accent-ink-light"
+            />
+            <span>Show graduate trainee ({hiddenGradCount} hidden)</span>
+          </label>
+        </div>
+
+        {visibleLeads.length === 0 ? (
+          <p className="text-xs text-muted-light dark:text-muted-dark py-4">
+            No visible leads right now. Toggle &ldquo;Show graduate trainee&rdquo; or run the careers watcher.
+          </p>
+        ) : (
+          <div className="divide-y divide-hairline-light dark:divide-hairline-dark">
+            {visibleLeads.map((lead, idx) => {
+              const leadKey = `lead:${lead.company}:${lead.url}:${idx}`;
+              const rec = outreachMap[leadKey] || { status: 'To contact', checked: false, software_relevant: 'Unknown', notes: '' };
+              const checked = Boolean(rec.checked);
+              const swRel: SoftwareRelevant = rec.software_relevant || 'Unknown';
+
+              return (
+                <div
+                  key={leadKey}
+                  className={cn(
+                    "py-3.5 flex flex-col lg:flex-row lg:items-center justify-between gap-3 transition-opacity",
+                    checked && "opacity-65"
+                  )}
+                >
+                  <div className="flex-1 min-w-0 space-y-1">
+                    <div className="flex flex-wrap items-center gap-2">
+                      <span className="font-serif font-bold text-sm text-ink-light dark:text-ink-dark">
+                        {lead.company}
+                      </span>
+                      <span className="inline-flex items-center px-2 py-0.5 rounded-[4px] text-[10px] font-semibold uppercase tracking-wider bg-hairline-light/70 dark:bg-hairline-dark/70 text-muted-light dark:text-muted-dark">
+                        {lead.link_type}
+                      </span>
+                    </div>
+                    <div className="text-xs text-ink-light/90 dark:text-ink-dark/90">
+                      <span className="font-medium">&ldquo;{lead.text}&rdquo;</span>
+                    </div>
+                    <a
+                      href={lead.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-[11px] text-brass-light dark:text-brass-dark hover:underline inline-flex items-center gap-1 break-all"
+                    >
+                      <span>{lead.url}</span>
+                      <ExternalLink className="w-3 h-3 shrink-0" />
+                    </a>
+                  </div>
+
+                  <div className="flex flex-wrap items-center gap-2.5 shrink-0">
+                    {/* Checked Toggle */}
+                    <button
+                      type="button"
+                      onClick={() => updateLeadRecord(leadKey, { checked: !checked })}
+                      className={cn(
+                        "px-2.5 py-1.5 rounded-[6px] text-xs font-medium inline-flex items-center gap-1.5 border transition-colors",
+                        checked
+                          ? "bg-emerald-600 text-white border-emerald-600"
+                          : "border-hairline-light dark:border-hairline-dark text-ink-light dark:text-ink-dark hover:bg-hairline-light/40"
+                      )}
+                    >
+                      <Check className="w-3.5 h-3.5" />
+                      <span>{checked ? 'Checked' : 'Check'}</span>
+                    </button>
+
+                    {/* Software Relevant? Yes / No / Unknown */}
+                    <div className="inline-flex items-center rounded-[6px] border border-hairline-light dark:border-hairline-dark overflow-hidden text-[11px]">
+                      <span className="px-2 py-1 text-muted-light dark:text-muted-dark bg-hairline-light/30 dark:bg-hairline-dark/30 font-medium">
+                        SWE?
+                      </span>
+                      {(['Yes', 'No', 'Unknown'] as SoftwareRelevant[]).map((opt) => (
+                        <button
+                          key={opt}
+                          type="button"
+                          onClick={() => updateLeadRecord(leadKey, { software_relevant: opt })}
+                          className={cn(
+                            "px-2 py-1 font-medium transition-colors",
+                            swRel === opt
+                              ? "bg-ink-light text-background-light dark:bg-ink-dark dark:text-background-dark font-semibold"
+                              : "text-muted-light dark:text-muted-dark hover:text-ink-light dark:hover:text-ink-dark"
+                          )}
+                        >
+                          {opt}
+                        </button>
+                      ))}
+                    </div>
+
+                    {/* Notes Box */}
+                    <input
+                      type="text"
+                      value={rec.notes || ''}
+                      onChange={(e) => updateLeadRecord(leadKey, { notes: e.target.value })}
+                      placeholder="Notes..."
+                      aria-label={`Notes for ${lead.company}`}
+                      className="w-44 sm:w-52 px-2.5 py-1.5 rounded-[6px] border border-hairline-light dark:border-hairline-dark bg-background-light dark:bg-background-dark text-xs text-ink-light dark:text-ink-dark focus:outline-none focus:ring-1 focus:ring-brass-light"
+                    />
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        )}
+      </section>
 
       {/* Careers-Page Watcher Section */}
       <section className="mb-10 p-6 sm:p-8 rounded-[16px] border border-hairline-light dark:border-hairline-dark bg-background-light/70 dark:bg-background-dark/70 backdrop-blur-sm shadow-sm">
@@ -567,14 +730,18 @@ export default function CompaniesPage() {
                   <div className="flex items-start justify-between gap-2">
                     <div>
                       <div className="flex flex-wrap items-center gap-1.5 mb-1.5">
-                        {/* Verified vs Unverified Priority Badge */}
+                        {/* Reachable vs Unreachable Priority Badge */}
                         {isVerified ? (
                           <span className="inline-flex items-center px-2 py-0.5 rounded-[4px] text-[10px] font-semibold bg-emerald-100 text-emerald-800 dark:bg-emerald-950/40 dark:text-emerald-400">
-                            ✓ Verified Company
+                            ✓ Careers page reachable
+                          </span>
+                        ) : company.watching_status === 'no site found' ? (
+                          <span className="inline-flex items-center px-2 py-0.5 rounded-[4px] text-[10px] font-medium bg-red-100/70 text-red-700 dark:bg-red-950/40 dark:text-red-400">
+                            No site found
                           </span>
                         ) : (
                           <span className="inline-flex items-center px-2 py-0.5 rounded-[4px] text-[10px] font-medium bg-hairline-light/60 dark:bg-hairline-dark/60 text-muted-light dark:text-muted-dark">
-                            Unverified
+                            Unreachable
                           </span>
                         )}
 
@@ -761,11 +928,11 @@ export default function CompaniesPage() {
                     <div className="flex items-center gap-2">
                       <button
                         onClick={() => setPitchTargetCompany(company)}
-                        className="flex-1 py-2 px-2 rounded-[8px] border border-hairline-light dark:border-hairline-dark text-muted-light hover:text-ink-light dark:hover:text-ink-dark text-xs font-medium flex items-center justify-center space-x-1 transition-colors"
-                        title="Pitch drafter will refuse due to unverified contact page"
+                        className="flex-1 py-2 px-2 rounded-[8px] border border-hairline-light dark:border-hairline-dark text-ink-light dark:text-ink-dark hover:bg-hairline-light/40 dark:hover:bg-hairline-dark/40 text-xs font-medium flex items-center justify-center space-x-1 transition-colors"
+                        title="Supply a contact you found to draft a pitch"
                       >
-                        <Ban className="w-3 h-3 text-red-500 shrink-0" />
-                        <span className="truncate">Pitch Locked</span>
+                        <Sparkles className="w-3 h-3 text-brass-light dark:text-brass-dark shrink-0" />
+                        <span className="truncate">Draft Pitch (Add Contact)</span>
                       </button>
                       <a
                         href={linkedInSearchUrl}

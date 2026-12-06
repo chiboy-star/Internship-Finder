@@ -12,8 +12,8 @@ export interface ScoreBreakdown {
 }
 
 export interface EvidencePhrases {
-  work_mode_quote: string;
-  nigeria_eligibility_quote: string;
+  work_mode_quote: string | null;
+  nigeria_eligibility_quote: string | null;
 }
 
 export interface Listing {
@@ -24,6 +24,7 @@ export interface Listing {
   company: string;
   title: string;
   location: string;
+  location_tag?: string;
   city_country?: string;
   work_mode: WorkMode;
   nigeria_eligibility: Eligibility;
@@ -56,6 +57,7 @@ export interface Listing {
   match_reason: string;
   score_breakdown: ScoreBreakdown;
   flags: string[];
+  eligibility_note?: string;
   description_snippet?: string;
   is_unverified?: boolean;
 }
@@ -68,6 +70,7 @@ export interface RejectedListing {
   location: string;
   reason: string;
   reason_code: string;
+  stage?: 'duplicate' | 'stage_a' | 'stage_c';
   snippet?: string;
   rejected_at: string;
 }
@@ -101,7 +104,7 @@ export interface Company {
   notes?: string;
   pitch_draft?: string;
   status?: 'verified' | 'possible' | 'unverified';
-  watching_status?: 'watching' | 'manual check' | 'unverified';
+  watching_status?: 'watching' | 'manual check' | 'unverified' | 'no site found';
   last_change_seen?: string;
   alert_count?: number;
   outreach_status?: 'To contact' | 'Contacted' | 'Replied' | 'Closed';
@@ -208,4 +211,16 @@ export interface PipelineMeta {
     status: 'success' | 'failed' | 'skipped';
   }>;
   funnel?: Record<string, any>;
+  stale_board_count?: number;
+  stale_board_warning?: string | null;
+  board_stats?: Array<{
+    ats: 'greenhouse' | 'lever' | 'ashby' | 'workable' | 'smartrecruiters' | 'teamtailor' | 'custom';
+    name: string;
+    slug: string;
+    status: 'ok' | 'stale' | 'timed out' | 'error' | 'no public ATS';
+    retried: boolean;
+    jobs: number;
+    stale_from?: string;
+    error?: string;
+  }>;
 }

@@ -5,6 +5,12 @@ on:
     # Runs daily at 06:00 UTC
     - cron: '0 6 * * *'
   workflow_dispatch:
+    inputs:
+      send_test_issue:
+        description: 'Create one clearly labelled test issue using GITHUB_TOKEN to verify email notifications'
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: write
@@ -28,17 +34,34 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Run pipeline
+      - name: Validate required Gemini configuration
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-1.5-flash' }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+        run: |
+          if [ -z "$GEMINI_API_KEY" ]; then
+            echo "::error::Missing required repository secret GEMINI_API_KEY. Add it in Settings -> Secrets and variables -> Actions -> Secrets."
+            exit 1
+          fi
+          if [ -z "$GEMINI_MODEL" ]; then
+            echo "::error::Missing required repository variable GEMINI_MODEL (no default model is set). Add it in Settings -> Secrets and variables -> Actions -> Variables."
+            exit 1
+          fi
+          echo "Gemini configuration verified (model: $GEMINI_MODEL)."
+
+      - name: Run pipeline and careers watcher
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           GEMINI_DAILY_CAP: ${{ vars.GEMINI_DAILY_CAP || '100' }}
+          WATCHER_CONTACT: ${{ vars.WATCHER_CONTACT }}
         run: |
           npm run pipeline
           npx tsx scripts/careers-watcher.ts
 
-      - name: Verify pipeline did not fail on all sources
+      - name: Verify funnel identities and write Actions run summary
         run: |
+          npx tsx scripts/report-funnel.ts
           node -e "
             const fs = require('fs');
             const meta = JSON.parse(fs.readFileSync('data/meta.json', 'utf-8'));
@@ -46,18 +69,46 @@ jobs:
               console.error('FAILED: Every source returned zero listings!');
               process.exit(1);
             }
-            console.log('Verification passed: Fetched ' + meta.total_listings_fetched + ' listings, ' + meta.stage_c_passed + ' passed strict gates.');
+            const funnel = meta.funnel || {};
+            let md = '## 📊 Daily Internship Finder — Reconciled Funnel\n\n';
+            md += '| Source | Raw | Dup | StgA Rej | StgA Pass | StgC Rej | Check Elig | Verified |\n';
+            md += '| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |\n';
+            let tR=0,tD=0,tAR=0,tAP=0,tCR=0,tC=0,tV=0;
+            for (const [src, r] of Object.entries(funnel)) {
+              const ap = r.stage_a_passed ?? (r.stage_c_reject + r.check_eligibility + r.verified);
+              tR+=r.fetched; tD+=r.duplicate; tAR+=r.stage_a_reject; tAP+=ap; tCR+=r.stage_c_reject; tC+=r.check_eligibility; tV+=r.verified;
+              md += '| `' + src + '` | ' + r.fetched + ' | ' + r.duplicate + ' | ' + r.stage_a_reject + ' | ' + ap + ' | ' + r.stage_c_reject + ' | ' + r.check_eligibility + ' | ' + r.verified + ' |\n';
+            }
+            md += '| **TOTALS** | **' + tR + '** | **' + tD + '** | **' + tAR + '** | **' + tAP + '** | **' + tCR + '** | **' + tC + '** | **' + tV + '** |\n';
+            if (process.env.GITHUB_STEP_SUMMARY) {
+              fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, md + '\n');
+            }
+            console.log(md);
           "
 
       - name: Notify GitHub Issue
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
+          SEND_TEST_ISSUE: ${{ github.event.inputs.send_test_issue || 'false' }}
         run: npx tsx scripts/notify-github-issue.ts
 
       - name: Commit and push data updates
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/listings.json data/check_eligibility.json data/rejected.json data/companies.json data/alerts.json data/watcher_snapshots.json data/meta.json data/cache.json
+          git add data/listings.json data/check_eligibility.json data/rejected.json data/companies.json data/alerts.json data/watcher_snapshots.json data/watcher_baseline.json data/last_notified.json data/board_cache.json data/meta.json data/cache.json
           git diff --quiet && git diff --staged --quiet || (git commit -m "chore(data): automated daily internship feed sync [skip ci]" && git push origin main)
+
+      - name: Fail job if more than 2 ATS boards were stale
+        run: |
+          node -e "
+            const fs = require('fs');
+            const meta = JSON.parse(fs.readFileSync('data/meta.json', 'utf-8'));
+            const stale = meta.stale_board_count || 0;
+            if (stale > 2) {
+              console.error('::error::' + (meta.stale_board_warning || ('CRITICAL: ' + stale + ' ATS boards were stale/failed (max allowed is 2). Data and funnel were saved and committed before failing.')));
+              process.exit(1);
+            }
+            console.log('Board health check passed (' + stale + ' stale boards <= 2).');
+          "

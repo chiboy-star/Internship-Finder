@@ -122,3 +122,4 @@ export async function runMockAlertTest() {
 if (require.main === module) {
   runMockAlertTest().catch(console.error);
 }
+

@@ -1,45 +1,60 @@
 {
-  "last_run": "2026-11-12T11:11:11.083Z",
+  "last_run": "2026-12-06T02:14:35.831Z",
   "gemini_status": "enabled (model gemini-3.5-flash-lite)",
-  "total_listings_fetched": 9691,
+  "total_listings_fetched": 10434,
   "stage_a_passed": 114,
-  "stage_c_passed": 1,
-  "total_rejected": 9690,
+  "stage_c_passed": 0,
+  "total_rejected": 10433,
   "rejected_counts": {
-    "DUPLICATE_LISTING": 1463,
-    "NON_INTERN_OR_FULLTIME_ROLE": 2320,
-    "NOT_AN_INTERNSHIP": 1246,
-    "ONSITE_OUTSIDE_NIGERIA": 4361,
-    "WRONG_SEASON_OR_YEAR": 34,
-    "ADVANCED_DEGREE_REQUIRED": 153,
-    "NOT_INTERNSHIP": 8,
-    "NOT_SOFTWARE_ENGINEERING": 23,
-    "NOT_OPEN_TO_NIGERIA": 4,
-    "REGION_LOCKED": 78
+    "DUPLICATE_LISTING": 1412,
+    "NON_INTERN_OR_FULLTIME_ROLE": 2981,
+    "NOT_AN_INTERNSHIP": 1395,
+    "NOT_INTERNSHIP": 122,
+    "ONSITE_OUTSIDE_NIGERIA": 4212,
+    "WRONG_SEASON_OR_YEAR": 22,
+    "ADVANCED_DEGREE_REQUIRED": 154,
+    "GENERIC_CAREERS_PAGE": 29,
+    "NOT_SOFTWARE_ENGINEERING": 31,
+    "REGION_LOCKED": 75
   },
   "sources": {
     "greenhouse": {
-      "count": 2622,
+      "count": 3030,
       "error": null,
       "status": "success"
     },
     "lever": {
-      "count": 303,
+      "count": 302,
       "error": null,
       "status": "success"
     },
     "ashby": {
-      "count": 327,
+      "count": 398,
+      "error": null,
+      "status": "success"
+    },
+    "workable": {
+      "count": 0,
+      "error": null,
+      "status": "success"
+    },
+    "smartrecruiters": {
+      "count": 0,
+      "error": null,
+      "status": "success"
+    },
+    "teamtailor": {
+      "count": 0,
       "error": null,
       "status": "success"
     },
     "github-community": {
-      "count": 5333,
+      "count": 5073,
       "error": null,
       "status": "success"
     },
     "remotive": {
-      "count": 14,
+      "count": 15,
       "error": null,
       "status": "success"
     },
@@ -49,12 +64,12 @@
       "status": "success"
     },
     "hackernews": {
-      "count": 30,
+      "count": 73,
       "error": null,
       "status": "success"
     },
     "weworkremotely": {
-      "count": 162,
+      "count": 643,
       "error": null,
       "status": "success"
     },
@@ -69,48 +84,312 @@
       "status": "skipped"
     }
   },
+  "board_stats": [
+    {
+      "ats": "greenhouse",
+      "name": "Moniepoint",
+      "slug": "moniepoint",
+      "status": "ok",
+      "retried": false,
+      "jobs": 70
+    },
+    {
+      "ats": "greenhouse",
+      "name": "GitLab",
+      "slug": "gitlab",
+      "status": "ok",
+      "retried": true,
+      "jobs": 231
+    },
+    {
+      "ats": "greenhouse",
+      "name": "Canonical",
+      "slug": "canonical",
+      "status": "ok",
+      "retried": true,
+      "jobs": 318
+    },
+    {
+      "ats": "greenhouse",
+      "name": "Elastic",
+      "slug": "elastic",
+      "status": "ok",
+      "retried": true,
+      "jobs": 364,
+      "error": "Recovered on end-of-run retry"
+    },
+    {
+      "ats": "greenhouse",
+      "name": "Remote",
+      "slug": "remote",
+      "status": "ok",
+      "retried": false,
+      "jobs": 2
+    },
+    {
+      "ats": "greenhouse",
+      "name": "Cloudflare",
+      "slug": "cloudflare",
+      "status": "ok",
+      "retried": true,
+      "jobs": 539
+    },
+    {
+      "ats": "greenhouse",
+      "name": "Stripe",
+      "slug": "stripe",
+      "status": "ok",
+      "retried": false,
+      "jobs": 750
+    },
+    {
+      "ats": "greenhouse",
+      "name": "Figma",
+      "slug": "figma",
+      "status": "ok",
+      "retried": false,
+      "jobs": 132
+    },
+    {
+      "ats": "greenhouse",
+      "name": "Mozilla",
+      "slug": "mozilla",
+      "status": "ok",
+      "retried": false,
+      "jobs": 166
+    },
+    {
+      "ats": "greenhouse",
+      "name": "Scale AI",
+      "slug": "scaleai",
+      "status": "ok",
+      "retried": false,
+      "jobs": 160
+    },
+    {
+      "ats": "greenhouse",
+      "name": "Gusto",
+      "slug": "gusto",
+      "status": "ok",
+      "retried": false,
+      "jobs": 84
+    },
+    {
+      "ats": "greenhouse",
+      "name": "Deliveroo",
+      "slug": "deliveroo",
+      "status": "ok",
+      "retried": false,
+      "jobs": 192
+    },
+    {
+      "ats": "greenhouse",
+      "name": "Jumia Nigeria",
+      "slug": "jumia",
+      "status": "ok",
+      "retried": false,
+      "jobs": 22
+    },
+    {
+      "ats": "lever",
+      "name": "Palantir",
+      "slug": "palantir",
+      "status": "ok",
+      "retried": false,
+      "jobs": 302
+    },
+    {
+      "ats": "ashby",
+      "name": "Supabase",
+      "slug": "supabase",
+      "status": "ok",
+      "retried": false,
+      "jobs": 83
+    },
+    {
+      "ats": "ashby",
+      "name": "PostHog",
+      "slug": "posthog",
+      "status": "ok",
+      "retried": false,
+      "jobs": 10
+    },
+    {
+      "ats": "ashby",
+      "name": "Linear",
+      "slug": "linear",
+      "status": "ok",
+      "retried": false,
+      "jobs": 30
+    },
+    {
+      "ats": "ashby",
+      "name": "Ramp",
+      "slug": "ramp",
+      "status": "ok",
+      "retried": false,
+      "jobs": 185
+    },
+    {
+      "ats": "ashby",
+      "name": "Replit",
+      "slug": "replit",
+      "status": "ok",
+      "retried": false,
+      "jobs": 38
+    },
+    {
+      "ats": "ashby",
+      "name": "Vercel",
+      "slug": "vercel",
+      "status": "ok",
+      "retried": false,
+      "jobs": 0
+    },
+    {
+      "ats": "ashby",
+      "name": "Andela",
+      "slug": "andela",
+      "status": "ok",
+      "retried": false,
+      "jobs": 1
+    },
+    {
+      "ats": "ashby",
+      "name": "Zapier",
+      "slug": "zapier",
+      "status": "ok",
+      "retried": false,
+      "jobs": 6
+    },
+    {
+      "ats": "ashby",
+      "name": "Docker",
+      "slug": "docker",
+      "status": "ok",
+      "retried": false,
+      "jobs": 45
+    },
+    {
+      "ats": "workable",
+      "name": "Paystack",
+      "slug": "paystack",
+      "status": "ok",
+      "retried": false,
+      "jobs": 0
+    },
+    {
+      "ats": "smartrecruiters",
+      "name": "Atlassian",
+      "slug": "Atlassian",
+      "status": "ok",
+      "retried": false,
+      "jobs": 0
+    },
+    {
+      "ats": "teamtailor",
+      "name": "Bamboo",
+      "slug": "bamboo",
+      "status": "ok",
+      "retried": false,
+      "jobs": 0
+    },
+    {
+      "ats": "custom",
+      "name": "Automattic",
+      "slug": "-",
+      "status": "no public ATS",
+      "retried": false,
+      "jobs": 0,
+      "error": "https://automattic.com/work-with-us/"
+    },
+    {
+      "ats": "custom",
+      "name": "Cursor",
+      "slug": "-",
+      "status": "no public ATS",
+      "retried": false,
+      "jobs": 0,
+      "error": "https://www.cursor.com/careers"
+    }
+  ],
   "funnel": {
     "greenhouse": {
       "source": "greenhouse",
-      "fetched": 2622,
-      "duplicate": 435,
-      "stage_a_reject": 2175,
-      "stage_c_reject": 12,
+      "fetched": 3030,
+      "duplicate": 469,
+      "stage_a_reject": 2551,
+      "stage_a_passed": 10,
+      "stage_c_reject": 10,
       "check_eligibility": 0,
       "verified": 0
     },
     "lever": {
       "source": "lever",
-      "fetched": 303,
-      "duplicate": 145,
-      "stage_a_reject": 157,
+      "fetched": 302,
+      "duplicate": 143,
+      "stage_a_reject": 158,
+      "stage_a_passed": 1,
       "stage_c_reject": 1,
       "check_eligibility": 0,
       "verified": 0
     },
     "ashby": {
       "source": "ashby",
-      "fetched": 327,
-      "duplicate": 10,
-      "stage_a_reject": 314,
-      "stage_c_reject": 3,
+      "fetched": 398,
+      "duplicate": 9,
+      "stage_a_reject": 385,
+      "stage_a_passed": 4,
+      "stage_c_reject": 4,
+      "check_eligibility": 0,
+      "verified": 0
+    },
+    "workable": {
+      "source": "workable",
+      "fetched": 0,
+      "duplicate": 0,
+      "stage_a_reject": 0,
+      "stage_a_passed": 0,
+      "stage_c_reject": 0,
+      "check_eligibility": 0,
+      "verified": 0
+    },
+    "smartrecruiters": {
+      "source": "smartrecruiters",
+      "fetched": 0,
+      "duplicate": 0,
+      "stage_a_reject": 0,
+      "stage_a_passed": 0,
+      "stage_c_reject": 0,
+      "check_eligibility": 0,
+      "verified": 0
+    },
+    "teamtailor": {
+      "source": "teamtailor",
+      "fetched": 0,
+      "duplicate": 0,
+      "stage_a_reject": 0,
+      "stage_a_passed": 0,
+      "stage_c_reject": 0,
       "check_eligibility": 0,
       "verified": 0
     },
     "github-community": {
       "source": "github-community",
-      "fetched": 5333,
-      "duplicate": 794,
-      "stage_a_reject": 4450,
-      "stage_c_reject": 89,
+      "fetched": 5073,
+      "duplicate": 681,
+      "stage_a_reject": 4301,
+      "stage_a_passed": 91,
+      "stage_c_reject": 91,
       "check_eligibility": 0,
       "verified": 0
     },
     "remotive": {
       "source": "remotive",
-      "fetched": 14,
-      "duplicate": 0,
+      "fetched": 15,
+      "duplicate": 1,
       "stage_a_reject": 14,
+      "stage_a_passed": 0,
       "stage_c_reject": 0,
       "check_eligibility": 0,
       "verified": 0
@@ -118,30 +397,33 @@
     "arbeitnow": {
       "source": "arbeitnow",
       "fetched": 900,
-      "duplicate": 75,
-      "stage_a_reject": 820,
-      "stage_c_reject": 5,
+      "duplicate": 52,
+      "stage_a_reject": 848,
+      "stage_a_passed": 0,
+      "stage_c_reject": 0,
       "check_eligibility": 0,
       "verified": 0
     },
     "hackernews": {
       "source": "hackernews",
-      "fetched": 30,
-      "duplicate": 1,
-      "stage_a_reject": 27,
-      "stage_c_reject": 1,
-      "check_eligibility": 0,
-      "verified": 1
-    },
-    "weworkremotely": {
-      "source": "weworkremotely",
-      "fetched": 162,
-      "duplicate": 3,
-      "stage_a_reject": 157,
+      "fetched": 73,
+      "duplicate": 17,
+      "stage_a_reject": 54,
+      "stage_a_passed": 2,
       "stage_c_reject": 2,
       "check_eligibility": 0,
       "verified": 0
+    },
+    "weworkremotely": {
+      "source": "weworkremotely",
+      "fetched": 643,
+      "duplicate": 40,
+      "stage_a_reject": 597,
+      "stage_a_passed": 6,
+      "stage_c_reject": 5,
+      "check_eligibility": 1,
+      "verified": 0
     }
   },
-  "check_eligibility_count": 0
+  "check_eligibility_count": 1
 }

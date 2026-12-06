@@ -1,0 +1,370 @@
+[
+  {
+    "name": "PalmPay",
+    "oldUrl": "https://palmpay.com/careers",
+    "newUrl": "https://palmpay.com/",
+    "title": "(no title)",
+    "hasKw": false,
+    "flag": "ok"
+  },
+  {
+    "name": "Raenest",
+    "oldUrl": "https://raenest.com/careers",
+    "newUrl": "https://raenest.bamboohr.com/careers",
+    "title": "BambooHR",
+    "hasKw": false,
+    "flag": "ok"
+  },
+  {
+    "name": "Geegpay",
+    "oldUrl": "https://geegpay.africa/careers",
+    "newUrl": "https://raenest.bamboohr.com/careers",
+    "title": "BambooHR",
+    "hasKw": false,
+    "flag": "ok"
+  },
+  {
+    "name": "Bujeti",
+    "oldUrl": "https://bujeti.com/careers",
+    "newUrl": "https://ng.linkedin.com/company/bujeti",
+    "title": "Bujeti (YC W23) | LinkedIn",
+    "hasKw": true,
+    "flag": "HOST_CHANGED(ng.linkedin.com)"
+  },
+  {
+    "name": "OnePipe",
+    "oldUrl": "https://onepipe.io/careers",
+    "newUrl": "https://onepipe.io/",
+    "title": "OnePipe.io - One gateway, many capabilities",
+    "hasKw": false,
+    "flag": "ok"
+  },
+  {
+    "name": "Paga",
+    "oldUrl": "https://www.mypaga.com/careers",
+    "newUrl": "https://wearepaga.com/",
+    "title": "Paga Careers | Join the best team",
+    "hasKw": true,
+    "flag": "HOST_CHANGED(wearepaga.com)"
+  },
+  {
+    "name": "Remita (SystemSpecs)",
+    "oldUrl": "https://systemspecs.com.ng/careers",
+    "newUrl": "https://systemspecs.com.ng/",
+    "title": "Home - SystemSpecs Holdings Limited",
+    "hasKw": true,
+    "flag": "ok"
+  },
+  {
+    "name": "Anchor",
+    "oldUrl": "https://getanchor.co/careers",
+    "newUrl": "https://getanchor.co/",
+    "title": "Anchor | The Easiest Way to Build Financial Products",
+    "hasKw": false,
+    "flag": "ok"
+  },
+  {
+    "name": "Bloc",
+    "oldUrl": "https://blochq.io/careers",
+    "newUrl": "https://blochq.io/",
+    "title": "blochq.io",
+    "hasKw": false,
+    "flag": "ok"
+  },
+  {
+    "name": "Renmoney",
+    "oldUrl": "https://renmoney.com/careers",
+    "newUrl": "https://renmoney.com/working-with-us",
+    "title": "Careers at Renmoney: Work With Us | Renmoney",
+    "hasKw": true,
+    "flag": "ok"
+  },
+  {
+    "name": "Stanbic IBTC Bank (Blue Lab & Tech Academy)",
+    "oldUrl": "https://www.stanbicibtc.com/nigeria/personal/about-us/careers",
+    "newUrl": "https://www.stanbicibtc.com/nigeriaholdings/careers",
+    "title": "Careers | Stanbic IBTC Holdings",
+    "hasKw": true,
+    "flag": "ok"
+  },
+  {
+    "name": "FiberOne Broadband",
+    "oldUrl": "https://fob.ng/careers",
+    "newUrl": "https://fob.ng/about/",
+    "title": "About &#8211; FiberOne Broadband",
+    "hasKw": true,
+    "flag": "ok"
+  },
+  {
+    "name": "Swift Networks",
+    "oldUrl": "https://swiftng.com/careers",
+    "newUrl": "https://swiftng.com/home/career",
+    "title": "SWIFT Networks: Careers",
+    "hasKw": true,
+    "flag": "ok"
+  },
+  {
+    "name": "Wellahealth",
+    "oldUrl": "https://wellahealth.com/careers",
+    "newUrl": "https://wellahealth.com/Career/Index",
+    "title": "WellaHealth - Affordable Health Care Plans - WellaHealth",
+    "hasKw": true,
+    "flag": "ok"
+  },
+  {
+    "name": "Sabi",
+    "oldUrl": "https://sabi.am/careers",
+    "newUrl": "https://sabi.am/about",
+    "title": "More about Sabi",
+    "hasKw": false,
+    "flag": "ok"
+  },
+  {
+    "name": "Shuttlers",
+    "oldUrl": "https://shuttlers.ng/careers",
+    "newUrl": "https://www.shuttlers.co/resources/careers",
+    "title": "Shuttlers Careers",
+    "hasKw": true,
+    "flag": "ok"
+  },
+  {
+    "name": "uLesson Education",
+    "oldUrl": "https://ulesson.com/careers",
+    "newUrl": "https://ulesson.com/",
+    "title": "uLesson | No. 1 Learning App for Primary, Junior Secondary & Senior Secondary sc",
+    "hasKw": false,
+    "flag": "ok"
+  },
+  {
+    "name": "AltSchool Africa / TalentQL",
+    "oldUrl": "https://altschoolafrica.com/careers",
+    "newUrl": "https://altschoolafrica.com/careers/",
+    "title": "Corporate Training & Team Upskilling | AltSchool Africa",
+    "hasKw": true,
+    "flag": "ok"
+  },
+  {
+    "name": "PrepClass",
+    "oldUrl": "https://prepclass.com.ng/careers",
+    "newUrl": "https://prepclass.com.ng/about",
+    "title": "About Prepclass | Prepclass",
+    "hasKw": true,
+    "flag": "ok"
+  },
+  {
+    "name": "Semicolon Africa",
+    "oldUrl": "https://semicolon.africa/careers",
+    "newUrl": "https://semicolon.africa/soul/",
+    "title": "Semicolon Africa",
+    "hasKw": false,
+    "flag": "ok"
+  },
+  {
+    "name": "CutStruct Technology",
+    "oldUrl": "https://cutstruct.com/careers",
+    "newUrl": "https://cutstruct.com/career",
+    "title": "Careers at Cutstruct – Join Our Construction Tech Team in Nigeria",
+    "hasKw": true,
+    "flag": "ok"
+  },
+  {
+    "name": "Vendease",
+    "oldUrl": "https://vendease.com/careers",
+    "newUrl": "https://www.dscvrfrsh.com/",
+    "title": "Discover Fresh - Food stock for your business",
+    "hasKw": false,
+    "flag": "HOST_CHANGED(dscvrfrsh.com)"
+  },
+  {
+    "name": "Bumpa",
+    "oldUrl": "https://getbumpa.com/careers",
+    "newUrl": "https://www.getbumpa.com/career",
+    "title": "Careers & Job Openings | Bumpa",
+    "hasKw": true,
+    "flag": "ok"
+  },
+  {
+    "name": "Moove Africa",
+    "oldUrl": "https://moove.io/careers",
+    "newUrl": "https://www.moove.io/",
+    "title": "Moove | The Future of Mobility",
+    "hasKw": false,
+    "flag": "ok"
+  },
+  {
+    "name": "Anakle",
+    "oldUrl": "https://anakle.com/careers",
+    "newUrl": "https://www.anakle.com/",
+    "title": "Anakle - A Global Digital/Creative Agency",
+    "hasKw": false,
+    "flag": "ok"
+  },
+  {
+    "name": "Genesys Tech Hub",
+    "oldUrl": "https://genesystechhub.com/careers",
+    "newUrl": "https://genesystechhub.substack.com/p/from-graphics-and-printing-jobs-in",
+    "title": "From Graphics and Printing Jobs in Enugu to Senior Product Designer at Wema Bank",
+    "hasKw": true,
+    "flag": "ok"
+  },
+  {
+    "name": "Ventures Platform",
+    "oldUrl": "https://venturesplatform.com/careers",
+    "newUrl": "https://www.venturesplatform.com/careers",
+    "title": "Ventures Platform | Careers",
+    "hasKw": true,
+    "flag": "ok"
+  },
+  {
+    "name": "Venture Garden Group (VGG)",
+    "oldUrl": "https://venturegardengroup.com/careers",
+    "newUrl": "https://venturegardengroup.com/",
+    "title": "Welcome to VGG - Venture Garden Group",
+    "hasKw": true,
+    "flag": "ok"
+  },
+  {
+    "name": "eTranzact International Plc",
+    "oldUrl": "https://etranzact.com/careers",
+    "newUrl": "https://etranzact.com/",
+    "title": "eTranzact",
+    "hasKw": false,
+    "flag": "ok"
+  },
+  {
+    "name": "Precise Financial Systems (PFS)",
+    "oldUrl": "https://pfsng.com/careers",
+    "newUrl": "https://pfsng.com/",
+    "title": "Precision Financial Services — Loans & Financial Solutions",
+    "hasKw": false,
+    "flag": "ok"
+  },
+  {
+    "name": "Impact Hub Lagos",
+    "oldUrl": "https://lagos.impacthub.net/careers",
+    "newUrl": "https://lagos.impacthub.net/",
+    "title": "Impact Hub Lagos &#8211; Entrepreneurship, Innovation, Coworking",
+    "hasKw": true,
+    "flag": "ok"
+  },
+  {
+    "name": "The Nest Innovation Technology Park",
+    "oldUrl": "https://thenest.ng/careers",
+    "newUrl": "https://thenest.com.ng/",
+    "title": "TheNest Innovation Park",
+    "hasKw": false,
+    "flag": "ok"
+  },
+  {
+    "name": "Leadspace",
+    "oldUrl": "https://theleadspace.co/careers",
+    "newUrl": "https://theleadspace.co/jobs",
+    "title": "(no title)",
+    "hasKw": false,
+    "flag": "ok"
+  },
+  {
+    "name": "Swipha (Swiss Pharma)",
+    "oldUrl": "https://swiphanigeria.com/careers",
+    "newUrl": "https://swiphanigeria.com/Career",
+    "title": "Start A Career Of Purpose With Us",
+    "hasKw": true,
+    "flag": "ok"
+  },
+  {
+    "name": "Yellow Card Financial (Nigeria)",
+    "oldUrl": "https://yellowcard.io/careers",
+    "newUrl": "https://yellowcard.bamboohr.com/careers",
+    "title": "BambooHR",
+    "hasKw": false,
+    "flag": "ok"
+  },
+  {
+    "name": "Brassical Tech",
+    "oldUrl": "https://brassical.com/careers",
+    "newUrl": "https://www.brassical.com/jobs",
+    "title": "Brassical - Estonia's Premier Entertainment Brass Band",
+    "hasKw": false,
+    "flag": "ok"
+  },
+  {
+    "name": "Pivo Africa",
+    "oldUrl": "https://pivo.africa/careers",
+    "newUrl": "https://www.ester.nyc/about/",
+    "title": "The Pokies Net Casino Australia ✔️ Online Pokies for Real Money and Free",
+    "hasKw": false,
+    "flag": "HOST_CHANGED(ester.nyc)"
+  },
+  {
+    "name": "Releaf",
+    "oldUrl": "https://releaf.africa/careers",
+    "newUrl": "https://www.wereleaf.earth/career",
+    "title": "Career",
+    "hasKw": true,
+    "flag": "ok"
+  },
+  {
+    "name": "SeamlessHR",
+    "oldUrl": "https://seamlesshr.com/careers",
+    "newUrl": "https://seamlesshr.com/careers/",
+    "title": "Become a Seamstar - SeamlessHR",
+    "hasKw": true,
+    "flag": "ok"
+  },
+  {
+    "name": "Sendchamp",
+    "oldUrl": "https://sendchamp.com/careers",
+    "newUrl": "https://app.notion.com/p/Sendchamp-Careers-5efb1c88163d4b7e81a5aaa8a11fffd1?__dm_a=1",
+    "title": "Notion",
+    "hasKw": false,
+    "flag": "HOST_CHANGED(app.notion.com)"
+  },
+  {
+    "name": "MyCover.ai",
+    "oldUrl": "https://mycover.ai/careers",
+    "newUrl": "https://mycover.ai/career",
+    "title": "MyCover.AI | Digital Infrastructure Powering Embedded Insurance",
+    "hasKw": true,
+    "flag": "ok"
+  },
+  {
+    "name": "Rubies Bank (Highstreet Microfinance)",
+    "oldUrl": "https://rubies.ng/careers",
+    "newUrl": "https://rubies.ng/",
+    "title": "Rubies Nigeria",
+    "hasKw": false,
+    "flag": "ok"
+  },
+  {
+    "name": "Verve International",
+    "oldUrl": "https://myverveworld.com/careers",
+    "newUrl": "https://myverveworld.com/",
+    "title": "Verve - Africa's Preferred Payment Card Scheme",
+    "hasKw": false,
+    "flag": "ok"
+  },
+  {
+    "name": "Africa Prudential Plc",
+    "oldUrl": "https://africaprudential.com/careers",
+    "newUrl": "https://www.africaprudential.com/",
+    "title": "Africaprudential",
+    "hasKw": false,
+    "flag": "ok"
+  },
+  {
+    "name": "Central Securities Clearing System (CSCS Plc)",
+    "oldUrl": "https://cscs.ng/careers",
+    "newUrl": "https://www.cscs.ng/career/",
+    "title": "Careers: CSCS",
+    "hasKw": true,
+    "flag": "ok"
+  },
+  {
+    "name": "Nigerian Exchange Group (NGX Group)",
+    "oldUrl": "https://ngxgroup.com/careers",
+    "newUrl": "https://ngxgroup.com/careers/",
+    "title": "Careers - Nigerian Exchange Group",
+    "hasKw": true,
+    "flag": "ok"
+  }
+]

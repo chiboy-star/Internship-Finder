@@ -39,10 +39,10 @@
     ],
     "notes": "Pan-African fintech unicorn based in Victoria Island. Runs graduate trainee and student internship rotations across frontend and API teams.",
     "status": "verified",
-    "watching_status": "watching",
-    "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
-    "alert_count": 1
+    "watching_status": "manual check",
+    "http_status": 403,
+    "last_change_seen": "Access restricted (403 Forbidden)",
+    "alert_count": 0
   },
   {
     "id": "comp_f465788dea89be25",
@@ -86,7 +86,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -107,9 +107,9 @@
     ],
     "notes": "Africa's first fintech unicorn, based in Victoria Island, Lagos. Established formal student internship programs and developer apprenticeships.",
     "status": "verified",
-    "watching_status": "watching",
-    "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "watching_status": "unverified",
+    "http_status": "network_error",
+    "last_change_seen": "Unreachable (network_error)",
     "alert_count": 0
   },
   {
@@ -130,9 +130,9 @@
     ],
     "notes": "Digital mobile challenger bank with office in Yaba/London. Actively recruits frontend engineers, QA, and mobile engineering interns.",
     "status": "unverified",
-    "watching_status": "unverified",
+    "watching_status": "no site found",
     "http_status": 406,
-    "last_change_seen": "Unreachable / connection error"
+    "last_change_seen": "Unreachable (406)"
   },
   {
     "id": "comp_6d11f8761ab95903",
@@ -152,10 +152,10 @@
     ],
     "notes": "Investment and wealth platform with top-tier UI design culture. Has an active campus ambassador and summer engineering internship program.",
     "status": "verified",
-    "watching_status": "watching",
-    "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
-    "alert_count": 1
+    "watching_status": "unverified",
+    "http_status": 405,
+    "last_change_seen": "Unreachable (405)",
+    "alert_count": 0
   },
   {
     "id": "comp_4d31f753bb3e3561",
@@ -177,7 +177,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -199,8 +199,8 @@
     "notes": "Largest health tech Electronic Medical Records platform in West Africa, headquartered in Lagos. Accepts software engineering interns.",
     "status": "verified",
     "watching_status": "watching",
-    "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "http_status": 202,
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -223,7 +223,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -246,17 +246,17 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
     "id": "comp_05213df996ff44c6",
     "name": "PalmPay",
-    "careers_url": "https://palmpay.com/careers",
+    "careers_url": "https://palmpay.com/",
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://palmpay.com/careers",
+    "evidence_url": "https://palmpay.com/",
     "contacts": [
       {
         "name": "PalmPay People Team",
@@ -266,10 +266,11 @@
       }
     ],
     "notes": "Digital payments platform processing millions of consumer transactions. Technology center in Ikeja / Victoria Island with student internship avenues.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": 500,
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_834b173d28957436",
@@ -291,7 +292,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -312,9 +313,9 @@
     ],
     "notes": "Pioneering pan-African digital credit and banking app based in Lagos. Offers early career engineering attachments and internship rotations.",
     "status": "unverified",
-    "watching_status": "unverified",
+    "watching_status": "no site found",
     "http_status": 404,
-    "last_change_seen": "Unreachable / connection error"
+    "last_change_seen": "Unreachable (404)"
   },
   {
     "id": "comp_82fc71bbcd9aef0c",
@@ -334,9 +335,9 @@
     ],
     "notes": "Fintech payment subsidiary of Guaranty Trust Holding Company (GTCO). Modern cloud-native payment infrastructure in Victoria Island, Lagos.",
     "status": "verified",
-    "watching_status": "watching",
-    "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "watching_status": "manual check",
+    "http_status": 403,
+    "last_change_seen": "Access restricted (403 Forbidden)",
     "alert_count": 0
   },
   {
@@ -359,17 +360,17 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
     "id": "comp_24fb1fc5d6b9a1cf",
     "name": "Raenest",
-    "careers_url": "https://raenest.com/careers",
+    "careers_url": "https://raenest.bamboohr.com/careers",
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://raenest.com/careers",
+    "evidence_url": "https://raenest.bamboohr.com/careers",
     "contacts": [
       {
         "name": "Raenest Engineering",
@@ -379,19 +380,19 @@
       }
     ],
     "notes": "Global payroll and invoicing platform for African contractors and remote workers. Lagos engineering hub with modern TypeScript and Next.js applications.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Repaired careers URL (2026-12-06)"
   },
   {
     "id": "comp_6537715fc79f3067",
     "name": "Geegpay",
-    "careers_url": "https://geegpay.africa/careers",
+    "careers_url": "https://raenest.bamboohr.com/careers",
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://geegpay.africa/careers",
+    "evidence_url": "https://raenest.bamboohr.com/careers",
     "contacts": [
       {
         "name": "Geegpay People",
@@ -401,10 +402,11 @@
       }
     ],
     "notes": "Virtual bank accounts and foreign exchange infrastructure built by Raenest. Hires junior software engineers and frontend apprentices.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_618b8445ebccf8a4",
@@ -426,7 +428,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -449,7 +451,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -470,9 +472,9 @@
     ],
     "notes": "SME business banking platform acquired by Paystack-backed consortium. Known for clean design, modern React, and backend Go architecture.",
     "status": "verified",
-    "watching_status": "watching",
-    "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "watching_status": "unverified",
+    "http_status": "network_error",
+    "last_change_seen": "Unreachable (network_error)",
     "alert_count": 0
   },
   {
@@ -495,7 +497,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -505,7 +507,7 @@
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://bujeti.com/careers",
+    "evidence_url": null,
     "contacts": [
       {
         "name": "Bujeti Engineering",
@@ -516,9 +518,10 @@
     ],
     "notes": "All-in-one corporate cards and expense management platform for African businesses. Tech hub in Lagos building real-time transaction reconciliation engines.",
     "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable / connection error"
+    "watching_status": "no site found",
+    "http_status": 200,
+    "last_change_seen": "No site found (reverted unrelated/cross-host redirect)",
+    "alert_count": 0
   },
   {
     "id": "comp_a5260cfb699c86da",
@@ -540,17 +543,17 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
     "id": "comp_95b07704204d5e81",
     "name": "OnePipe",
-    "careers_url": "https://onepipe.io/careers",
+    "careers_url": "https://onepipe.io/",
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://onepipe.io/careers",
+    "evidence_url": "https://onepipe.io/",
     "contacts": [
       {
         "name": "OnePipe People",
@@ -560,10 +563,11 @@
       }
     ],
     "notes": "Embedded finance API aggregator connecting financial institutions with consumer apps. Engineering headquarters in Lagos.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_70393b47956b16ab",
@@ -585,17 +589,17 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
     "id": "comp_50aa5583b84ac639",
     "name": "Paga",
-    "careers_url": "https://www.mypaga.com/careers",
+    "careers_url": "https://wearepaga.com/",
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://www.mypaga.com/careers",
+    "evidence_url": "https://wearepaga.com/?_gl=1*t652ne*_gcl_au*MjAzMDEwMjMzMC4xNzM0NDc4MTA0",
     "contacts": [
       {
         "name": "Paga People Ops",
@@ -605,19 +609,20 @@
       }
     ],
     "notes": "One of Nigeria's longest-standing mobile payment networks based in Yaba, Lagos. Deep engineering infrastructure in transaction routing and USSD.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_67a6187da38aee15",
     "name": "Remita (SystemSpecs)",
-    "careers_url": "https://systemspecs.com.ng/careers",
+    "careers_url": "https://systemspecs.com.ng/",
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://systemspecs.com.ng/careers",
+    "evidence_url": "https://systemspecs.com.ng/",
     "contacts": [
       {
         "name": "SystemSpecs Academy",
@@ -627,10 +632,11 @@
       }
     ],
     "notes": "National payments and treasury software enterprise (SystemSpecs). Operates structured annual graduate trainee and student internship schemes.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_57fa470cb7b76317",
@@ -650,9 +656,9 @@
     ],
     "notes": "Enterprise payment gateway powering major African retailers and airlines. Headquartered in Victoria Island, Lagos.",
     "status": "unverified",
-    "watching_status": "unverified",
+    "watching_status": "no site found",
     "http_status": "network_error",
-    "last_change_seen": "Unreachable / connection error"
+    "last_change_seen": "Unreachable (network_error)"
   },
   {
     "id": "comp_e3976346d7085f8b",
@@ -672,9 +678,9 @@
     ],
     "notes": "Omnichannel payment network operating thousands of POS agent terminals across Nigeria. Tech teams in Ikeja, Lagos.",
     "status": "verified",
-    "watching_status": "watching",
-    "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "watching_status": "unverified",
+    "http_status": "network_error",
+    "last_change_seen": "Unreachable (network_error)",
     "alert_count": 0
   },
   {
@@ -697,17 +703,17 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
     "id": "comp_a4ae750b610e875e",
     "name": "Anchor",
-    "careers_url": "https://getanchor.co/careers",
+    "careers_url": "https://getanchor.co/",
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://getanchor.co/careers",
+    "evidence_url": "https://getanchor.co/",
     "contacts": [
       {
         "name": "Anchor Team",
@@ -717,19 +723,20 @@
       }
     ],
     "notes": "Banking-as-a-service platform backed by Y Combinator. Enables African software teams to build banking features into products via clear APIs.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_8cfd5afa5ee28517",
     "name": "Bloc",
-    "careers_url": "https://blochq.io/careers",
+    "careers_url": "https://blochq.io/",
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://blochq.io/careers",
+    "evidence_url": "https://blochq.io/",
     "contacts": [
       {
         "name": "Bloc People",
@@ -739,10 +746,11 @@
       }
     ],
     "notes": "Fintech infrastructure provider offering suite of proprietary APIs for bill payments, agency banking, and custom card issuing.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_20bb0561060c8c7f",
@@ -764,7 +772,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -831,17 +839,17 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
     "id": "comp_09a815c16d3c4d87",
     "name": "Renmoney",
-    "careers_url": "https://renmoney.com/careers",
+    "careers_url": "https://renmoney.com/working-with-us",
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://renmoney.com/careers",
+    "evidence_url": "https://renmoney.com/working-with-us",
     "contacts": [
       {
         "name": "Renmoney Talent Team",
@@ -851,10 +859,11 @@
       }
     ],
     "notes": "Consumer finance institution with advanced algorithmic credit scoring in Ikoyi, Lagos. Recruits software developers and QA testers.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_c3e4acdac5758225",
@@ -876,7 +885,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -899,7 +908,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -922,17 +931,17 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
     "id": "comp_3d86d6eaf82a55ea",
     "name": "Stanbic IBTC Bank (Blue Lab & Tech Academy)",
-    "careers_url": "https://www.stanbicibtc.com/nigeria/personal/about-us/careers",
+    "careers_url": "https://www.stanbicibtc.com/nigeriaholdings/careers",
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://www.stanbicibtc.com/nigeria/personal/about-us/careers",
+    "evidence_url": "https://www.stanbicibtc.com/nigeriaholdings/careers",
     "contacts": [
       {
         "name": "Stanbic Blue Lab Talent",
@@ -942,10 +951,11 @@
       }
     ],
     "notes": "Standard Bank Group subsidiary in Nigeria. Runs Blue Lab innovation hub in Yaba and structured undergraduate SIWES / IT intern programs.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_991b62ea018d6559",
@@ -967,7 +977,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -988,9 +998,9 @@
     ],
     "notes": "Nigeria's premier commercial bank headquartered in Marina, Lagos. Operates dedicated Digital Innovation Lab recruiting computer science interns.",
     "status": "unverified",
-    "watching_status": "unverified",
+    "watching_status": "no site found",
     "http_status": "network_error",
-    "last_change_seen": "Unreachable / connection error"
+    "last_change_seen": "Unreachable (network_error)"
   },
   {
     "id": "comp_88b5cf8da2be8b2e",
@@ -1012,7 +1022,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -1035,8 +1045,8 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
-    "alert_count": 1
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_f3fe4693256044ce",
@@ -1058,7 +1068,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -1081,7 +1091,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -1126,8 +1136,8 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
-    "alert_count": 1
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_b0af1af8f68f5c11",
@@ -1149,7 +1159,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -1172,7 +1182,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -1217,7 +1227,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -1240,7 +1250,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -1263,7 +1273,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -1284,9 +1294,9 @@
     ],
     "notes": "Telecom network provider with head office in Banana Island, Ikoyi. Software teams develop self-care portals and subscriber services.",
     "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": "timeout",
-    "last_change_seen": "Unreachable / connection error"
+    "watching_status": "no site found",
+    "http_status": "network_error",
+    "last_change_seen": "Unreachable (network_error)"
   },
   {
     "id": "comp_7bf2aae878916b6c",
@@ -1306,9 +1316,9 @@
     ],
     "notes": "West Africa's leading subsea cable and connectivity infrastructure provider based in Victoria Island / Lekki. Employs network and software developers.",
     "status": "unverified",
-    "watching_status": "manual check",
-    "http_status": 403,
-    "last_change_seen": "Access restricted (403 Forbidden)"
+    "watching_status": "unverified",
+    "http_status": "network_error",
+    "last_change_seen": "Unreachable (network_error)"
   },
   {
     "id": "comp_1ce8662057cc9e99",
@@ -1330,7 +1340,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -1351,9 +1361,9 @@
     ],
     "notes": "Interconnection hub and data centre provider in Victoria Island, Lagos. Recruits network operations and automation interns.",
     "status": "unverified",
-    "watching_status": "unverified",
+    "watching_status": "no site found",
     "http_status": "network_error",
-    "last_change_seen": "Unreachable / connection error"
+    "last_change_seen": "Unreachable (network_error)"
   },
   {
     "id": "comp_a7e4e4c62efb5490",
@@ -1373,9 +1383,9 @@
     ],
     "notes": "Public digital infrastructure and cloud services operator with tech operations in Lagos. Regularly accepts university SIWES students.",
     "status": "verified",
-    "watching_status": "watching",
-    "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "watching_status": "unverified",
+    "http_status": "network_error",
+    "last_change_seen": "Unreachable (network_error)",
     "alert_count": 0
   },
   {
@@ -1396,18 +1406,18 @@
     ],
     "notes": "Pioneer fiber-optic internet broadband company based in Victoria Island, Lagos. Hires student software engineering trainees.",
     "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable / connection error"
+    "watching_status": "no site found",
+    "http_status": 503,
+    "last_change_seen": "Unreachable (503)"
   },
   {
     "id": "comp_54999d17b0742cd0",
     "name": "FiberOne Broadband",
-    "careers_url": "https://fob.ng/careers",
+    "careers_url": "https://fob.ng/about/",
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://fob.ng/careers",
+    "evidence_url": "https://fob.ng/about/",
     "contacts": [
       {
         "name": "FiberOne People",
@@ -1417,10 +1427,11 @@
       }
     ],
     "notes": "Fast-growing FTTH fiber internet provider in Lekki and Ikeja, Lagos. Employs web developers and customer portal engineers.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_f89398692f2b58bc",
@@ -1442,7 +1453,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -1465,17 +1476,17 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
     "id": "comp_15db5558443bb3d9",
     "name": "Swift Networks",
-    "careers_url": "https://swiftng.com/careers",
+    "careers_url": "https://swiftng.com/home/career",
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://swiftng.com/careers",
+    "evidence_url": "https://swiftng.com/home/career",
     "contacts": [
       {
         "name": "Swift Talent",
@@ -1485,10 +1496,11 @@
       }
     ],
     "notes": "High-speed broadband provider in Victoria Island, Lagos. Tech team develops customer portals, billing integration, and VoIP software.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_a55c3ccdce143282",
@@ -1510,7 +1522,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -1531,9 +1543,9 @@
     ],
     "notes": "Licensed enterprise connectivity and managed IT service provider based in Ikoyi, Lagos. Welcomes university software engineering interns.",
     "status": "unverified",
-    "watching_status": "unverified",
+    "watching_status": "no site found",
     "http_status": "network_error",
-    "last_change_seen": "Unreachable / connection error"
+    "last_change_seen": "Unreachable (network_error)"
   },
   {
     "id": "comp_33a212e75a7f7c16",
@@ -1555,17 +1567,17 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
     "id": "comp_da73106e6a5454ff",
     "name": "Wellahealth",
-    "careers_url": "https://wellahealth.com/careers",
+    "careers_url": "https://wellahealth.com/Career/Index",
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://wellahealth.com/careers",
+    "evidence_url": "https://wellahealth.com/Career/Index",
     "contacts": [
       {
         "name": "Wellahealth Talent",
@@ -1575,10 +1587,11 @@
       }
     ],
     "notes": "Affordable micro-health insurance and pharmacy digital network in Lagos. Tech team uses modern React and Node.js microservices.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_962b9c7afac8b446",
@@ -1600,7 +1613,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -1623,7 +1636,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -1646,7 +1659,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -1669,7 +1682,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -1692,7 +1705,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -1713,9 +1726,9 @@
     ],
     "notes": "Composite e-commerce marketplace and KongaPay provider in Ikeja, Lagos. Employs web developers and cloud operations engineers.",
     "status": "verified",
-    "watching_status": "watching",
-    "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "watching_status": "manual check",
+    "http_status": 403,
+    "last_change_seen": "Access restricted (403 Forbidden)",
     "alert_count": 0
   },
   {
@@ -1738,17 +1751,17 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
     "id": "comp_a335b5ef4d7021cc",
     "name": "Sabi",
-    "careers_url": "https://sabi.am/careers",
+    "careers_url": "https://sabi.am/about",
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://sabi.am/careers",
+    "evidence_url": "https://sabi.am/about",
     "contacts": [
       {
         "name": "Sabi People",
@@ -1758,10 +1771,11 @@
       }
     ],
     "notes": "B2B digital commerce platform enabling merchant distribution networks across West Africa. Tech office based in Victoria Island, Lagos.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_c780f24e75298e98",
@@ -1781,9 +1795,9 @@
     ],
     "notes": "B2B retail-tech enterprise with logistics software connecting informal retail stores. Engineering team based in Ikeja, Lagos.",
     "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": "timeout",
-    "last_change_seen": "Unreachable / connection error"
+    "watching_status": "no site found",
+    "http_status": "network_error",
+    "last_change_seen": "Unreachable (network_error)"
   },
   {
     "id": "comp_aad1c124596886b4",
@@ -1805,7 +1819,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -1826,9 +1840,9 @@
     ],
     "notes": "Mobility tech company pioneering electric vehicle fleet management, digital subscription financing, and IoT telemetry in Lagos.",
     "status": "unverified",
-    "watching_status": "unverified",
+    "watching_status": "no site found",
     "http_status": "network_error",
-    "last_change_seen": "Unreachable / connection error"
+    "last_change_seen": "Unreachable (network_error)"
   },
   {
     "id": "comp_5594aed897f64abb",
@@ -1848,18 +1862,18 @@
     ],
     "notes": "Last-mile on-demand logistics and delivery tech platform in Ilupeju, Lagos. Develops geolocation and dispatch software.",
     "status": "unverified",
-    "watching_status": "unverified",
+    "watching_status": "no site found",
     "http_status": "network_error",
-    "last_change_seen": "Unreachable / connection error"
+    "last_change_seen": "Unreachable (network_error)"
   },
   {
     "id": "comp_eb73982a3ff19caa",
     "name": "Shuttlers",
-    "careers_url": "https://shuttlers.ng/careers",
+    "careers_url": "https://www.shuttlers.co/resources/careers",
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://shuttlers.ng/careers",
+    "evidence_url": "https://www.shuttlers.co/resources/careers",
     "contacts": [
       {
         "name": "Shuttlers Talent",
@@ -1869,10 +1883,11 @@
       }
     ],
     "notes": "Technology-driven shared mobility and corporate bus-pooling platform headquartered in Lekki, Lagos. Hires mobile and backend engineers.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_8c9335457630ffb0",
@@ -1892,9 +1907,9 @@
     ],
     "notes": "Pan-African digital logistics platform matching freight haulers with enterprise cargo owners. Tech hub in Yaba, Lagos.",
     "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": "timeout",
-    "last_change_seen": "Unreachable / connection error"
+    "watching_status": "no site found",
+    "http_status": "network_error",
+    "last_change_seen": "Unreachable (network_error)"
   },
   {
     "id": "comp_169f1a373f332619",
@@ -1914,9 +1929,9 @@
     ],
     "notes": "E-commerce fulfillment, logistics, and international shipping platform for African merchants. Engineering office in Ikeja, Lagos.",
     "status": "unverified",
-    "watching_status": "unverified",
+    "watching_status": "no site found",
     "http_status": "network_error",
-    "last_change_seen": "Unreachable / connection error"
+    "last_change_seen": "Unreachable (network_error)"
   },
   {
     "id": "comp_5a5abec61bb45f8c",
@@ -1938,17 +1953,17 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
     "id": "comp_59fafe074417c434",
     "name": "uLesson Education",
-    "careers_url": "https://ulesson.com/careers",
+    "careers_url": "https://ulesson.com/",
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://ulesson.com/careers",
+    "evidence_url": "https://ulesson.com/",
     "contacts": [
       {
         "name": "uLesson People",
@@ -1958,19 +1973,20 @@
       }
     ],
     "notes": "Leading African edtech platform delivering live interactive learning and STEM video courses across West Africa. Engineering hub in Lagos.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_17e142ab840187b7",
     "name": "AltSchool Africa / TalentQL",
-    "careers_url": "https://altschoolafrica.com/careers",
+    "careers_url": "https://altschoolafrica.com/careers/",
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://altschoolafrica.com/careers",
+    "evidence_url": "https://altschoolafrica.com/careers/",
     "contacts": [
       {
         "name": "AltSchool People",
@@ -1980,19 +1996,20 @@
       }
     ],
     "notes": "Online higher education and technical skills academy training thousands of software engineers in Nigeria. Strong engineering hub in Lekki, Lagos.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": "timeout",
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_29b935dbae30e1f2",
     "name": "PrepClass",
-    "careers_url": "https://prepclass.com.ng/careers",
+    "careers_url": "https://prepclass.com.ng/about",
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://prepclass.com.ng/careers",
+    "evidence_url": "https://prepclass.com.ng/about",
     "contacts": [
       {
         "name": "PrepClass HR",
@@ -2002,19 +2019,20 @@
       }
     ],
     "notes": "Edtech tutoring marketplace matching students with verified local academic tutors. Tech team based in Yaba, Lagos.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_d123868f02ac28f1",
     "name": "Semicolon Africa",
-    "careers_url": "https://semicolon.africa/careers",
+    "careers_url": "https://semicolon.africa/soul/",
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://semicolon.africa/careers",
+    "evidence_url": "https://semicolon.africa/soul/",
     "contacts": [
       {
         "name": "Semicolon Talent",
@@ -2024,10 +2042,11 @@
       }
     ],
     "notes": "Software engineering academy and venture studio based in Yaba, Lagos. Trains software developers and matches students with local enterprise tech teams.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_964fffee5ebc25b2",
@@ -2049,7 +2068,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -2072,7 +2091,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -2095,17 +2114,17 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
     "id": "comp_0175cc90b7849e10",
     "name": "CutStruct Technology",
-    "careers_url": "https://cutstruct.com/careers",
+    "careers_url": "https://cutstruct.com/career",
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://cutstruct.com/careers",
+    "evidence_url": "https://cutstruct.com/career",
     "contacts": [
       {
         "name": "CutStruct Talent",
@@ -2115,10 +2134,11 @@
       }
     ],
     "notes": "Construction technology startup building digital procurement and price comparison marketplaces for builders. Lagos engineering hub.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_84dfc5fbed6f3c5c",
@@ -2127,7 +2147,7 @@
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://vendease.com/careers",
+    "evidence_url": null,
     "contacts": [
       {
         "name": "Vendease Talent",
@@ -2138,18 +2158,19 @@
     ],
     "notes": "Food supply chain and procurement platform for African restaurants and hotels. Engineering headquarters in Lagos builds inventory tracking systems.",
     "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable / connection error"
+    "watching_status": "no site found",
+    "http_status": 200,
+    "last_change_seen": "No site found (reverted unrelated/cross-host redirect)",
+    "alert_count": 0
   },
   {
     "id": "comp_6929525dc8663149",
     "name": "Bumpa",
-    "careers_url": "https://getbumpa.com/careers",
+    "careers_url": "https://www.getbumpa.com/career",
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://getbumpa.com/careers",
+    "evidence_url": "https://www.getbumpa.com/career",
     "contacts": [
       {
         "name": "Bumpa People",
@@ -2159,10 +2180,11 @@
       }
     ],
     "notes": "Mobile-first commerce tool enabling micro-businesses to set up online stores, manage bookkeeping, and issue invoices. Headquartered in Yaba, Lagos.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_dcde938ea80c806e",
@@ -2182,18 +2204,18 @@
     ],
     "notes": "Developer tools and automated payroll software for fast-growing Nigerian companies. Lagos tech team.",
     "status": "unverified",
-    "watching_status": "unverified",
+    "watching_status": "no site found",
     "http_status": "network_error",
-    "last_change_seen": "Unreachable / connection error"
+    "last_change_seen": "Unreachable (network_error)"
   },
   {
     "id": "comp_012ac80400439321",
     "name": "Moove Africa",
-    "careers_url": "https://moove.io/careers",
+    "careers_url": "https://www.moove.io/",
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://moove.io/careers",
+    "evidence_url": "https://www.moove.io/",
     "contacts": [
       {
         "name": "Moove Talent",
@@ -2203,10 +2225,11 @@
       }
     ],
     "notes": "Global mobility fintech and Uber's exclusive vehicle supply partner in Africa. Technology hub in Victoria Island, Lagos.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_5f872c2f95654c66",
@@ -2228,7 +2251,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -2249,18 +2272,18 @@
     ],
     "notes": "Premier digital design and web development agency in Victoria Island, Lagos. Famous for building top fintech corporate portals and accessible web apps.",
     "status": "unverified",
-    "watching_status": "unverified",
+    "watching_status": "no site found",
     "http_status": "network_error",
-    "last_change_seen": "Unreachable / connection error"
+    "last_change_seen": "Unreachable (network_error)"
   },
   {
     "id": "comp_5c23fd1e66fe473f",
     "name": "Anakle",
-    "careers_url": "https://anakle.com/careers",
+    "careers_url": "https://www.anakle.com/",
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://anakle.com/careers",
+    "evidence_url": "https://www.anakle.com/",
     "contacts": [
       {
         "name": "Anakle Talent",
@@ -2270,10 +2293,11 @@
       }
     ],
     "notes": "Digital technology and creative engineering agency based in Lekki Phase 1, Lagos. Builds enterprise web platforms, games, and web apps.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_bbf512cd962bd040",
@@ -2295,17 +2319,17 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
     "id": "comp_6617af3f91c44a55",
     "name": "Genesys Tech Hub",
-    "careers_url": "https://genesystechhub.com/careers",
+    "careers_url": "https://genesystechhub.com/",
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://genesystechhub.com/careers",
+    "evidence_url": "https://genesystechhub.com/",
     "contacts": [
       {
         "name": "Genesys Talent",
@@ -2315,10 +2339,11 @@
       }
     ],
     "notes": "Software development incubator and enterprise talent academy. Runs Learnable software internship for undergraduates across Nigeria.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_318223ad8dcadfc5",
@@ -2340,17 +2365,17 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
     "id": "comp_2c79b16d30dc6592",
     "name": "Ventures Platform",
-    "careers_url": "https://venturesplatform.com/careers",
+    "careers_url": "https://www.venturesplatform.com/careers",
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://venturesplatform.com/careers",
+    "evidence_url": "https://www.venturesplatform.com/careers",
     "contacts": [
       {
         "name": "Ventures Platform Talent",
@@ -2360,10 +2385,11 @@
       }
     ],
     "notes": "Leading early-stage pan-African venture capital firm and startup studio with major portfolio companies in Lagos. Matches interns with portfolio startups.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": "timeout",
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_4482dde04275f46a",
@@ -2383,9 +2409,9 @@
     ],
     "notes": "Enterprise digital transformation and identity solutions provider in Ikeja GRA, Lagos. Built Eyowo and large corporate ERP web applications.",
     "status": "unverified",
-    "watching_status": "unverified",
+    "watching_status": "no site found",
     "http_status": "network_error",
-    "last_change_seen": "Unreachable / connection error"
+    "last_change_seen": "Unreachable (network_error)"
   },
   {
     "id": "comp_e2bdfb1935e4b04c",
@@ -2407,17 +2433,17 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
     "id": "comp_f9362f0811ad1f89",
     "name": "Venture Garden Group (VGG)",
-    "careers_url": "https://venturegardengroup.com/careers",
+    "careers_url": "https://venturegardengroup.com/",
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://venturegardengroup.com/careers",
+    "evidence_url": "https://venturegardengroup.com/",
     "contacts": [
       {
         "name": "VGG Talent Team",
@@ -2427,10 +2453,11 @@
       }
     ],
     "notes": "Holding company that builds fintech and data solutions for aviation, power, and financial sectors in Lagos. Known for hiring IT attachment students.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_d7c28d53da9de318",
@@ -2452,17 +2479,17 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
     "id": "comp_d520e745f851bf21",
     "name": "eTranzact International Plc",
-    "careers_url": "https://etranzact.com/careers",
+    "careers_url": "https://etranzact.com/",
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://etranzact.com/careers",
+    "evidence_url": "https://etranzact.com/",
     "contacts": [
       {
         "name": "eTranzact HR",
@@ -2472,19 +2499,20 @@
       }
     ],
     "notes": "Pioneering multi-application electronic payment switching platform in Lagos. Hires software developers for transaction security and cloud systems.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_5cae75c558b3871e",
     "name": "Precise Financial Systems (PFS)",
-    "careers_url": "https://pfsng.com/careers",
+    "careers_url": "https://pfsng.com/",
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://pfsng.com/careers",
+    "evidence_url": "https://pfsng.com/",
     "contacts": [
       {
         "name": "PFS Human Resources",
@@ -2494,10 +2522,11 @@
       }
     ],
     "notes": "Financial software development agency based in Ikeja, Lagos. Builds enterprise cheque clearing, pension administration, and reconciliation systems.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_464e3f667de3cdbd",
@@ -2519,7 +2548,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -2541,8 +2570,8 @@
     "notes": "Major financial technology systems integrator in West Africa based in Victoria Island, Lagos. Partners with major core banking system providers.",
     "status": "verified",
     "watching_status": "watching",
-    "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "http_status": 202,
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -2565,7 +2594,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -2586,9 +2615,9 @@
     ],
     "notes": "Identity management and transactional technology enterprise in Victoria Island, Lagos. Employs student industrial trainees in software development.",
     "status": "unverified",
-    "watching_status": "unverified",
+    "watching_status": "no site found",
     "http_status": "network_error",
-    "last_change_seen": "Unreachable / connection error"
+    "last_change_seen": "Unreachable (network_error)"
   },
   {
     "id": "comp_a09ad0dfa2e19bab",
@@ -2610,8 +2639,8 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
-    "alert_count": 1
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_0ae649155c24e1ea",
@@ -2633,7 +2662,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -2656,7 +2685,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -2679,8 +2708,8 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
-    "alert_count": 1
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_43720100f3623d21",
@@ -2700,9 +2729,9 @@
     ],
     "notes": "Systems integration and management consulting firm providing custom enterprise software solutions. Lagos office employs student developers.",
     "status": "unverified",
-    "watching_status": "unverified",
+    "watching_status": "no site found",
     "http_status": "network_error",
-    "last_change_seen": "Unreachable / connection error"
+    "last_change_seen": "Unreachable (network_error)"
   },
   {
     "id": "comp_f1a5da9a9f1afe4c",
@@ -2724,7 +2753,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -2745,9 +2774,9 @@
     ],
     "notes": "Leading Microsoft and Cisco enterprise cloud partner in Ikeja, Lagos. Employs software developers and cloud engineers across enterprise clients.",
     "status": "unverified",
-    "watching_status": "unverified",
+    "watching_status": "no site found",
     "http_status": 404,
-    "last_change_seen": "Unreachable / connection error"
+    "last_change_seen": "Unreachable (404)"
   },
   {
     "id": "comp_44920463fe15f43a",
@@ -2769,17 +2798,17 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
     "id": "comp_ad4f32bbf3ced090",
     "name": "Impact Hub Lagos",
-    "careers_url": "https://lagos.impacthub.net/careers",
+    "careers_url": "https://lagos.impacthub.net/",
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://lagos.impacthub.net/careers",
+    "evidence_url": "https://lagos.impacthub.net/",
     "contacts": [
       {
         "name": "Impact Hub Community",
@@ -2789,19 +2818,20 @@
       }
     ],
     "notes": "Innovation lab and entrepreneurial community in Ikoyi, Lagos fostering social impact tech startups and software apprentices.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_cbd4223736fa7a97",
     "name": "The Nest Innovation Technology Park",
-    "careers_url": "https://thenest.ng/careers",
+    "careers_url": "https://thenest.com.ng/",
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://thenest.ng/careers",
+    "evidence_url": "https://thenest.com.ng/",
     "contacts": [
       {
         "name": "The Nest Community",
@@ -2811,10 +2841,11 @@
       }
     ],
     "notes": "Tech ecosystem community and incubation park in Yaba, Lagos. Supports early-stage developer cohorts and student tech internships.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_7dce98cc8f5f95eb",
@@ -2836,17 +2867,17 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
     "id": "comp_e358f988e4ae82a2",
     "name": "Leadspace",
-    "careers_url": "https://theleadspace.co/careers",
+    "careers_url": "https://theleadspace.co/jobs",
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://theleadspace.co/careers",
+    "evidence_url": "https://theleadspace.co/jobs",
     "contacts": [
       {
         "name": "Leadspace Operations",
@@ -2856,10 +2887,11 @@
       }
     ],
     "notes": "Startup workspace and community hub in Yaba and Ojodu, Lagos hosting hundreds of Nigerian tech founders and developer collectives.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_015578181e3bc489",
@@ -2879,9 +2911,9 @@
     ],
     "notes": "Pioneer Nigerian tech accelerator and venture development park with operations in Ikeja, Lagos. Coordinates student internship placements.",
     "status": "unverified",
-    "watching_status": "unverified",
+    "watching_status": "no site found",
     "http_status": "network_error",
-    "last_change_seen": "Unreachable / connection error"
+    "last_change_seen": "Unreachable (network_error)"
   },
   {
     "id": "comp_1f35d0f3549276ad",
@@ -2903,7 +2935,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -2926,7 +2958,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -2949,7 +2981,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -2972,17 +3004,17 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
     "id": "comp_4b22df5d4de04334",
     "name": "Swipha (Swiss Pharma)",
-    "careers_url": "https://swiphanigeria.com/careers",
+    "careers_url": "https://swiphanigeria.com/Career",
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://swiphanigeria.com/careers",
+    "evidence_url": "https://swiphanigeria.com/Career",
     "contacts": [
       {
         "name": "Swipha HR",
@@ -2992,10 +3024,11 @@
       }
     ],
     "notes": "Major healthcare enterprise in Agege, Lagos. Operates enterprise IT systems and takes annual engineering industrial trainees.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_378249b40d2f9d64",
@@ -3015,9 +3048,9 @@
     ],
     "notes": "Venture capital and technology development firm with deep enterprise and angel investments across Lagos. Facilitates student startup placements.",
     "status": "unverified",
-    "watching_status": "unverified",
+    "watching_status": "no site found",
     "http_status": "network_error",
-    "last_change_seen": "Unreachable / connection error"
+    "last_change_seen": "Unreachable (network_error)"
   },
   {
     "id": "comp_c0429084167f2269",
@@ -3039,7 +3072,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -3081,19 +3114,20 @@
       }
     ],
     "notes": "Global cryptocurrency and digital asset exchange with established customer operations and security engineering hub in Lagos.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": "timeout",
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_63c742a8382e64e4",
     "name": "Yellow Card Financial (Nigeria)",
-    "careers_url": "https://yellowcard.io/careers",
+    "careers_url": "https://yellowcard.bamboohr.com/careers",
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://yellowcard.io/careers",
+    "evidence_url": "https://yellowcard.bamboohr.com/careers",
     "contacts": [
       {
         "name": "Yellow Card Talent",
@@ -3103,10 +3137,11 @@
       }
     ],
     "notes": "Pan-African stablecoin and digital asset on/off ramp infrastructure. Strong remote and Lagos engineering teams.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_93ef3efb473dfb0f",
@@ -3115,7 +3150,7 @@
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://brassical.com/careers",
+    "evidence_url": null,
     "contacts": [
       {
         "name": "Brassical People",
@@ -3126,9 +3161,10 @@
     ],
     "notes": "Enterprise financial software consulting and microservices development team based in Lagos.",
     "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": "timeout",
-    "last_change_seen": "Unreachable / connection error"
+    "watching_status": "no site found",
+    "http_status": 200,
+    "last_change_seen": "No site found (reverted unrelated/cross-host redirect)",
+    "alert_count": 0
   },
   {
     "id": "comp_ee291cc881a7b207",
@@ -3148,9 +3184,9 @@
     ],
     "notes": "Financial management and digital bookkeeping app for African micro-merchants. Lagos office builds fast mobile and backend tools.",
     "status": "unverified",
-    "watching_status": "unverified",
+    "watching_status": "no site found",
     "http_status": "network_error",
-    "last_change_seen": "Unreachable / connection error"
+    "last_change_seen": "Unreachable (network_error)"
   },
   {
     "id": "comp_ee4dad7c330cf04d",
@@ -3169,10 +3205,11 @@
       }
     ],
     "notes": "B2B payment automation and cash flow management software for African distributors and FMCG corporations. Lagos engineering team.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": "timeout",
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_7519104018f3633d",
@@ -3181,7 +3218,7 @@
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://pivo.africa/careers",
+    "evidence_url": null,
     "contacts": [
       {
         "name": "Pivo People",
@@ -3192,9 +3229,10 @@
     ],
     "notes": "Trade financing and digital banking platform built for supply chain and logistics players in Lagos.",
     "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": "timeout",
-    "last_change_seen": "Unreachable / connection error"
+    "watching_status": "no site found",
+    "http_status": 200,
+    "last_change_seen": "No site found (reverted unrelated/cross-host redirect)",
+    "alert_count": 0
   },
   {
     "id": "comp_9e273346ee9d4d0e",
@@ -3221,11 +3259,11 @@
   {
     "id": "comp_a70d7180d1d94d7b",
     "name": "Releaf",
-    "careers_url": "https://releaf.africa/careers",
+    "careers_url": "https://www.wereleaf.earth/career",
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://releaf.africa/careers",
+    "evidence_url": "https://www.wereleaf.earth/career",
     "contacts": [
       {
         "name": "Releaf Talent",
@@ -3235,19 +3273,20 @@
       }
     ],
     "notes": "Agtech and industrial food processing hardware/software platform in Lagos. Employs embedded software engineers and web developers.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": "timeout",
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_1a3a419e5ba7194e",
     "name": "SeamlessHR",
-    "careers_url": "https://seamlesshr.com/careers",
+    "careers_url": "https://seamlesshr.com/careers/",
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://seamlesshr.com/careers",
+    "evidence_url": "https://seamlesshr.com/careers/",
     "contacts": [
       {
         "name": "SeamlessHR Talent Team",
@@ -3257,10 +3296,11 @@
       }
     ],
     "notes": "Africa's leading cloud HR and payroll software enterprise based in Lagos. Hires software developers for enterprise ERP web applications.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": "timeout",
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_50e4de1c854560b0",
@@ -3280,9 +3320,9 @@
     ],
     "notes": "Cloud payroll, benefits, and tax compliance platform operating across Nigeria and Ghana. Engineering office in Lagos.",
     "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": "timeout",
-    "last_change_seen": "Unreachable / connection error"
+    "watching_status": "no site found",
+    "http_status": "network_error",
+    "last_change_seen": "Unreachable (network_error)"
   },
   {
     "id": "comp_87e5a538625138de",
@@ -3304,17 +3344,17 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
     "id": "comp_0eb79359cfcc9974",
     "name": "Sendchamp",
-    "careers_url": "https://sendchamp.com/careers",
+    "careers_url": "https://app.notion.com/p/Sendchamp-Careers-5efb1c88163d4b7e81a5aaa8a11fffd1?__dm_a=1",
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://sendchamp.com/careers",
+    "evidence_url": "https://app.notion.com/p/Sendchamp-Careers-5efb1c88163d4b7e81a5aaa8a11fffd1?__dm_a=1",
     "contacts": [
       {
         "name": "Sendchamp People",
@@ -3324,10 +3364,11 @@
       }
     ],
     "notes": "Multichannel communications platform acquired by OneLiquidity. Provides unified SMS, email, voice, and WhatsApp APIs for African businesses.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": "timeout",
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_126ec675426abe49",
@@ -3347,9 +3388,9 @@
     ],
     "notes": "Customer data and email automation platform built by Nigerian engineers. Modern TypeScript, Node, and Next.js technology stack.",
     "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": "timeout",
-    "last_change_seen": "Unreachable / connection error"
+    "watching_status": "no site found",
+    "http_status": "network_error",
+    "last_change_seen": "Unreachable (network_error)"
   },
   {
     "id": "comp_1c67537a9ebfad06",
@@ -3371,7 +3412,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -3392,9 +3433,9 @@
     ],
     "notes": "Non-profit innovation and ecosystem arm supporting technology talent, developer bootcamps, and early-career software apprenticeships.",
     "status": "unverified",
-    "watching_status": "unverified",
+    "watching_status": "no site found",
     "http_status": "network_error",
-    "last_change_seen": "Unreachable / connection error"
+    "last_change_seen": "Unreachable (network_error)"
   },
   {
     "id": "comp_54967279d56c80c8",
@@ -3416,7 +3457,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -3437,9 +3478,9 @@
     ],
     "notes": "Pan-African non-profit equipping African youths with tech micro-scholarships, developer training, and internship placement in Lagos tech firms.",
     "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": "timeout",
-    "last_change_seen": "Unreachable / connection error"
+    "watching_status": "no site found",
+    "http_status": "network_error",
+    "last_change_seen": "Unreachable (network_error)"
   },
   {
     "id": "comp_87f0908cfa9a5b84",
@@ -3461,17 +3502,17 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
     "id": "comp_75e90558f8a7b21d",
     "name": "MyCover.ai",
-    "careers_url": "https://mycover.ai/careers",
+    "careers_url": "https://mycover.ai/career",
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://mycover.ai/careers",
+    "evidence_url": "https://mycover.ai/career",
     "contacts": [
       {
         "name": "MyCover.ai People",
@@ -3481,10 +3522,11 @@
       }
     ],
     "notes": "Open insurance API infrastructure connecting insurance underwriters with digital distributors in Nigeria. Lagos engineering office.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_6c745436da1a46f0",
@@ -3506,7 +3548,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -3529,7 +3571,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -3552,7 +3594,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -3573,9 +3615,9 @@
     ],
     "notes": "Pioneer digital agriculture platform in Lagos. Hires web developers, cloud administrators, and mobile app programmers.",
     "status": "unverified",
-    "watching_status": "unverified",
+    "watching_status": "no site found",
     "http_status": "network_error",
-    "last_change_seen": "Unreachable / connection error"
+    "last_change_seen": "Unreachable (network_error)"
   },
   {
     "id": "comp_43ee30bef2b06bbf",
@@ -3595,18 +3637,18 @@
     ],
     "notes": "Licensed microfinance banking entity of Kuda Technologies based in Yaba, Lagos. Active student trainee and internship intake across banking software.",
     "status": "unverified",
-    "watching_status": "unverified",
+    "watching_status": "no site found",
     "http_status": 406,
-    "last_change_seen": "Unreachable / connection error"
+    "last_change_seen": "Unreachable (406)"
   },
   {
     "id": "comp_30aa70ff2f2c8fe4",
     "name": "Rubies Bank (Highstreet Microfinance)",
-    "careers_url": "https://rubies.ng/careers",
+    "careers_url": "https://rubies.ng/",
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://rubies.ng/careers",
+    "evidence_url": "https://rubies.ng/",
     "contacts": [
       {
         "name": "Rubies People",
@@ -3616,10 +3658,11 @@
       }
     ],
     "notes": "Digital banking-as-a-service and neobank platform based in Lagos. Technology team builds customizable banking modules.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_52f80603f72ad1b6",
@@ -3641,7 +3684,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -3662,9 +3705,9 @@
     ],
     "notes": "Multi-purpose recharge and digital airtime/data services platform based in Lagos. Hires web and API developers.",
     "status": "unverified",
-    "watching_status": "unverified",
+    "watching_status": "no site found",
     "http_status": "network_error",
-    "last_change_seen": "Unreachable / connection error"
+    "last_change_seen": "Unreachable (network_error)"
   },
   {
     "id": "comp_2d35a39d062ddeac",
@@ -3686,7 +3729,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -3707,9 +3750,9 @@
     ],
     "notes": "Software development and payments enterprise in Ikeja, Lagos. Major partner with NIBSS for payment integration and domain registrar services.",
     "status": "verified",
-    "watching_status": "watching",
-    "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "watching_status": "unverified",
+    "http_status": "network_error",
+    "last_change_seen": "Unreachable (network_error)",
     "alert_count": 0
   },
   {
@@ -3730,19 +3773,19 @@
     ],
     "notes": "Core national payment and clearing infrastructure owned by Central Bank of Nigeria and licensed commercial banks. Based in Victoria Island; takes top SIWES students.",
     "status": "verified",
-    "watching_status": "watching",
-    "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "watching_status": "manual check",
+    "http_status": 403,
+    "last_change_seen": "Access restricted (403 Forbidden)",
     "alert_count": 0
   },
   {
     "id": "comp_10e6129e3bff69ab",
     "name": "Verve International",
-    "careers_url": "https://myverveworld.com/careers",
+    "careers_url": "https://myverveworld.com/",
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://myverveworld.com/careers",
+    "evidence_url": "https://myverveworld.com/",
     "contacts": [
       {
         "name": "Verve Talent Team",
@@ -3752,10 +3795,11 @@
       }
     ],
     "notes": "Africa's largest domestic payment card brand, operating under Interswitch Group in Victoria Island, Lagos. Card EMV and payment chip engineers.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_ef1caa9e13284790",
@@ -3775,9 +3819,9 @@
     ],
     "notes": "Consumer payment and bill presentment platform powered by Interswitch in Victoria Island, Lagos. Recruits frontend and mobile developers.",
     "status": "verified",
-    "watching_status": "watching",
-    "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "watching_status": "unverified",
+    "http_status": "network_error",
+    "last_change_seen": "Unreachable (network_error)",
     "alert_count": 0
   },
   {
@@ -3800,7 +3844,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -3823,7 +3867,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -3844,9 +3888,9 @@
     ],
     "notes": "Global financial services and insurance group in Victoria Island, Lagos. Hires computer science students for software development SIWES.",
     "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": "timeout",
-    "last_change_seen": "Unreachable / connection error"
+    "watching_status": "no site found",
+    "http_status": "network_error",
+    "last_change_seen": "Unreachable (network_error)"
   },
   {
     "id": "comp_836e5ddd13bd3222",
@@ -3866,9 +3910,9 @@
     ],
     "notes": "Corporate investment bank in Victoria Island, Lagos. Tech divisions build trading execution and corporate cash management web applications.",
     "status": "unverified",
-    "watching_status": "unverified",
+    "watching_status": "no site found",
     "http_status": "network_error",
-    "last_change_seen": "Unreachable / connection error"
+    "last_change_seen": "Unreachable (network_error)"
   },
   {
     "id": "comp_7bc120e90afc9a1c",
@@ -3890,8 +3934,8 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
-    "alert_count": 1
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_865a3d585fc84ebe",
@@ -3913,17 +3957,17 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Initial snapshot captured",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
     "id": "comp_9472a55d088a480d",
     "name": "Africa Prudential Plc",
-    "careers_url": "https://africaprudential.com/careers",
+    "careers_url": "https://www.africaprudential.com/",
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://africaprudential.com/careers",
+    "evidence_url": "https://www.africaprudential.com/",
     "contacts": [
       {
         "name": "Africa Prudential Talent",
@@ -3933,19 +3977,20 @@
       }
     ],
     "notes": "Share registration and digital business solutions provider in Palmgrove, Lagos. Software engineering division develops enterprise register apps.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_eef944d5635ced8a",
     "name": "Central Securities Clearing System (CSCS Plc)",
-    "careers_url": "https://cscs.ng/careers",
+    "careers_url": "https://www.cscs.ng/career/",
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://cscs.ng/careers",
+    "evidence_url": "https://www.cscs.ng/career/",
     "contacts": [
       {
         "name": "CSCS Talent",
@@ -3955,19 +4000,20 @@
       }
     ],
     "notes": "Central securities depository and transaction clearing house for Nigerian capital markets (Marina, Lagos). Hires IT industrial training students.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_1a4bc209f631202a",
     "name": "Nigerian Exchange Group (NGX Group)",
-    "careers_url": "https://ngxgroup.com/careers",
+    "careers_url": "https://ngxgroup.com/careers/",
     "city": "Lagos",
     "region": "Lagos, Nigeria",
     "takes_interns": true,
-    "evidence_url": "https://ngxgroup.com/careers",
+    "evidence_url": "https://ngxgroup.com/careers/",
     "contacts": [
       {
         "name": "NGX Human Capital",
@@ -3977,31 +4023,33 @@
       }
     ],
     "notes": "Premier stock exchange and securities clearing infrastructure in Marina, Lagos. High-frequency market data feeds and trading platform software.",
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": "timeout",
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
-    "id": "comp_d854614ac9633849",
-    "name": "UNICEF - REMOTE backend dev - Digital Inclusion Di",
-    "careers_url": "https://news.ycombinator.com/item?id=50349615",
-    "city": "Remote",
-    "region": "Remote",
+    "id": "comp_2199e82af3a928d4",
+    "name": "Ritual",
+    "careers_url": "https://weworkremotely.com/remote-jobs/ritual-software-engineer-intern",
+    "city": "Anywhere in the World",
+    "region": "Anywhere in the World",
     "takes_interns": true,
-    "evidence_url": "https://news.ycombinator.com/item?id=50349615",
-    "notes": "Lists active verified role: Software Engineering Intern",
+    "evidence_url": "https://weworkremotely.com/remote-jobs/ritual-software-engineer-intern",
+    "notes": "Lists active verified role: Software Engineer Intern",
     "contacts": [
       {
-        "name": "UNICEF - REMOTE backend dev - Digital Inclusion Di Technical Talent Lead",
+        "name": "Ritual Technical Talent Lead",
         "role": "Engineering Recruiter",
         "email": null,
-        "source_url": "https://news.ycombinator.com/item?id=50349615"
+        "source_url": "https://weworkremotely.com/remote-jobs/ritual-software-engineer-intern?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs"
       }
     ],
-    "status": "unverified",
-    "watching_status": "unverified",
-    "http_status": 419,
-    "last_change_seen": "Unreachable / connection error"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   }
 ]

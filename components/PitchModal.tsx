@@ -31,6 +31,11 @@ export function PitchModal({
   const [isLoading, setIsLoading] = useState(false);
   const [copied, setCopied] = useState(false);
   const [errorMessage, setErrorMessage] = useState('');
+  const [userContactName, setUserContactName] = useState('');
+  const [userContactDetail, setUserContactDetail] = useState('');
+
+  const hasUserSuppliedContact = Boolean(userContactName.trim() || userContactDetail.trim());
+  const canGeneratePitch = hasVerifiedContactPage || hasUserSuppliedContact;
 
   const encodedComp = encodeURIComponent(companyName);
   const linkedInSearchUrl = `https://www.linkedin.com/search/results/people/?keywords=${encodedComp}+recruiter`;
@@ -42,9 +47,9 @@ export function PitchModal({
 
   const handleGenerate = async (e?: React.FormEvent) => {
     if (e) e.preventDefault();
-    if (!hasVerifiedContactPage) {
-      setErrorMessage('Pitch drafter refused: No verified contact page found for this company.');
-      toast.error('Refused: Company has no verified contact page');
+    if (!canGeneratePitch) {
+      setErrorMessage('Enter a contact (name, email, or URL) you found to draft a pitch for this company.');
+      toast.error('Please supply a contact you found first');
       return;
     }
 
@@ -126,43 +131,74 @@ export function PitchModal({
           </button>
         </div>
 
-        {/* Safeguard: Refuse to run without verified contact page */}
-        {!hasVerifiedContactPage ? (
-          <div className="mt-6 p-5 rounded-[12px] bg-red-50 dark:bg-red-950/40 border border-red-200 dark:border-red-900/60 space-y-3">
-            <div className="flex items-center space-x-2 text-red-800 dark:text-red-300 font-semibold text-sm">
-              <ShieldAlert className="w-5 h-5 text-red-600 dark:text-red-400 shrink-0" />
-              <span>Pitch Drafter Refused: No Verified Contact Page</span>
-            </div>
-            <p className="text-xs text-red-700 dark:text-red-300/90 leading-relaxed">
-              This company has no verified careers or contact page on record (status: unverified). Per strict outreach guidelines, generating email pitches to unverified domains is prohibited to prevent bounce penalties. Reach out directly to engineering talent on LinkedIn instead.
-            </p>
-            <div className="pt-2">
+        {/* Safeguard: For 403/unreachable companies, allow user-supplied contact labelled "contact supplied by you" */}
+        {!hasVerifiedContactPage && (
+          <div className="mt-5 p-4 rounded-[12px] bg-amber-50/70 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-900/60 space-y-3">
+            <div className="flex items-center justify-between gap-2">
+              <div className="flex items-center space-x-2 text-amber-900 dark:text-amber-300 font-semibold text-xs">
+                <ShieldAlert className="w-4 h-4 text-amber-600 dark:text-amber-400 shrink-0" />
+                <span>Careers page unreachable / 403 — supply a contact you found</span>
+              </div>
               <a
                 href={linkedInSearchUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="hit-slop inline-flex items-center space-x-2 px-4 py-2 rounded-[8px] bg-ink-light text-background-light dark:bg-ink-dark dark:text-background-dark text-xs font-semibold hover:opacity-90 transition-opacity"
+                className="text-[11px] text-brass-light dark:text-brass-dark underline inline-flex items-center gap-1 shrink-0 font-medium"
               >
-                <span>Find Engineering Recruiters at {companyName} on LinkedIn</span>
-                <ExternalLink className="w-3.5 h-3.5" />
+                <span>Search LinkedIn</span>
+                <ExternalLink className="w-3 h-3" />
               </a>
             </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              <input
+                type="text"
+                value={userContactName}
+                onChange={(e) => setUserContactName(e.target.value)}
+                placeholder="Contact name (e.g. Jane Doe, Eng Manager)"
+                className="px-3 py-1.5 rounded-[8px] bg-background-light dark:bg-background-dark border border-hairline-light dark:border-hairline-dark text-xs text-ink-light dark:text-ink-dark focus:outline-none focus:ring-1 focus:ring-brass-light"
+              />
+              <input
+                type="text"
+                value={userContactDetail}
+                onChange={(e) => setUserContactDetail(e.target.value)}
+                placeholder="Email or LinkedIn / careers URL you found"
+                className="px-3 py-1.5 rounded-[8px] bg-background-light dark:bg-background-dark border border-hairline-light dark:border-hairline-dark text-xs text-ink-light dark:text-ink-dark focus:outline-none focus:ring-1 focus:ring-brass-light"
+              />
+            </div>
+            {hasUserSuppliedContact && (
+              <div className="text-[11px] font-semibold text-emerald-700 dark:text-emerald-400 flex items-center gap-1.5">
+                <Check className="w-3.5 h-3.5" />
+                <span>
+                  Contact ready ({userContactName || userContactDetail}) — <em>contact supplied by you</em>
+                </span>
+              </div>
+            )}
           </div>
-        ) : (
-          /* Active Form for Verified Companies */
-          <form onSubmit={handleGenerate} className="mt-6 space-y-4">
-            {contactSourceUrl && (
+        )}
+
+        {canGeneratePitch && (
+          /* Active Form for Reachable Companies OR Companies with User-Supplied Contact */
+          <form onSubmit={handleGenerate} className="mt-5 space-y-4">
+            {hasVerifiedContactPage && contactSourceUrl && (
               <div className="text-xs text-muted-light dark:text-muted-dark bg-hairline-light/30 dark:bg-hairline-dark/30 p-2.5 rounded-[8px] border border-hairline-light dark:border-hairline-dark flex items-center justify-between">
-                <span>Verified contact route:</span>
+                <span>Careers page reachable:</span>
                 <a
                   href={contactSourceUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-brass-light dark:text-brass-dark underline inline-flex items-center gap-1 font-medium"
                 >
-                  <span>View Verified Source Page</span>
+                  <span>View Source Page</span>
                   <ExternalLink className="w-3 h-3" />
                 </a>
+              </div>
+            )}
+            {!hasVerifiedContactPage && hasUserSuppliedContact && (
+              <div className="text-xs text-muted-light dark:text-muted-dark bg-hairline-light/30 dark:bg-hairline-dark/30 p-2.5 rounded-[8px] border border-hairline-light dark:border-hairline-dark flex items-center justify-between">
+                <span>Contact route: <strong className="text-ink-light dark:text-ink-dark">{[userContactName, userContactDetail].filter(Boolean).join(' · ')}</strong></span>
+                <span className="text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded bg-brass-light/15 text-brass-light dark:text-brass-dark">
+                  contact supplied by you
+                </span>
               </div>
             )}
 

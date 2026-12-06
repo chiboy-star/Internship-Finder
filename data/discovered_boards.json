@@ -1,0 +1,122 @@
+[
+  {
+    "company": "Paystack",
+    "careers_url": "https://paystack.com/careers",
+    "system": "workable",
+    "slug": "paystack",
+    "endpoint": "https://apply.workable.com/api/v1/widget/accounts/paystack",
+    "status": "ok",
+    "jobs": 0,
+    "origin": "failed-board"
+  },
+  {
+    "company": "Andela",
+    "careers_url": "https://www.andela.com/careers",
+    "system": "ashby",
+    "slug": "andela",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/andela",
+    "status": "ok",
+    "jobs": 1,
+    "origin": "failed-board"
+  },
+  {
+    "company": "Automattic",
+    "careers_url": "https://automattic.com/work-with-us/",
+    "system": "custom/none",
+    "slug": "-",
+    "endpoint": "-",
+    "status": "no public ATS found",
+    "jobs": 0,
+    "origin": "failed-board"
+  },
+  {
+    "company": "Zapier",
+    "careers_url": "https://zapier.com/jobs",
+    "system": "ashby",
+    "slug": "zapier",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/zapier",
+    "status": "ok",
+    "jobs": 6,
+    "origin": "failed-board"
+  },
+  {
+    "company": "Docker",
+    "careers_url": "https://www.docker.com/careers/",
+    "system": "ashby",
+    "slug": "docker",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/docker",
+    "status": "ok",
+    "jobs": 45,
+    "origin": "failed-board"
+  },
+  {
+    "company": "Scale AI",
+    "careers_url": "https://scale.com/careers",
+    "system": "greenhouse",
+    "slug": "scaleai",
+    "endpoint": "https://boards-api.greenhouse.io/v1/boards/scaleai/jobs",
+    "status": "ok",
+    "jobs": 160,
+    "origin": "failed-board"
+  },
+  {
+    "company": "Gusto",
+    "careers_url": "https://gusto.com/about/careers",
+    "system": "greenhouse",
+    "slug": "gusto",
+    "endpoint": "https://boards-api.greenhouse.io/v1/boards/gusto/jobs",
+    "status": "ok",
+    "jobs": 84,
+    "origin": "failed-board"
+  },
+  {
+    "company": "Atlassian",
+    "careers_url": "https://www.atlassian.com/company/careers",
+    "system": "smartrecruiters",
+    "slug": "Atlassian",
+    "endpoint": "https://api.smartrecruiters.com/v1/companies/Atlassian/postings",
+    "status": "ok",
+    "jobs": 0,
+    "origin": "failed-board"
+  },
+  {
+    "company": "Deliveroo",
+    "careers_url": "https://careers.deliveroo.co.uk/",
+    "system": "greenhouse",
+    "slug": "deliveroo",
+    "endpoint": "https://boards-api.greenhouse.io/v1/boards/deliveroo/jobs",
+    "status": "ok",
+    "jobs": 192,
+    "origin": "failed-board"
+  },
+  {
+    "company": "Cursor",
+    "careers_url": "https://www.cursor.com/careers",
+    "system": "custom/none",
+    "slug": "-",
+    "endpoint": "-",
+    "status": "no public ATS found",
+    "jobs": 0,
+    "origin": "failed-board"
+  },
+  {
+    "company": "Bamboo",
+    "careers_url": "https://investbamboo.com/careers",
+    "system": "teamtailor",
+    "slug": "bamboo",
+    "endpoint": "https://bamboo.teamtailor.com/jobs.rss",
+    "status": "ok",
+    "jobs": 0,
+    "origin": "lagos"
+  },
+  {
+    "company": "Jumia Nigeria",
+    "careers_url": "https://group.jumia.com/careers",
+    "system": "greenhouse",
+    "slug": "jumia",
+    "endpoint": "https://boards-api.greenhouse.io/v1/boards/jumia/jobs",
+    "status": "ok",
+    "jobs": 22,
+    "origin": "lagos"
+  }
+]

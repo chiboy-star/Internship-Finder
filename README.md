@@ -66,11 +66,10 @@ permissions:
 ## 👁️ Careers-Page Watcher & Change Detection
 
 For all monitored companies, `scripts/careers-watcher.ts` runs automated, polite DOM inspections:
-- **Polite Constraints**: Exactly 1 request per page per run, descriptive User-Agent (`InternshipFinder/2.0 (Polite Careers Page Watcher; contact: chinemerem.madueke@pau.edu.ng)`), respects robots.txt.
-- **Snapshot Storage**: Stores SHA-256 hashes of text and extracted job links in `data/watcher_snapshots.json`.
-- **Diffing Engine**: Compares current runs with previous snapshots. If new text or links match `intern`, `internship`, `SIWES`, `industrial attachment`, `student`, or `trainee`, it creates an alert record in `data/alerts.json`.
+- **Polite Constraints**: Exactly 1 request per page per run, descriptive User-Agent (`InternshipFinder/2.0 (Polite Careers Watcher)` with optional `WATCHER_CONTACT` env var — no personal email hardcoded), hard body-reading timeouts.
+- **Snapshot Storage**: Stores baseline and diff snapshots in `data/watcher_snapshots.json` and `data/watcher_baseline.json`.
+- **Diffing Engine**: Ignores FAQ, testimonial, blog, and blockquote blocks. First run records all visible internship/trainee/SIWES links (detail pages, forms, `mailto:`) once in the baseline summary; subsequent runs alert **only** on newly added links.
 - **Anti-Bot Polite Bypass**: Pages returning `HTTP 403` (e.g. Paystack, Moniepoint, Carbon via Cloudflare) are marked `"manual check"` and skipped rather than hammered.
-- **Current Tracking**: **89 Actively Watched** (HTTP 200), **9 Manual Check Required** (HTTP 403), **7 Keyword Alerts Detected**.
 
 ---
 
@@ -139,8 +138,31 @@ npm run build
 ## ⏰ Daily Automation Schedule
 
 The pipeline runs automatically via GitHub Actions every morning at **06:00 UTC**:
-1. Checks out repository.
-2. Runs ingestion pipeline across all 8 sources.
-3. Executes careers-page watcher and updates DOM diff snapshots.
-4. Generates/updates the GitHub Issue titled `"New internship matches"` to trigger email notification.
-5. Commits and pushes data feeds (`data/listings.json`, `data/companies.json`, `data/alerts.json`, etc.) back to `main`.
+1. Validates that `GEMINI_API_KEY` (Secret) and `GEMINI_MODEL` (Variable) are set — fails clearly if either is missing (no hardcoded default model).
+2. Runs the ingestion pipeline across all configured ATS boards, GitHub Summer 2027, Hacker News (last 3 months), and remote feeds.
+3. Executes the polite careers-page watcher and updates DOM diff snapshots.
+4. Verifies funnel identities and prints the reconciled funnel table into the GitHub Actions run summary (`$GITHUB_STEP_SUMMARY`).
+5. Posts to the GitHub Issue titled `"New internship matches"` on baseline or whenever new matches/alerts appear (or creates one labelled `[TEST]` issue when manually triggered with `send_test_issue: true`).
+6. Commits and pushes updated `data/` files back to `main`.
+
+---
+
+## ✅ First-Run Checklist (GitHub Actions Setup & Verification)
+
+1. **Add Repository Secret** (`Settings` → `Secrets and variables` → `Actions` → **Secrets** → `New repository secret`):
+   - `GEMINI_API_KEY`: Your free-tier key from [Google AI Studio](https://aistudio.google.com/apikey).
+2. **Add Repository Variables** (`Settings` → `Secrets and variables` → `Actions` → **Variables** → `New repository variable`):
+   - `GEMINI_MODEL` *(required — workflow fails if missing)*: Your active Gemini model name (e.g., `gemini-2.5-flash` or `gemini-3.5-flash-lite`).
+   - `GEMINI_DAILY_CAP` *(optional, defaults to `100`)*: Max Gemini batch calls per run.
+   - `WATCHER_CONTACT` *(optional)*: Contact URL or identifier to include in the careers-watcher `User-Agent` (leave blank to omit any personal contact info).
+3. **Confirm Workflow Permissions** (`Settings` → `Actions` → `General` → **Workflow permissions**):
+   - Select **Read and write permissions** (the workflow also declares `contents: write` and `issues: write`) and click **Save**.
+4. **Run the Workflow Manually**:
+   - Open the **Actions** tab in your GitHub repository.
+   - Click **Daily Internship Finder Pipeline** in the left sidebar.
+   - Click **Run workflow** → choose branch `main` → check **`send_test_issue`** (`true`) for your first verification run → click **Run workflow**.
+5. **Verify the Run Summary & Email Notification**:
+   - Click the completed workflow run and confirm the **Reconciled Funnel** table appears in the **Summary** tab with balanced totals.
+   - Open the **Issues** tab and confirm `[TEST] Internship Finder Alert Verification` was created by `github-actions[bot]`.
+   - Check the email inbox linked to your GitHub account (and ensure **Settings → Notifications → Participating / Watching** has Email enabled) to confirm the issue notification email arrived. Once confirmed, close the `[TEST]` issue.
+   - Run the workflow once more with `send_test_issue: false` to capture your live baseline issue (`"New internship matches"`). Future daily runs will only email you when new matches or new careers-page links appear.

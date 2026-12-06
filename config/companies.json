@@ -1,26 +1,21 @@
 {
   "greenhouse": [
-    { "name": "Paystack", "slug": "paystack" },
     { "name": "Moniepoint", "slug": "moniepoint" },
-    { "name": "Andela", "slug": "andela" },
     { "name": "GitLab", "slug": "gitlab" },
     { "name": "Canonical", "slug": "canonical" },
     { "name": "Elastic", "slug": "elastic" },
     { "name": "Remote", "slug": "remote" },
-    { "name": "Automattic", "slug": "automattic" },
-    { "name": "Zapier", "slug": "zapier" },
     { "name": "Cloudflare", "slug": "cloudflare" },
     { "name": "Stripe", "slug": "stripe" },
     { "name": "Figma", "slug": "figma" },
     { "name": "Mozilla", "slug": "mozilla" },
-    { "name": "Docker", "slug": "docker" }
+    { "name": "Scale AI", "slug": "scaleai" },
+    { "name": "Gusto", "slug": "gusto" },
+    { "name": "Deliveroo", "slug": "deliveroo" },
+    { "name": "Jumia Nigeria", "slug": "jumia" }
   ],
   "lever": [
-    { "name": "Palantir", "slug": "palantir" },
-    { "name": "Scale AI", "slug": "scale" },
-    { "name": "Gusto", "slug": "gusto" },
-    { "name": "Atlassian", "slug": "atlassian" },
-    { "name": "Deliveroo", "slug": "deliveroo" }
+    { "name": "Palantir", "slug": "palantir" }
   ],
   "ashby": [
     { "name": "Supabase", "slug": "supabase" },
@@ -28,7 +23,22 @@
     { "name": "Linear", "slug": "linear" },
     { "name": "Ramp", "slug": "ramp" },
     { "name": "Replit", "slug": "replit" },
-    { "name": "Cursor / Anysphere", "slug": "anysphere" },
-    { "name": "Vercel", "slug": "vercel" }
+    { "name": "Vercel", "slug": "vercel" },
+    { "name": "Andela", "slug": "andela" },
+    { "name": "Zapier", "slug": "zapier" },
+    { "name": "Docker", "slug": "docker" }
+  ],
+  "workable": [
+    { "name": "Paystack", "slug": "paystack" }
+  ],
+  "smartrecruiters": [
+    { "name": "Atlassian", "slug": "Atlassian" }
+  ],
+  "teamtailor": [
+    { "name": "Bamboo", "slug": "bamboo" }
+  ],
+  "custom_careers": [
+    { "name": "Automattic", "careers_url": "https://automattic.com/work-with-us/" },
+    { "name": "Cursor", "careers_url": "https://www.cursor.com/careers" }
   ]
 }

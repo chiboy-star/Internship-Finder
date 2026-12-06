@@ -14,6 +14,7 @@ export async function GET() {
     const companiesPath = path.join(dataDir, 'companies.json');
     const metaPath = path.join(dataDir, 'meta.json');
     const alertsPath = path.join(dataDir, 'alerts.json');
+    const baselinePath = path.join(dataDir, 'watcher_baseline.json');
     const programsPath = path.join(configDir, 'programs.json');
     const openingSoonPath = path.join(configDir, 'opening_soon.json');
 
@@ -22,6 +23,7 @@ export async function GET() {
     const companies = fs.existsSync(companiesPath) ? JSON.parse(fs.readFileSync(companiesPath, 'utf-8')) : [];
     const meta = fs.existsSync(metaPath) ? JSON.parse(fs.readFileSync(metaPath, 'utf-8')) : null;
     const alerts = fs.existsSync(alertsPath) ? JSON.parse(fs.readFileSync(alertsPath, 'utf-8')) : [];
+    const watcher_baseline = fs.existsSync(baselinePath) ? JSON.parse(fs.readFileSync(baselinePath, 'utf-8')) : { links: [] };
     const programs = fs.existsSync(programsPath) ? JSON.parse(fs.readFileSync(programsPath, 'utf-8')) : [];
     const opening_soon = fs.existsSync(openingSoonPath) ? JSON.parse(fs.readFileSync(openingSoonPath, 'utf-8')) : [];
 
@@ -32,6 +34,7 @@ export async function GET() {
         companies,
         meta,
         alerts,
+        watcher_baseline,
         programs,
         opening_soon,
       },
