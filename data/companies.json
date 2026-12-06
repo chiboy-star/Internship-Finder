@@ -703,7 +703,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Baseline captured (2026-12-06)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -1225,9 +1225,9 @@
     ],
     "notes": "Nigeria's largest telecommunications enterprise with headquarters in Ikoyi, Lagos. Runs formal graduate and student SIWES programs across digital, MoMo fintech, and cloud engineering.",
     "status": "verified",
-    "watching_status": "watching",
-    "http_status": 200,
-    "last_change_seen": "Baseline captured (2026-12-06)",
+    "watching_status": "unverified",
+    "http_status": "network_error",
+    "last_change_seen": "Unreachable (network_error)",
     "alert_count": 0
   },
   {
@@ -1317,8 +1317,8 @@
     "notes": "West Africa's leading subsea cable and connectivity infrastructure provider based in Victoria Island / Lekki. Employs network and software developers.",
     "status": "unverified",
     "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable (404)"
+    "http_status": "network_error",
+    "last_change_seen": "Unreachable (network_error)"
   },
   {
     "id": "comp_1ce8662057cc9e99",
@@ -1384,8 +1384,8 @@
     "notes": "Public digital infrastructure and cloud services operator with tech operations in Lagos. Regularly accepts university SIWES students.",
     "status": "verified",
     "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable (404)",
+    "http_status": "network_error",
+    "last_change_seen": "Unreachable (network_error)",
     "alert_count": 0
   },
   {
@@ -2595,7 +2595,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Baseline captured (2026-12-06)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -2709,7 +2709,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Baseline captured (2026-12-06)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -4071,9 +4071,9 @@
       }
     ],
     "status": "verified",
-    "http_status": 200,
-    "watching_status": "watching",
-    "last_change_seen": "Baseline captured (2026-12-06)",
+    "http_status": 429,
+    "watching_status": "unverified",
+    "last_change_seen": "Unreachable (429)",
     "alert_count": 0
   }
 ]
