@@ -62,8 +62,8 @@
     ],
     "notes": "Fastest-growing business banking platform in Africa. Frequently runs engineering internship academies and accepts SIWES/undergraduate interns in Lagos.",
     "status": "unverified",
-    "watching_status": "manual check",
-    "http_status": 403,
+    "watching_status": "unverified",
+    "http_status": 404,
     "last_change_seen": "Access restricted (403 Forbidden)"
   },
   {
@@ -815,8 +815,8 @@
     ],
     "notes": "Consumer buy-now-pay-later (BNPL) and credit card platform based in Maryland, Lagos. Hires junior frontend and backend engineers.",
     "status": "unverified",
-    "watching_status": "manual check",
-    "http_status": 403,
+    "watching_status": "unverified",
+    "http_status": 404,
     "last_change_seen": "Access restricted (403 Forbidden)"
   },
   {
@@ -1112,8 +1112,8 @@
     ],
     "notes": "Historic tier-2 financial institution in Marina, Lagos. Tech divisions build modernized retail and corporate internet banking platforms.",
     "status": "unverified",
-    "watching_status": "manual check",
-    "http_status": 403,
+    "watching_status": "unverified",
+    "http_status": "network_error",
     "last_change_seen": "Access restricted (403 Forbidden)"
   },
   {
@@ -1203,8 +1203,8 @@
     ],
     "notes": "Corporate and SME commercial bank in Victoria Island, Lagos. Technology teams work on digital treasury and trade financing platforms.",
     "status": "unverified",
-    "watching_status": "manual check",
-    "http_status": 403,
+    "watching_status": "unverified",
+    "http_status": "network_error",
     "last_change_seen": "Access restricted (403 Forbidden)"
   },
   {
