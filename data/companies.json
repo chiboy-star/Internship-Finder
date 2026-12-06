@@ -39,9 +39,9 @@
     ],
     "notes": "Pan-African fintech unicorn based in Victoria Island. Runs graduate trainee and student internship rotations across frontend and API teams.",
     "status": "verified",
-    "watching_status": "manual check",
-    "http_status": 403,
-    "last_change_seen": "Access restricted (403 Forbidden)",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -64,7 +64,7 @@
     "status": "unverified",
     "watching_status": "unverified",
     "http_status": 404,
-    "last_change_seen": "Access restricted (403 Forbidden)"
+    "last_change_seen": "Unreachable (404)"
   },
   {
     "id": "comp_04ff9b637222a3ee",
@@ -199,8 +199,8 @@
     "notes": "Largest health tech Electronic Medical Records platform in West Africa, headquartered in Lagos. Accepts software engineering interns.",
     "status": "verified",
     "watching_status": "watching",
-    "http_status": 202,
-    "last_change_seen": "Baseline captured (2026-12-06)",
+    "http_status": 200,
+    "last_change_seen": "Page changed, no new intern links (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -428,7 +428,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Baseline captured (2026-12-06)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -519,8 +519,8 @@
     "notes": "All-in-one corporate cards and expense management platform for African businesses. Tech hub in Lagos building real-time transaction reconciliation engines.",
     "status": "unverified",
     "watching_status": "no site found",
-    "http_status": 200,
-    "last_change_seen": "No site found (reverted unrelated/cross-host redirect)",
+    "http_status": 404,
+    "last_change_seen": "Unreachable (404)",
     "alert_count": 0
   },
   {
@@ -817,7 +817,7 @@
     "status": "unverified",
     "watching_status": "unverified",
     "http_status": 404,
-    "last_change_seen": "Access restricted (403 Forbidden)"
+    "last_change_seen": "Unreachable (404)"
   },
   {
     "id": "comp_acf379e224b3662d",
@@ -906,9 +906,9 @@
     ],
     "notes": "Leading commercial banking institution in Lagos. Runs dedicated technology academy and takes engineering SIWES interns across enterprise software teams.",
     "status": "verified",
-    "watching_status": "watching",
-    "http_status": 200,
-    "last_change_seen": "Baseline captured (2026-12-06)",
+    "watching_status": "unverified",
+    "http_status": "network_error",
+    "last_change_seen": "Unreachable (network_error)",
     "alert_count": 0
   },
   {
@@ -929,9 +929,9 @@
     ],
     "notes": "Largest bank in Nigeria by asset size. Operates Access Africa and Africa Fintech Foundry (AFF) in Victoria Island, recruiting student software developers.",
     "status": "verified",
-    "watching_status": "watching",
-    "http_status": 200,
-    "last_change_seen": "Baseline captured (2026-12-06)",
+    "watching_status": "manual check",
+    "http_status": 403,
+    "last_change_seen": "Access restricted (403 Forbidden)",
     "alert_count": 0
   },
   {
@@ -977,7 +977,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Baseline captured (2026-12-06)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -1091,7 +1091,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Baseline captured (2026-12-06)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -1114,7 +1114,7 @@
     "status": "unverified",
     "watching_status": "unverified",
     "http_status": "network_error",
-    "last_change_seen": "Access restricted (403 Forbidden)"
+    "last_change_seen": "Unreachable (network_error)"
   },
   {
     "id": "comp_1a693a6c7fb49669",
@@ -1136,7 +1136,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Baseline captured (2026-12-06)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -1205,7 +1205,7 @@
     "status": "unverified",
     "watching_status": "unverified",
     "http_status": "network_error",
-    "last_change_seen": "Access restricted (403 Forbidden)"
+    "last_change_seen": "Unreachable (network_error)"
   },
   {
     "id": "comp_399f519743400264",
@@ -1273,7 +1273,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Baseline captured (2026-12-06)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -1317,8 +1317,8 @@
     "notes": "West Africa's leading subsea cable and connectivity infrastructure provider based in Victoria Island / Lekki. Employs network and software developers.",
     "status": "unverified",
     "watching_status": "unverified",
-    "http_status": "network_error",
-    "last_change_seen": "Unreachable (network_error)"
+    "http_status": 404,
+    "last_change_seen": "Unreachable (404)"
   },
   {
     "id": "comp_1ce8662057cc9e99",
@@ -1384,8 +1384,8 @@
     "notes": "Public digital infrastructure and cloud services operator with tech operations in Lagos. Regularly accepts university SIWES students.",
     "status": "verified",
     "watching_status": "unverified",
-    "http_status": "network_error",
-    "last_change_seen": "Unreachable (network_error)",
+    "http_status": 404,
+    "last_change_seen": "Unreachable (404)",
     "alert_count": 0
   },
   {
@@ -1407,8 +1407,8 @@
     "notes": "Pioneer fiber-optic internet broadband company based in Victoria Island, Lagos. Hires student software engineering trainees.",
     "status": "unverified",
     "watching_status": "no site found",
-    "http_status": 503,
-    "last_change_seen": "Unreachable (503)"
+    "http_status": "network_error",
+    "last_change_seen": "Unreachable (network_error)"
   },
   {
     "id": "comp_54999d17b0742cd0",
@@ -1476,7 +1476,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Baseline captured (2026-12-06)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -1613,7 +1613,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Baseline captured (2026-12-06)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -1726,9 +1726,9 @@
     ],
     "notes": "Composite e-commerce marketplace and KongaPay provider in Ikeja, Lagos. Employs web developers and cloud operations engineers.",
     "status": "verified",
-    "watching_status": "manual check",
-    "http_status": 403,
-    "last_change_seen": "Access restricted (403 Forbidden)",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -1861,10 +1861,11 @@
       }
     ],
     "notes": "Last-mile on-demand logistics and delivery tech platform in Ilupeju, Lagos. Develops geolocation and dispatch software.",
-    "status": "unverified",
-    "watching_status": "no site found",
-    "http_status": "network_error",
-    "last_change_seen": "Unreachable (network_error)"
+    "status": "verified",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
   },
   {
     "id": "comp_eb73982a3ff19caa",
@@ -2022,7 +2023,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Baseline captured (2026-12-06)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -2159,8 +2160,8 @@
     "notes": "Food supply chain and procurement platform for African restaurants and hotels. Engineering headquarters in Lagos builds inventory tracking systems.",
     "status": "unverified",
     "watching_status": "no site found",
-    "http_status": 200,
-    "last_change_seen": "No site found (reverted unrelated/cross-host redirect)",
+    "http_status": 404,
+    "last_change_seen": "Unreachable (404)",
     "alert_count": 0
   },
   {
@@ -2570,8 +2571,8 @@
     "notes": "Major financial technology systems integrator in West Africa based in Victoria Island, Lagos. Partners with major core banking system providers.",
     "status": "verified",
     "watching_status": "watching",
-    "http_status": 202,
-    "last_change_seen": "Baseline captured (2026-12-06)",
+    "http_status": 200,
+    "last_change_seen": "Page changed, no new intern links (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -3160,10 +3161,10 @@
       }
     ],
     "notes": "Enterprise financial software consulting and microservices development team based in Lagos.",
-    "status": "unverified",
-    "watching_status": "no site found",
+    "status": "verified",
+    "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "No site found (reverted unrelated/cross-host redirect)",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -3228,10 +3229,10 @@
       }
     ],
     "notes": "Trade financing and digital banking platform built for supply chain and logistics players in Lagos.",
-    "status": "unverified",
-    "watching_status": "no site found",
+    "status": "verified",
+    "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "No site found (reverted unrelated/cross-host redirect)",
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -3412,7 +3413,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Baseline captured (2026-12-06)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -3750,9 +3751,9 @@
     ],
     "notes": "Software development and payments enterprise in Ikeja, Lagos. Major partner with NIBSS for payment integration and domain registrar services.",
     "status": "verified",
-    "watching_status": "unverified",
-    "http_status": "network_error",
-    "last_change_seen": "Unreachable (network_error)",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -3773,9 +3774,9 @@
     ],
     "notes": "Core national payment and clearing infrastructure owned by Central Bank of Nigeria and licensed commercial banks. Based in Victoria Island; takes top SIWES students.",
     "status": "verified",
-    "watching_status": "manual check",
-    "http_status": 403,
-    "last_change_seen": "Access restricted (403 Forbidden)",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   },
   {
@@ -3889,8 +3890,8 @@
     "notes": "Global financial services and insurance group in Victoria Island, Lagos. Hires computer science students for software development SIWES.",
     "status": "unverified",
     "watching_status": "no site found",
-    "http_status": "network_error",
-    "last_change_seen": "Unreachable (network_error)"
+    "http_status": 404,
+    "last_change_seen": "Unreachable (404)"
   },
   {
     "id": "comp_836e5ddd13bd3222",
@@ -4049,6 +4050,29 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
+    "last_change_seen": "Baseline captured (2026-12-06)",
+    "alert_count": 0
+  },
+  {
+    "id": "comp_c9c464c8f2f9eecf",
+    "name": "SwingVision",
+    "careers_url": "https://news.ycombinator.com/item?id=50719309",
+    "city": "Berkeley, CA",
+    "region": "Remote",
+    "takes_interns": true,
+    "evidence_url": "https://news.ycombinator.com/item?id=50719309",
+    "notes": "Lists active remote internship (eligibility unstated): Berkeley, CA",
+    "contacts": [
+      {
+        "name": "SwingVision Technical Talent Lead",
+        "role": "Engineering Recruiter",
+        "email": null,
+        "source_url": "https://news.ycombinator.com/item?id=50719309"
+      }
+    ],
+    "status": "verified",
+    "http_status": 200,
+    "watching_status": "watching",
     "last_change_seen": "Baseline captured (2026-12-06)",
     "alert_count": 0
   }
