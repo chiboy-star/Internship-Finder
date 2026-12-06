@@ -62,29 +62,29 @@ jobs:
       - name: Verify funnel identities and write Actions run summary
         run: |
           npx tsx scripts/report-funnel.ts
-          node -e "
-            const fs = require('fs');
-            const meta = JSON.parse(fs.readFileSync('data/meta.json', 'utf-8'));
-            if (!meta.total_listings_fetched || meta.total_listings_fetched === 0) {
-              console.error('FAILED: Every source returned zero listings!');
-              process.exit(1);
-            }
-            const funnel = meta.funnel || {};
-            let md = '## 📊 Daily Internship Finder — Reconciled Funnel\n\n';
-            md += '| Source | Raw | Dup | StgA Rej | StgA Pass | StgC Rej | Check Elig | Verified |\n';
-            md += '| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |\n';
-            let tR=0,tD=0,tAR=0,tAP=0,tCR=0,tC=0,tV=0;
-            for (const [src, r] of Object.entries(funnel)) {
-              const ap = r.stage_a_passed ?? (r.stage_c_reject + r.check_eligibility + r.verified);
-              tR+=r.fetched; tD+=r.duplicate; tAR+=r.stage_a_reject; tAP+=ap; tCR+=r.stage_c_reject; tC+=r.check_eligibility; tV+=r.verified;
-              md += '| `' + src + '` | ' + r.fetched + ' | ' + r.duplicate + ' | ' + r.stage_a_reject + ' | ' + ap + ' | ' + r.stage_c_reject + ' | ' + r.check_eligibility + ' | ' + r.verified + ' |\n';
-            }
-            md += '| **TOTALS** | **' + tR + '** | **' + tD + '** | **' + tAR + '** | **' + tAP + '** | **' + tCR + '** | **' + tC + '** | **' + tV + '** |\n';
-            if (process.env.GITHUB_STEP_SUMMARY) {
-              fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, md + '\n');
-            }
-            console.log(md);
-          "
+          node << 'EOF'
+          const fs = require('fs');
+          const meta = JSON.parse(fs.readFileSync('data/meta.json', 'utf-8'));
+          if (!meta.total_listings_fetched || meta.total_listings_fetched === 0) {
+            console.error('FAILED: Every source returned zero listings!');
+            process.exit(1);
+          }
+          const funnel = meta.funnel || {};
+          let md = '## 📊 Daily Internship Finder — Reconciled Funnel\n\n';
+          md += '| Source | Raw | Dup | StgA Rej | StgA Pass | StgC Rej | Check Elig | Verified |\n';
+          md += '| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |\n';
+          let tR = 0, tD = 0, tAR = 0, tAP = 0, tCR = 0, tC = 0, tV = 0;
+          for (const [src, r] of Object.entries(funnel)) {
+            const ap = r.stage_a_passed ?? (r.stage_c_reject + r.check_eligibility + r.verified);
+            tR += r.fetched; tD += r.duplicate; tAR += r.stage_a_reject; tAP += ap; tCR += r.stage_c_reject; tC += r.check_eligibility; tV += r.verified;
+            md += `| \`${src}\` | ${r.fetched} | ${r.duplicate} | ${r.stage_a_reject} | ${ap} | ${r.stage_c_reject} | ${r.check_eligibility} | ${r.verified} |\n`;
+          }
+          md += `| **TOTALS** | **${tR}** | **${tD}** | **${tAR}** | **${tAP}** | **${tCR}** | **${tC}** | **${tV}** |\n`;
+          if (process.env.GITHUB_STEP_SUMMARY) {
+            fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, md + '\n');
+          }
+          console.log(md);
+          EOF
 
       - name: Notify GitHub Issue
         env:
