@@ -589,7 +589,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Baseline captured (2026-12-06)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-07)",
     "alert_count": 0
   },
   {
@@ -703,7 +703,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-06)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-07)",
     "alert_count": 0
   },
   {
@@ -1022,7 +1022,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Baseline captured (2026-12-06)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-07)",
     "alert_count": 0
   },
   {
@@ -1136,7 +1136,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-06)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-07)",
     "alert_count": 0
   },
   {
@@ -1273,7 +1273,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-06)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-07)",
     "alert_count": 0
   },
   {
@@ -1317,8 +1317,8 @@
     "notes": "West Africa's leading subsea cable and connectivity infrastructure provider based in Victoria Island / Lekki. Employs network and software developers.",
     "status": "unverified",
     "watching_status": "unverified",
-    "http_status": "network_error",
-    "last_change_seen": "Unreachable (network_error)"
+    "http_status": 500,
+    "last_change_seen": "Unreachable (500)"
   },
   {
     "id": "comp_1ce8662057cc9e99",
@@ -1476,7 +1476,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-06)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-07)",
     "alert_count": 0
   },
   {
@@ -1613,7 +1613,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-06)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-07)",
     "alert_count": 0
   },
   {
@@ -1728,7 +1728,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Baseline captured (2026-12-06)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-07)",
     "alert_count": 0
   },
   {
@@ -1862,9 +1862,9 @@
     ],
     "notes": "Last-mile on-demand logistics and delivery tech platform in Ilupeju, Lagos. Develops geolocation and dispatch software.",
     "status": "verified",
-    "watching_status": "watching",
-    "http_status": 200,
-    "last_change_seen": "Baseline captured (2026-12-06)",
+    "watching_status": "unverified",
+    "http_status": "network_error",
+    "last_change_seen": "Unreachable (network_error)",
     "alert_count": 0
   },
   {
@@ -2023,7 +2023,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-06)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-07)",
     "alert_count": 0
   },
   {
@@ -2252,7 +2252,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Baseline captured (2026-12-06)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-07)",
     "alert_count": 0
   },
   {
@@ -2595,7 +2595,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-06)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-07)",
     "alert_count": 0
   },
   {
@@ -2709,7 +2709,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-06)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-07)",
     "alert_count": 0
   },
   {
@@ -3073,7 +3073,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Baseline captured (2026-12-06)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-07)",
     "alert_count": 0
   },
   {
@@ -3118,7 +3118,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Baseline captured (2026-12-06)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-07)",
     "alert_count": 0
   },
   {
@@ -3209,7 +3209,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Baseline captured (2026-12-06)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-07)",
     "alert_count": 0
   },
   {
@@ -3368,7 +3368,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Baseline captured (2026-12-06)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-07)",
     "alert_count": 0
   },
   {
@@ -3413,7 +3413,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-06)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-07)",
     "alert_count": 0
   },
   {
@@ -3843,9 +3843,9 @@
     ],
     "notes": "Largest Pension Fund Administrator in Nigeria based in Marina, Lagos. Operates large-scale customer self-service portals and internal database systems.",
     "status": "verified",
-    "watching_status": "watching",
-    "http_status": 200,
-    "last_change_seen": "Baseline captured (2026-12-06)",
+    "watching_status": "unverified",
+    "http_status": "network_error",
+    "last_change_seen": "Unreachable (network_error)",
     "alert_count": 0
   },
   {
@@ -3890,8 +3890,8 @@
     "notes": "Global financial services and insurance group in Victoria Island, Lagos. Hires computer science students for software development SIWES.",
     "status": "unverified",
     "watching_status": "no site found",
-    "http_status": 404,
-    "last_change_seen": "Unreachable (404)"
+    "http_status": "network_error",
+    "last_change_seen": "Unreachable (network_error)"
   },
   {
     "id": "comp_836e5ddd13bd3222",
@@ -4074,6 +4074,29 @@
     "http_status": 429,
     "watching_status": "unverified",
     "last_change_seen": "Unreachable (429)",
+    "alert_count": 0
+  },
+  {
+    "id": "comp_29c5f1815f93fe66",
+    "name": "Millibar Technologies",
+    "careers_url": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/ai-digital-operations-intern-voluntary-internship-up-to-3-months-berlin-363480",
+    "city": "Worldwide Remote",
+    "region": "Worldwide Remote",
+    "takes_interns": true,
+    "evidence_url": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/ai-digital-operations-intern-voluntary-internship-up-to-3-months-berlin-363480",
+    "notes": "Lists active remote internship (eligibility unstated): AI & Digital Operations Intern (f/m/d) - voluntary internship, up to 3 months",
+    "contacts": [
+      {
+        "name": "Millibar Technologies Technical Talent Lead",
+        "role": "Engineering Recruiter",
+        "email": null,
+        "source_url": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/ai-digital-operations-intern-voluntary-internship-up-to-3-months-berlin-363480"
+      }
+    ],
+    "status": "verified",
+    "http_status": 200,
+    "watching_status": "watching",
+    "last_change_seen": "Baseline captured (2026-12-07)",
     "alert_count": 0
   }
 ]

@@ -1,5 +1,64 @@
 [
   {
+    "id": "5bc5977591ff0989",
+    "source": "arbeitnow",
+    "external_id": "arbeitnow_ai-digital-operations-intern-voluntary-internship-up-to-3-months-berlin-363480",
+    "content_hash": "7be116b803f43d2f",
+    "company": "Millibar Technologies",
+    "title": "AI & Digital Operations Intern (f/m/d) - voluntary internship, up to 3 months",
+    "location": "Worldwide Remote",
+    "location_tag": "Worldwide Remote",
+    "city_country": "Worldwide Remote",
+    "work_mode": "remote",
+    "nigeria_eligibility": "unclear",
+    "eligibility": "unclear",
+    "lagos_onsite": false,
+    "is_internship": true,
+    "is_software_engineering": true,
+    "duration": "12 weeks",
+    "duration_weeks": 12,
+    "intern_type": "Software Engineering Intern",
+    "skills": [
+      "Git"
+    ],
+    "required_skills": [
+      "Git"
+    ],
+    "requirements": " About Millibar Technologies  Millibar Technologies builds technology solutions for the scuba diving industry, bringing new software and systems to diving agencies, manufacturers, operators, and communities.  What you'll do    Support the founder & team with research, preparing documents and organizing projects    Set up and improve AI workflows and automations for daily operations  (CRM, docs, content, research)    Keep our workspace in order: Notion knowledge base, task tracking, etc    Research and test new AI tools and report what's worth using    Help with partnerships and event preparation    Who we're looking for    Based in Berlin, or able to join us on-site regularly    Curious about AI and already working with AI workflows or automation platforms    Organized and reliable, and yo",
+    "deadline": null,
+    "start_window": "Summer 2027",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/ai-digital-operations-intern-voluntary-internship-up-to-3-months-berlin-363480",
+    "source_url": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/ai-digital-operations-intern-voluntary-internship-up-to-3-months-berlin-363480",
+    "first_seen": "2026-12-07T17:53:40.499Z",
+    "last_seen": "2026-12-07T17:53:40.499Z",
+    "status": "open",
+    "paid": "unknown",
+    "stipend_text": null,
+    "seniority_required": "Undergraduate student / 3rd year",
+    "experience_value": 75,
+    "attainability": 65,
+    "confidence": 0.85,
+    "evidence": {
+      "work_mode_quote": null,
+      "nigeria_eligibility_quote": null
+    },
+    "eligibility_note": "no eligibility statement found",
+    "final_score": 66,
+    "match_score": 66,
+    "match_reason": "High-repute engineering organization with modern web technologies and real mentorship.",
+    "score_breakdown": {
+      "experience_value": 26,
+      "attainability": 23,
+      "paid_score": 7,
+      "timing_fit": 10
+    },
+    "flags": [
+      "check_eligibility"
+    ],
+    "description_snippet": " About Millibar Technologies  Millibar Technologies builds technology solutions for the scuba diving industry, bringing new software and systems to diving agencies, manufacturers, operators, and communities.  What you'll do    Support the founder & team with research, preparing documents and organizing projects    Set up and improve AI workflows and automations for daily operations  (CRM, docs, content, research)    Keep our workspace in order: Notion knowledge base, task tracking, etc    Research and test new AI tools and report what's worth using    Help with partnerships and event preparati",
+    "is_unverified": false
+  },
+  {
     "id": "9a78b995bc2d92b4",
     "source": "weworkremotely",
     "external_id": "wwr_a6c6f3342d4733d1",
@@ -8,7 +67,7 @@
     "title": "Software Engineer Intern",
     "location": "Anywhere in the World",
     "location_tag": "Anywhere in the World",
-    "city_country": "Global",
+    "city_country": "Anywhere in the World",
     "work_mode": "remote",
     "nigeria_eligibility": "unclear",
     "eligibility": "unclear",
@@ -18,39 +77,33 @@
     "duration": null,
     "duration_weeks": null,
     "intern_type": "Software Engineering Intern",
-    "skills": [
-      "Python",
-      "C++"
-    ],
-    "required_skills": [
-      "Python",
-      "C++"
-    ],
+    "skills": [],
+    "required_skills": [],
     "requirements": "Headquarters: Remote About Ritual Ritual is building a sovereign, execution layer for AI, with our private testnet already live and running. The Ritual chain is the first blockchain custom-built to support AI-native operations, designed from the ground up to enable a new class of applications at the intersection of crypto and AI. Our first product, Infernet, is pioneering new ground as the first solution to enable developers to access AI models both on-chain via smart contracts and off-chain, demonstrating our commitment to bridging these transformative technologies. About the role Prototype rapidly, iterate and execute quickly based on technical guidance Work at the frontier of modern cryptographic schemes and open-source AI Release your work into the open-source world and build alongside",
     "deadline": null,
     "start_window": "Summer 2027",
     "apply_url": "https://weworkremotely.com/remote-jobs/ritual-software-engineer-intern",
     "source_url": "https://weworkremotely.com/remote-jobs/ritual-software-engineer-intern",
-    "first_seen": "2026-12-06T14:53:18.369Z",
-    "last_seen": "2026-12-06T14:53:18.369Z",
+    "first_seen": "2026-12-07T17:53:48.416Z",
+    "last_seen": "2026-12-07T17:53:48.416Z",
     "status": "open",
     "paid": "unknown",
     "stipend_text": null,
-    "seniority_required": "Intern",
-    "experience_value": 85,
-    "attainability": 70,
-    "confidence": 1,
+    "seniority_required": "Undergraduate student / 3rd year",
+    "experience_value": 75,
+    "attainability": 65,
+    "confidence": 0.85,
     "evidence": {
-      "work_mode_quote": "Headquarters: Remote",
+      "work_mode_quote": null,
       "nigeria_eligibility_quote": null
     },
     "eligibility_note": "no eligibility statement found",
-    "final_score": 66,
-    "match_score": 66,
-    "match_reason": "Matches Chinemerem's Python and C++ background, though crypto/AI focus requires learning domain-specific tech.",
+    "final_score": 61,
+    "match_score": 61,
+    "match_reason": "High-repute engineering organization with modern web technologies and real mentorship.",
     "score_breakdown": {
-      "experience_value": 30,
-      "attainability": 25,
+      "experience_value": 26,
+      "attainability": 23,
       "paid_score": 7,
       "timing_fit": 5
     },
@@ -58,67 +111,6 @@
       "check_eligibility"
     ],
     "description_snippet": "Headquarters: Remote About Ritual Ritual is building a sovereign, execution layer for AI, with our private testnet already live and running. The Ritual chain is the first blockchain custom-built to support AI-native operations, designed from the ground up to enable a new class of applications at the intersection of crypto and AI. Our first product, Infernet, is pioneering new ground as the first solution to enable developers to access AI models both on-chain via smart contracts and off-chain, demonstrating our commitment to bridging these transformative technologies. About the role Prototype r",
-    "is_unverified": false
-  },
-  {
-    "id": "2d981449aad6a623",
-    "source": "hackernews",
-    "external_id": "hn_50719309",
-    "content_hash": "69b87b7006162a83",
-    "company": "SwingVision",
-    "title": "Berkeley, CA",
-    "location": "Remote",
-    "location_tag": "Remote",
-    "city_country": "Berkeley, CA, USA",
-    "work_mode": "remote",
-    "nigeria_eligibility": "unclear",
-    "eligibility": "unclear",
-    "lagos_onsite": false,
-    "is_internship": true,
-    "is_software_engineering": true,
-    "duration": null,
-    "duration_weeks": null,
-    "intern_type": "Software Engineering Intern",
-    "skills": [
-      "Machine Learning",
-      "Computer Vision"
-    ],
-    "required_skills": [
-      "Machine Learning",
-      "Computer Vision"
-    ],
-    "requirements": "SwingVision | Berkeley, CA | Full time + Internships SwingVision uses computer vision to turn a single phone camera into an automated stats, highlights, and line-calling system for tennis, pickleball, and padel. Models run on-device in real time, and the app won an Apple Design Award for Innovation. We're growing the ML and product teams. - Head of Machine Learning: https://jobs.deel.com/swingvision/job-details/c2cc0f23-3e59-... - Machine Learning Engineer: https://jobs.deel.com/swingvision/job-details/cc271cef-58f7-... - Head of Product: https://jobs.deel.com/swingvision/job-details/cb631dcb-1a80-... - Machine Learning Intern: https://jobs.deel.com/swingvision/job-details/0597eeac-eded-... - Data Labeling Intern: https://app.deel.com/job-boards/swingvision/job-details/a9a7...",
-    "deadline": null,
-    "start_window": "Unknown",
-    "apply_url": "https://jobs.deel.com/swingvision/job-details/c2cc0f23-3e59-4c03-849e-d53e7567a3fd/overview",
-    "source_url": "https://news.ycombinator.com/item?id=50719309",
-    "first_seen": "2026-12-06T14:53:16.868Z",
-    "last_seen": "2026-12-06T14:53:16.868Z",
-    "status": "open",
-    "paid": "unknown",
-    "stipend_text": null,
-    "seniority_required": "Intern",
-    "experience_value": 30,
-    "attainability": 40,
-    "confidence": 0.8,
-    "evidence": {
-      "work_mode_quote": null,
-      "nigeria_eligibility_quote": null
-    },
-    "eligibility_note": "no eligibility statement found",
-    "final_score": 37,
-    "match_score": 37,
-    "match_reason": "Internship level role involving ML, but geographic boundaries for remote work are unspecified.",
-    "score_breakdown": {
-      "experience_value": 11,
-      "attainability": 14,
-      "paid_score": 7,
-      "timing_fit": 5
-    },
-    "flags": [
-      "check_eligibility"
-    ],
-    "description_snippet": "SwingVision | Berkeley, CA | Full time + Internships SwingVision uses computer vision to turn a single phone camera into an automated stats, highlights, and line-calling system for tennis, pickleball, and padel. Models run on-device in real time, and the app won an Apple Design Award for Innovation. We're growing the ML and product teams. - Head of Machine Learning: https://jobs.deel.com/swingvision/job-details/c2cc0f23-3e59-... - Machine Learning Engineer: https://jobs.deel.com/swingvision/job-details/cc271cef-58f7-... - Head of Product: https://jobs.deel.com/swingvision/job-details/cb631dcb-",
     "is_unverified": false
   }
 ]
