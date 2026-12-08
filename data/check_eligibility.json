@@ -1,5 +1,70 @@
 [
   {
+    "id": "9a78b995bc2d92b4",
+    "source": "weworkremotely",
+    "external_id": "wwr_a6c6f3342d4733d1",
+    "content_hash": "2cdc49d093223873",
+    "company": "Ritual",
+    "title": "Software Engineer Intern",
+    "location": "Anywhere in the World",
+    "location_tag": "Anywhere in the World",
+    "city_country": "Global",
+    "work_mode": "remote",
+    "nigeria_eligibility": "unclear",
+    "eligibility": "unclear",
+    "lagos_onsite": false,
+    "is_internship": true,
+    "is_software_engineering": true,
+    "duration": "12 weeks",
+    "duration_weeks": 12,
+    "intern_type": "Software Engineering Intern",
+    "skills": [
+      "Git",
+      "Python",
+      "Blockchain",
+      "AI"
+    ],
+    "required_skills": [
+      "Git",
+      "Python",
+      "Blockchain",
+      "AI"
+    ],
+    "requirements": "Headquarters: Remote About Ritual Ritual is building a sovereign, execution layer for AI, with our private testnet already live and running. The Ritual chain is the first blockchain custom-built to support AI-native operations, designed from the ground up to enable a new class of applications at the intersection of crypto and AI. Our first product, Infernet, is pioneering new ground as the first solution to enable developers to access AI models both on-chain via smart contracts and off-chain, demonstrating our commitment to bridging these transformative technologies. About the role Prototype rapidly, iterate and execute quickly based on technical guidance Work at the frontier of modern cryptographic schemes and open-source AI Release your work into the open-source world and build alongside",
+    "deadline": null,
+    "start_window": "Summer 2027",
+    "apply_url": "https://weworkremotely.com/remote-jobs/ritual-software-engineer-intern",
+    "source_url": "https://weworkremotely.com/remote-jobs/ritual-software-engineer-intern",
+    "first_seen": "2026-12-08T17:29:07.902Z",
+    "last_seen": "2026-12-08T17:29:07.902Z",
+    "status": "open",
+    "paid": "unknown",
+    "stipend_text": null,
+    "seniority_required": "Intern",
+    "experience_value": 85,
+    "attainability": 75,
+    "confidence": 0.9,
+    "evidence": {
+      "work_mode_quote": "Headquarters: Remote",
+      "nigeria_eligibility_quote": null
+    },
+    "eligibility_note": "no eligibility statement found",
+    "final_score": 73,
+    "match_score": 73,
+    "match_reason": "Strong match for a 3rd-year CS student with Python/git experience looking for a global remote software role.",
+    "score_breakdown": {
+      "experience_value": 30,
+      "attainability": 26,
+      "paid_score": 7,
+      "timing_fit": 10
+    },
+    "flags": [
+      "check_eligibility"
+    ],
+    "description_snippet": "Headquarters: Remote About Ritual Ritual is building a sovereign, execution layer for AI, with our private testnet already live and running. The Ritual chain is the first blockchain custom-built to support AI-native operations, designed from the ground up to enable a new class of applications at the intersection of crypto and AI. Our first product, Infernet, is pioneering new ground as the first solution to enable developers to access AI models both on-chain via smart contracts and off-chain, demonstrating our commitment to bridging these transformative technologies. About the role Prototype r",
+    "is_unverified": false
+  },
+  {
     "id": "5bc5977591ff0989",
     "source": "arbeitnow",
     "external_id": "arbeitnow_ai-digital-operations-intern-voluntary-internship-up-to-3-months-berlin-363480",
@@ -29,8 +94,8 @@
     "start_window": "Summer 2027",
     "apply_url": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/ai-digital-operations-intern-voluntary-internship-up-to-3-months-berlin-363480",
     "source_url": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/ai-digital-operations-intern-voluntary-internship-up-to-3-months-berlin-363480",
-    "first_seen": "2026-12-07T17:53:40.499Z",
-    "last_seen": "2026-12-07T17:53:40.499Z",
+    "first_seen": "2026-12-08T17:28:23.071Z",
+    "last_seen": "2026-12-08T17:28:23.071Z",
     "status": "open",
     "paid": "unknown",
     "stipend_text": null,
@@ -56,61 +121,6 @@
       "check_eligibility"
     ],
     "description_snippet": " About Millibar Technologies  Millibar Technologies builds technology solutions for the scuba diving industry, bringing new software and systems to diving agencies, manufacturers, operators, and communities.  What you'll do    Support the founder & team with research, preparing documents and organizing projects    Set up and improve AI workflows and automations for daily operations  (CRM, docs, content, research)    Keep our workspace in order: Notion knowledge base, task tracking, etc    Research and test new AI tools and report what's worth using    Help with partnerships and event preparati",
-    "is_unverified": false
-  },
-  {
-    "id": "9a78b995bc2d92b4",
-    "source": "weworkremotely",
-    "external_id": "wwr_a6c6f3342d4733d1",
-    "content_hash": "2cdc49d093223873",
-    "company": "Ritual",
-    "title": "Software Engineer Intern",
-    "location": "Anywhere in the World",
-    "location_tag": "Anywhere in the World",
-    "city_country": "Anywhere in the World",
-    "work_mode": "remote",
-    "nigeria_eligibility": "unclear",
-    "eligibility": "unclear",
-    "lagos_onsite": false,
-    "is_internship": true,
-    "is_software_engineering": true,
-    "duration": null,
-    "duration_weeks": null,
-    "intern_type": "Software Engineering Intern",
-    "skills": [],
-    "required_skills": [],
-    "requirements": "Headquarters: Remote About Ritual Ritual is building a sovereign, execution layer for AI, with our private testnet already live and running. The Ritual chain is the first blockchain custom-built to support AI-native operations, designed from the ground up to enable a new class of applications at the intersection of crypto and AI. Our first product, Infernet, is pioneering new ground as the first solution to enable developers to access AI models both on-chain via smart contracts and off-chain, demonstrating our commitment to bridging these transformative technologies. About the role Prototype rapidly, iterate and execute quickly based on technical guidance Work at the frontier of modern cryptographic schemes and open-source AI Release your work into the open-source world and build alongside",
-    "deadline": null,
-    "start_window": "Summer 2027",
-    "apply_url": "https://weworkremotely.com/remote-jobs/ritual-software-engineer-intern",
-    "source_url": "https://weworkremotely.com/remote-jobs/ritual-software-engineer-intern",
-    "first_seen": "2026-12-07T17:53:48.416Z",
-    "last_seen": "2026-12-07T17:53:48.416Z",
-    "status": "open",
-    "paid": "unknown",
-    "stipend_text": null,
-    "seniority_required": "Undergraduate student / 3rd year",
-    "experience_value": 75,
-    "attainability": 65,
-    "confidence": 0.85,
-    "evidence": {
-      "work_mode_quote": null,
-      "nigeria_eligibility_quote": null
-    },
-    "eligibility_note": "no eligibility statement found",
-    "final_score": 61,
-    "match_score": 61,
-    "match_reason": "High-repute engineering organization with modern web technologies and real mentorship.",
-    "score_breakdown": {
-      "experience_value": 26,
-      "attainability": 23,
-      "paid_score": 7,
-      "timing_fit": 5
-    },
-    "flags": [
-      "check_eligibility"
-    ],
-    "description_snippet": "Headquarters: Remote About Ritual Ritual is building a sovereign, execution layer for AI, with our private testnet already live and running. The Ritual chain is the first blockchain custom-built to support AI-native operations, designed from the ground up to enable a new class of applications at the intersection of crypto and AI. Our first product, Infernet, is pioneering new ground as the first solution to enable developers to access AI models both on-chain via smart contracts and off-chain, demonstrating our commitment to bridging these transformative technologies. About the role Prototype r",
     "is_unverified": false
   }
 ]

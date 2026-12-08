@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "alert_5710ea896b5222a8",
+    "company": "Millibar Technologies",
+    "careers_url": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/ai-digital-operations-intern-voluntary-internship-up-to-3-months-berlin-363480",
+    "matching_text": "GTM Internship",
+    "job_url": "https://www.arbeitnow.com/jobs/companies/peec-ai/gtm-internship-berlin-476134",
+    "detected_at": "2026-12-08T17:29:36.181Z",
+    "status": "new"
+  },
+  {
+    "id": "alert_30dae580c8b5d2cd",
+    "company": "Millibar Technologies",
+    "careers_url": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/ai-digital-operations-intern-voluntary-internship-up-to-3-months-berlin-363480",
+    "matching_text": "Founders Associate Internship (m/f/d)",
+    "job_url": "https://www.arbeitnow.com/jobs/companies/alp-ami-hospitality-gmbh/founders-associate-internship-munich-316229",
+    "detected_at": "2026-12-08T17:29:36.181Z",
+    "status": "new"
+  },
+  {
+    "id": "alert_9dc6373270491d49",
+    "company": "Millibar Technologies",
+    "careers_url": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/ai-digital-operations-intern-voluntary-internship-up-to-3-months-berlin-363480",
+    "matching_text": "Applied AI Intern – Go-to-Market (all genders)",
+    "job_url": "https://www.arbeitnow.com/jobs/companies/revel8/applied-ai-intern-go-to-market-all-genders-munich-412612",
+    "detected_at": "2026-12-08T17:29:36.181Z",
+    "status": "new"
+  },
+  {
+    "id": "alert_573e8e225b3d3911",
+    "company": "Millibar Technologies",
+    "careers_url": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/ai-digital-operations-intern-voluntary-internship-up-to-3-months-berlin-363480",
+    "matching_text": "Web Designer Intern (m/f/d)",
+    "job_url": "https://www.arbeitnow.com/jobs/companies/cloud-studios/web-designer-intern-berlin-377326",
+    "detected_at": "2026-12-08T17:29:36.181Z",
+    "status": "new"
+  }
+]
