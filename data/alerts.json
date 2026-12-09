@@ -34,5 +34,32 @@
     "job_url": "https://www.arbeitnow.com/jobs/companies/cloud-studios/web-designer-intern-berlin-377326",
     "detected_at": "2026-12-08T17:29:36.181Z",
     "status": "new"
+  },
+  {
+    "id": "alert_53d64fc0a884ed99",
+    "company": "Millibar Technologies",
+    "careers_url": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/ai-digital-operations-intern-voluntary-internship-up-to-3-months-berlin-363480",
+    "matching_text": "Digital Marketing Intern (Russian speaking)",
+    "job_url": "https://www.arbeitnow.com/jobs/companies/transparent-hiring/digital-marketing-intern-munich-293652",
+    "detected_at": "2026-12-09T19:43:22.198Z",
+    "status": "new"
+  },
+  {
+    "id": "alert_cb17dea6bde11da8",
+    "company": "Millibar Technologies",
+    "careers_url": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/ai-digital-operations-intern-voluntary-internship-up-to-3-months-berlin-363480",
+    "matching_text": "AI Implementation Associate – Internship (all genders)",
+    "job_url": "https://www.arbeitnow.com/jobs/companies/lio/ai-implementation-associate-internship-all-genders-munich-337925",
+    "detected_at": "2026-12-09T19:43:22.198Z",
+    "status": "new"
+  },
+  {
+    "id": "alert_a7c0f0bcb00f5400",
+    "company": "Millibar Technologies",
+    "careers_url": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/ai-digital-operations-intern-voluntary-internship-up-to-3-months-berlin-363480",
+    "matching_text": "Internship - AI Operations & Automation (m/f/d)",
+    "job_url": "https://www.arbeitnow.com/jobs/companies/bliro/internship-ai-operations-automation-munich-497827",
+    "detected_at": "2026-12-09T19:43:22.198Z",
+    "status": "new"
   }
 ]
