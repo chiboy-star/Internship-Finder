@@ -131,8 +131,8 @@
     "notes": "Digital mobile challenger bank with office in Yaba/London. Actively recruits frontend engineers, QA, and mobile engineering interns.",
     "status": "unverified",
     "watching_status": "no site found",
-    "http_status": 406,
-    "last_change_seen": "Unreachable (406)"
+    "http_status": "network_error",
+    "last_change_seen": "Unreachable (network_error)"
   },
   {
     "id": "comp_6d11f8761ab95903",
@@ -152,9 +152,9 @@
     ],
     "notes": "Investment and wealth platform with top-tier UI design culture. Has an active campus ambassador and summer engineering internship program.",
     "status": "verified",
-    "watching_status": "watching",
-    "http_status": 200,
-    "last_change_seen": "Baseline captured (2026-12-09)",
+    "watching_status": "unverified",
+    "http_status": 405,
+    "last_change_seen": "Unreachable (405)",
     "alert_count": 0
   },
   {
@@ -199,8 +199,8 @@
     "notes": "Largest health tech Electronic Medical Records platform in West Africa, headquartered in Lagos. Accepts software engineering interns.",
     "status": "verified",
     "watching_status": "watching",
-    "http_status": 202,
-    "last_change_seen": "Page changed, no new intern links (2026-12-09)",
+    "http_status": 200,
+    "last_change_seen": "Page changed, no new intern links (2026-12-10)",
     "alert_count": 0
   },
   {
@@ -335,9 +335,9 @@
     ],
     "notes": "Fintech payment subsidiary of Guaranty Trust Holding Company (GTCO). Modern cloud-native payment infrastructure in Victoria Island, Lagos.",
     "status": "verified",
-    "watching_status": "watching",
-    "http_status": 200,
-    "last_change_seen": "Baseline captured (2026-12-09)",
+    "watching_status": "manual check",
+    "http_status": 403,
+    "last_change_seen": "Access restricted (403 Forbidden)",
     "alert_count": 0
   },
   {
@@ -702,9 +702,9 @@
     ],
     "notes": "Payment infrastructure for businesses to accept local and international payments with ease. Lagos-based fintech startup with modern Node.js/Vue/React stacks.",
     "status": "verified",
-    "watching_status": "watching",
-    "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-09)",
+    "watching_status": "manual check",
+    "http_status": 403,
+    "last_change_seen": "Access restricted (403 Forbidden)",
     "alert_count": 0
   },
   {
@@ -863,7 +863,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-08)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-10)",
     "alert_count": 0
   },
   {
@@ -978,7 +978,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-09)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-10)",
     "alert_count": 0
   },
   {
@@ -1092,7 +1092,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-09)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-10)",
     "alert_count": 0
   },
   {
@@ -1137,7 +1137,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-09)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-10)",
     "alert_count": 0
   },
   {
@@ -1274,7 +1274,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-09)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-10)",
     "alert_count": 0
   },
   {
@@ -1318,8 +1318,8 @@
     "notes": "West Africa's leading subsea cable and connectivity infrastructure provider based in Victoria Island / Lekki. Employs network and software developers.",
     "status": "unverified",
     "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable (404)"
+    "http_status": "network_error",
+    "last_change_seen": "Unreachable (network_error)"
   },
   {
     "id": "comp_1ce8662057cc9e99",
@@ -1385,8 +1385,8 @@
     "notes": "Public digital infrastructure and cloud services operator with tech operations in Lagos. Regularly accepts university SIWES students.",
     "status": "verified",
     "watching_status": "unverified",
-    "http_status": "network_error",
-    "last_change_seen": "Unreachable (network_error)",
+    "http_status": 404,
+    "last_change_seen": "Unreachable (404)",
     "alert_count": 0
   },
   {
@@ -1408,8 +1408,8 @@
     "notes": "Pioneer fiber-optic internet broadband company based in Victoria Island, Lagos. Hires student software engineering trainees.",
     "status": "unverified",
     "watching_status": "no site found",
-    "http_status": "network_error",
-    "last_change_seen": "Unreachable (network_error)"
+    "http_status": 404,
+    "last_change_seen": "Unreachable (404)"
   },
   {
     "id": "comp_54999d17b0742cd0",
@@ -1452,9 +1452,9 @@
     ],
     "notes": "4G LTE broadband network provider in Ikoyi, Lagos. Employs billing system developers and network software specialists.",
     "status": "verified",
-    "watching_status": "watching",
-    "http_status": 200,
-    "last_change_seen": "Baseline captured (2026-12-06)",
+    "watching_status": "unverified",
+    "http_status": 502,
+    "last_change_seen": "Unreachable (502)",
     "alert_count": 0
   },
   {
@@ -1477,7 +1477,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-09)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-10)",
     "alert_count": 0
   },
   {
@@ -1521,9 +1521,9 @@
     ],
     "notes": "Pan-African pan-continental connectivity and cloud solutions provider with Lagos data office. Recruits software and cloud apprentices.",
     "status": "verified",
-    "watching_status": "watching",
-    "http_status": 200,
-    "last_change_seen": "Baseline captured (2026-12-06)",
+    "watching_status": "unverified",
+    "http_status": "network_error",
+    "last_change_seen": "Unreachable (network_error)",
     "alert_count": 0
   },
   {
@@ -1545,8 +1545,8 @@
     "notes": "Licensed enterprise connectivity and managed IT service provider based in Ikoyi, Lagos. Welcomes university software engineering interns.",
     "status": "unverified",
     "watching_status": "no site found",
-    "http_status": 404,
-    "last_change_seen": "Unreachable (404)"
+    "http_status": "network_error",
+    "last_change_seen": "Unreachable (network_error)"
   },
   {
     "id": "comp_33a212e75a7f7c16",
@@ -1614,7 +1614,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-09)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-10)",
     "alert_count": 0
   },
   {
@@ -1706,7 +1706,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Baseline captured (2026-12-06)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-10)",
     "alert_count": 0
   },
   {
@@ -1729,7 +1729,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-07)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-10)",
     "alert_count": 0
   },
   {
@@ -2024,7 +2024,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-09)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-10)",
     "alert_count": 0
   },
   {
@@ -2572,8 +2572,8 @@
     "notes": "Major financial technology systems integrator in West Africa based in Victoria Island, Lagos. Partners with major core banking system providers.",
     "status": "verified",
     "watching_status": "watching",
-    "http_status": 202,
-    "last_change_seen": "Page changed, no new intern links (2026-12-09)",
+    "http_status": 200,
+    "last_change_seen": "Page changed, no new intern links (2026-12-10)",
     "alert_count": 0
   },
   {
@@ -2596,7 +2596,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-09)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-10)",
     "alert_count": 0
   },
   {
@@ -2710,7 +2710,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-09)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-10)",
     "alert_count": 0
   },
   {
@@ -2869,7 +2869,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-09)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-10)",
     "alert_count": 0
   },
   {
@@ -2937,7 +2937,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Baseline captured (2026-12-06)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-10)",
     "alert_count": 0
   },
   {
@@ -3119,7 +3119,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-09)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-10)",
     "alert_count": 0
   },
   {
@@ -3233,7 +3233,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-08)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-10)",
     "alert_count": 0
   },
   {
@@ -3369,7 +3369,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-09)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-10)",
     "alert_count": 0
   },
   {
@@ -3414,7 +3414,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-09)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-10)",
     "alert_count": 0
   },
   {
@@ -3573,7 +3573,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-08)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-10)",
     "alert_count": 0
   },
   {
@@ -3640,8 +3640,8 @@
     "notes": "Licensed microfinance banking entity of Kuda Technologies based in Yaba, Lagos. Active student trainee and internship intake across banking software.",
     "status": "unverified",
     "watching_status": "no site found",
-    "http_status": 406,
-    "last_change_seen": "Unreachable (406)"
+    "http_status": "network_error",
+    "last_change_seen": "Unreachable (network_error)"
   },
   {
     "id": "comp_30aa70ff2f2c8fe4",
@@ -3775,8 +3775,8 @@
     ],
     "notes": "Core national payment and clearing infrastructure owned by Central Bank of Nigeria and licensed commercial banks. Based in Victoria Island; takes top SIWES students.",
     "status": "verified",
-    "watching_status": "unverified",
-    "http_status": 503,
+    "watching_status": "watching",
+    "http_status": 200,
     "last_change_seen": "Unreachable (503)",
     "alert_count": 0
   },
@@ -3798,8 +3798,8 @@
     ],
     "notes": "Africa's largest domestic payment card brand, operating under Interswitch Group in Victoria Island, Lagos. Card EMV and payment chip engineers.",
     "status": "verified",
-    "watching_status": "unverified",
-    "http_status": "network_error",
+    "watching_status": "watching",
+    "http_status": 200,
     "last_change_seen": "Unreachable (network_error)",
     "alert_count": 0
   },
@@ -3891,8 +3891,8 @@
     "notes": "Global financial services and insurance group in Victoria Island, Lagos. Hires computer science students for software development SIWES.",
     "status": "unverified",
     "watching_status": "no site found",
-    "http_status": 404,
-    "last_change_seen": "Unreachable (404)"
+    "http_status": "network_error",
+    "last_change_seen": "Unreachable (network_error)"
   },
   {
     "id": "comp_836e5ddd13bd3222",
@@ -4028,7 +4028,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-09)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-10)",
     "alert_count": 0
   },
   {
@@ -4074,7 +4074,7 @@
     "status": "verified",
     "http_status": 200,
     "watching_status": "watching",
-    "last_change_seen": "Page changed, no new intern links (2026-12-09)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-10)",
     "alert_count": 0
   },
   {
