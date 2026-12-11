@@ -131,8 +131,8 @@
     "notes": "Digital mobile challenger bank with office in Yaba/London. Actively recruits frontend engineers, QA, and mobile engineering interns.",
     "status": "unverified",
     "watching_status": "no site found",
-    "http_status": "network_error",
-    "last_change_seen": "Unreachable (network_error)"
+    "http_status": 406,
+    "last_change_seen": "Unreachable (406)"
   },
   {
     "id": "comp_6d11f8761ab95903",
@@ -1023,7 +1023,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-07)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-11)",
     "alert_count": 0
   },
   {
@@ -1069,7 +1069,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Baseline captured (2026-12-06)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-11)",
     "alert_count": 0
   },
   {
@@ -1137,7 +1137,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-10)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-11)",
     "alert_count": 0
   },
   {
@@ -1226,8 +1226,8 @@
     ],
     "notes": "Nigeria's largest telecommunications enterprise with headquarters in Ikoyi, Lagos. Runs formal graduate and student SIWES programs across digital, MoMo fintech, and cloud engineering.",
     "status": "verified",
-    "watching_status": "unverified",
-    "http_status": "network_error",
+    "watching_status": "watching",
+    "http_status": 200,
     "last_change_seen": "Unreachable (network_error)",
     "alert_count": 0
   },
@@ -1274,7 +1274,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-10)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-11)",
     "alert_count": 0
   },
   {
@@ -1452,8 +1452,8 @@
     ],
     "notes": "4G LTE broadband network provider in Ikoyi, Lagos. Employs billing system developers and network software specialists.",
     "status": "verified",
-    "watching_status": "unverified",
-    "http_status": 502,
+    "watching_status": "watching",
+    "http_status": 200,
     "last_change_seen": "Unreachable (502)",
     "alert_count": 0
   },
@@ -1477,7 +1477,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-10)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-11)",
     "alert_count": 0
   },
   {
@@ -1521,8 +1521,8 @@
     ],
     "notes": "Pan-African pan-continental connectivity and cloud solutions provider with Lagos data office. Recruits software and cloud apprentices.",
     "status": "verified",
-    "watching_status": "unverified",
-    "http_status": "network_error",
+    "watching_status": "watching",
+    "http_status": 200,
     "last_change_seen": "Unreachable (network_error)",
     "alert_count": 0
   },
@@ -1545,8 +1545,8 @@
     "notes": "Licensed enterprise connectivity and managed IT service provider based in Ikoyi, Lagos. Welcomes university software engineering interns.",
     "status": "unverified",
     "watching_status": "no site found",
-    "http_status": "network_error",
-    "last_change_seen": "Unreachable (network_error)"
+    "http_status": 404,
+    "last_change_seen": "Unreachable (404)"
   },
   {
     "id": "comp_33a212e75a7f7c16",
@@ -1614,7 +1614,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-10)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-11)",
     "alert_count": 0
   },
   {
@@ -2001,7 +2001,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Baseline captured (2026-12-06)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-11)",
     "alert_count": 0
   },
   {
@@ -2024,7 +2024,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-10)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-11)",
     "alert_count": 0
   },
   {
@@ -2253,7 +2253,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-07)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-11)",
     "alert_count": 0
   },
   {
@@ -2596,7 +2596,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-10)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-11)",
     "alert_count": 0
   },
   {
@@ -2710,7 +2710,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-10)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-11)",
     "alert_count": 0
   },
   {
@@ -2869,7 +2869,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-10)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-11)",
     "alert_count": 0
   },
   {
@@ -3119,7 +3119,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-10)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-11)",
     "alert_count": 0
   },
   {
@@ -3369,7 +3369,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-10)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-11)",
     "alert_count": 0
   },
   {
@@ -3414,7 +3414,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-10)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-11)",
     "alert_count": 0
   },
   {
@@ -3640,8 +3640,8 @@
     "notes": "Licensed microfinance banking entity of Kuda Technologies based in Yaba, Lagos. Active student trainee and internship intake across banking software.",
     "status": "unverified",
     "watching_status": "no site found",
-    "http_status": "network_error",
-    "last_change_seen": "Unreachable (network_error)"
+    "http_status": 406,
+    "last_change_seen": "Unreachable (406)"
   },
   {
     "id": "comp_30aa70ff2f2c8fe4",
@@ -4072,9 +4072,9 @@
       }
     ],
     "status": "verified",
-    "http_status": 200,
-    "watching_status": "watching",
-    "last_change_seen": "Page changed, no new intern links (2026-12-10)",
+    "http_status": 429,
+    "watching_status": "unverified",
+    "last_change_seen": "Unreachable (429)",
     "alert_count": 0
   },
   {
