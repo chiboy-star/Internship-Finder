@@ -1023,7 +1023,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-11)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-12)",
     "alert_count": 0
   },
   {
@@ -1137,7 +1137,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-11)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-12)",
     "alert_count": 0
   },
   {
@@ -1226,8 +1226,8 @@
     ],
     "notes": "Nigeria's largest telecommunications enterprise with headquarters in Ikoyi, Lagos. Runs formal graduate and student SIWES programs across digital, MoMo fintech, and cloud engineering.",
     "status": "verified",
-    "watching_status": "watching",
-    "http_status": 200,
+    "watching_status": "unverified",
+    "http_status": "network_error",
     "last_change_seen": "Unreachable (network_error)",
     "alert_count": 0
   },
@@ -1274,7 +1274,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-11)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-12)",
     "alert_count": 0
   },
   {
@@ -1408,8 +1408,8 @@
     "notes": "Pioneer fiber-optic internet broadband company based in Victoria Island, Lagos. Hires student software engineering trainees.",
     "status": "unverified",
     "watching_status": "no site found",
-    "http_status": 404,
-    "last_change_seen": "Unreachable (404)"
+    "http_status": "network_error",
+    "last_change_seen": "Unreachable (network_error)"
   },
   {
     "id": "comp_54999d17b0742cd0",
@@ -1477,7 +1477,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-11)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-12)",
     "alert_count": 0
   },
   {
@@ -1614,7 +1614,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-11)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-12)",
     "alert_count": 0
   },
   {
@@ -2024,7 +2024,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-11)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-12)",
     "alert_count": 0
   },
   {
@@ -2596,7 +2596,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-11)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-12)",
     "alert_count": 0
   },
   {
@@ -2708,9 +2708,9 @@
     ],
     "notes": "Enterprise technology consulting and custom software development company with offices in Lagos. Known for hiring student software interns.",
     "status": "verified",
-    "watching_status": "watching",
-    "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-11)",
+    "watching_status": "unverified",
+    "http_status": "network_error",
+    "last_change_seen": "Unreachable (network_error)",
     "alert_count": 0
   },
   {
@@ -3369,7 +3369,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-11)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-12)",
     "alert_count": 0
   },
   {
@@ -3414,7 +3414,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-11)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-12)",
     "alert_count": 0
   },
   {
@@ -3775,9 +3775,9 @@
     ],
     "notes": "Core national payment and clearing infrastructure owned by Central Bank of Nigeria and licensed commercial banks. Based in Victoria Island; takes top SIWES students.",
     "status": "verified",
-    "watching_status": "watching",
-    "http_status": 200,
-    "last_change_seen": "Unreachable (503)",
+    "watching_status": "unverified",
+    "http_status": "network_error",
+    "last_change_seen": "Unreachable (network_error)",
     "alert_count": 0
   },
   {
@@ -4097,7 +4097,7 @@
     "status": "verified",
     "http_status": 200,
     "watching_status": "watching",
-    "last_change_seen": "New internship link(s) detected (2026-12-09)",
-    "alert_count": 7
+    "last_change_seen": "New internship link(s) detected (2026-12-12)",
+    "alert_count": 8
   }
 ]
