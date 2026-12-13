@@ -8,51 +8,55 @@
     "title": "Software Engineer Intern",
     "location": "Anywhere in the World",
     "location_tag": "Anywhere in the World",
-    "city_country": "Remote",
+    "city_country": "Global",
     "work_mode": "remote",
     "nigeria_eligibility": "unclear",
     "eligibility": "unclear",
     "lagos_onsite": false,
     "is_internship": true,
     "is_software_engineering": true,
-    "duration": null,
-    "duration_weeks": null,
+    "duration": "12 weeks",
+    "duration_weeks": 12,
     "intern_type": "Software Engineering Intern",
     "skills": [
       "Python",
-      "Git"
+      "Git",
+      "Prototyping",
+      "Blockchain/AI concepts"
     ],
     "required_skills": [
       "Python",
-      "Git"
+      "Git",
+      "Prototyping",
+      "Blockchain/AI concepts"
     ],
     "requirements": "Headquarters: Remote About Ritual Ritual is building a sovereign, execution layer for AI, with our private testnet already live and running. The Ritual chain is the first blockchain custom-built to support AI-native operations, designed from the ground up to enable a new class of applications at the intersection of crypto and AI. Our first product, Infernet, is pioneering new ground as the first solution to enable developers to access AI models both on-chain via smart contracts and off-chain, demonstrating our commitment to bridging these transformative technologies. About the role Prototype rapidly, iterate and execute quickly based on technical guidance Work at the frontier of modern cryptographic schemes and open-source AI Release your work into the open-source world and build alongside",
     "deadline": null,
     "start_window": "Summer 2027",
     "apply_url": "https://weworkremotely.com/remote-jobs/ritual-software-engineer-intern",
     "source_url": "https://weworkremotely.com/remote-jobs/ritual-software-engineer-intern",
-    "first_seen": "2026-12-12T21:16:05.115Z",
-    "last_seen": "2026-12-12T21:16:05.115Z",
+    "first_seen": "2026-12-13T20:38:42.069Z",
+    "last_seen": "2026-12-13T20:38:42.069Z",
     "status": "open",
-    "paid": "unknown",
+    "paid": true,
     "stipend_text": null,
     "seniority_required": "Intern",
     "experience_value": 90,
     "attainability": 85,
-    "confidence": 0.9,
+    "confidence": 0.85,
     "evidence": {
       "work_mode_quote": "Headquarters: Remote",
       "nigeria_eligibility_quote": null
     },
     "eligibility_note": "no eligibility statement found",
-    "final_score": 73,
-    "match_score": 73,
-    "match_reason": "Global remote crypto/AI software engineering internship that fits student skillsets.",
+    "final_score": 91,
+    "match_score": 91,
+    "match_reason": "Strong match for a 3rd-year CS student with Python and Git skills. Global remote eligibility.",
     "score_breakdown": {
       "experience_value": 32,
       "attainability": 30,
-      "paid_score": 7,
-      "timing_fit": 5
+      "paid_score": 20,
+      "timing_fit": 10
     },
     "flags": [
       "check_eligibility"
@@ -69,7 +73,7 @@
     "title": "Berkeley, CA",
     "location": "Remote",
     "location_tag": "Remote",
-    "city_country": "Berkeley, CA / Global via Deel",
+    "city_country": "Berkeley, CA, USA",
     "work_mode": "remote",
     "nigeria_eligibility": "unclear",
     "eligibility": "unclear",
@@ -81,36 +85,38 @@
     "intern_type": "Software Engineering Intern",
     "skills": [
       "Machine Learning",
-      "Python"
+      "Python",
+      "Computer Vision"
     ],
     "required_skills": [
       "Machine Learning",
-      "Python"
+      "Python",
+      "Computer Vision"
     ],
     "requirements": "SwingVision | Berkeley, CA | Full time + Internships SwingVision uses computer vision to turn a single phone camera into an automated stats, highlights, and line-calling system for tennis, pickleball, and padel. Models run on-device in real time, and the app won an Apple Design Award for Innovation. We're growing the ML and product teams. - Head of Machine Learning: https://jobs.deel.com/swingvision/job-details/c2cc0f23-3e59-... - Machine Learning Engineer: https://jobs.deel.com/swingvision/job-details/cc271cef-58f7-... - Head of Product: https://jobs.deel.com/swingvision/job-details/cb631dcb-1a80-... - Machine Learning Intern: https://jobs.deel.com/swingvision/job-details/0597eeac-eded-... - Data Labeling Intern: https://app.deel.com/job-boards/swingvision/job-details/a9a7...",
     "deadline": null,
     "start_window": "N/A",
     "apply_url": "https://jobs.deel.com/swingvision/job-details/c2cc0f23-3e59-4c03-849e-d53e7567a3fd/overview",
     "source_url": "https://news.ycombinator.com/item?id=50719309",
-    "first_seen": "2026-12-12T21:16:02.670Z",
-    "last_seen": "2026-12-12T21:16:02.670Z",
+    "first_seen": "2026-12-13T20:38:33.721Z",
+    "last_seen": "2026-12-13T20:38:33.721Z",
     "status": "open",
     "paid": "unknown",
     "stipend_text": null,
     "seniority_required": "Intern",
-    "experience_value": 50,
+    "experience_value": 85,
     "attainability": 40,
-    "confidence": 0.7,
+    "confidence": 0.8,
     "evidence": {
       "work_mode_quote": null,
       "nigeria_eligibility_quote": null
     },
     "eligibility_note": "no eligibility statement found",
-    "final_score": 44,
-    "match_score": 44,
-    "match_reason": "Machine learning internship hosted on Deel, but exact global/country eligibility isn't explicitly detailed in the snippet text.",
+    "final_score": 56,
+    "match_score": 56,
+    "match_reason": "Great match for Python and ML/vision, though location constraints are vague.",
     "score_breakdown": {
-      "experience_value": 18,
+      "experience_value": 30,
       "attainability": 14,
       "paid_score": 7,
       "timing_fit": 5
