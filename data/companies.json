@@ -269,7 +269,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Baseline captured (2026-12-06)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-16)",
     "alert_count": 0
   },
   {
@@ -428,7 +428,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-09)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-16)",
     "alert_count": 0
   },
   {
@@ -840,7 +840,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Baseline captured (2026-12-06)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-16)",
     "alert_count": 0
   },
   {
@@ -976,9 +976,9 @@
     ],
     "notes": "Pan-African bank across 20 African countries with global headquarters in Marina, Lagos. Operates Leo virtual banking AI and software developer intake.",
     "status": "verified",
-    "watching_status": "unverified",
-    "http_status": 502,
-    "last_change_seen": "Unreachable (502)",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Page changed, no new intern links (2026-12-16)",
     "alert_count": 0
   },
   {
@@ -1069,7 +1069,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-14)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-16)",
     "alert_count": 0
   },
   {
@@ -1137,7 +1137,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-14)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-16)",
     "alert_count": 0
   },
   {
@@ -1274,7 +1274,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-14)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-16)",
     "alert_count": 0
   },
   {
@@ -1341,7 +1341,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-14)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-16)",
     "alert_count": 0
   },
   {
@@ -1477,7 +1477,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-14)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-16)",
     "alert_count": 0
   },
   {
@@ -1545,8 +1545,8 @@
     "notes": "Licensed enterprise connectivity and managed IT service provider based in Ikoyi, Lagos. Welcomes university software engineering interns.",
     "status": "unverified",
     "watching_status": "no site found",
-    "http_status": 404,
-    "last_change_seen": "Unreachable (404)"
+    "http_status": "network_error",
+    "last_change_seen": "Unreachable (network_error)"
   },
   {
     "id": "comp_33a212e75a7f7c16",
@@ -1614,7 +1614,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-14)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-16)",
     "alert_count": 0
   },
   {
@@ -1863,8 +1863,8 @@
     ],
     "notes": "Last-mile on-demand logistics and delivery tech platform in Ilupeju, Lagos. Develops geolocation and dispatch software.",
     "status": "verified",
-    "watching_status": "unverified",
-    "http_status": "network_error",
+    "watching_status": "watching",
+    "http_status": 200,
     "last_change_seen": "Unreachable (network_error)",
     "alert_count": 0
   },
@@ -2024,7 +2024,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-14)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-16)",
     "alert_count": 0
   },
   {
@@ -2253,7 +2253,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-14)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-16)",
     "alert_count": 0
   },
   {
@@ -2365,8 +2365,8 @@
     ],
     "notes": "Nigeria's preeminent technology innovation centre in Yaba, Lagos. Supports hundreds of startups and frequently accepts software engineering interns.",
     "status": "verified",
-    "watching_status": "unverified",
-    "http_status": "network_error",
+    "watching_status": "watching",
+    "http_status": 200,
     "last_change_seen": "Unreachable (network_error)",
     "alert_count": 0
   },
@@ -2525,8 +2525,8 @@
     ],
     "notes": "Financial software development agency based in Ikeja, Lagos. Builds enterprise cheque clearing, pension administration, and reconciliation systems.",
     "status": "verified",
-    "watching_status": "unverified",
-    "http_status": "network_error",
+    "watching_status": "watching",
+    "http_status": 200,
     "last_change_seen": "Unreachable (network_error)",
     "alert_count": 0
   },
@@ -2596,7 +2596,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-14)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-16)",
     "alert_count": 0
   },
   {
@@ -2710,7 +2710,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-14)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-16)",
     "alert_count": 0
   },
   {
@@ -3119,7 +3119,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-14)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-16)",
     "alert_count": 0
   },
   {
@@ -3233,7 +3233,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-10)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-16)",
     "alert_count": 0
   },
   {
@@ -3346,7 +3346,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Baseline captured (2026-12-06)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-16)",
     "alert_count": 0
   },
   {
@@ -3369,7 +3369,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-14)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-16)",
     "alert_count": 0
   },
   {
@@ -3414,7 +3414,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-14)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-16)",
     "alert_count": 0
   },
   {
@@ -3502,8 +3502,8 @@
     ],
     "notes": "Insurtech operating system providing digital claims processing and embedded insurance APIs for B2B platforms in Nigeria.",
     "status": "verified",
-    "watching_status": "unverified",
-    "http_status": "network_error",
+    "watching_status": "watching",
+    "http_status": 200,
     "last_change_seen": "Unreachable (network_error)",
     "alert_count": 0
   },
@@ -4005,7 +4005,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Baseline captured (2026-12-06)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-16)",
     "alert_count": 0
   },
   {
@@ -4074,7 +4074,7 @@
     "status": "verified",
     "http_status": 200,
     "watching_status": "watching",
-    "last_change_seen": "Page changed, no new intern links (2026-12-14)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-16)",
     "alert_count": 0
   },
   {
@@ -4097,7 +4097,7 @@
     "status": "verified",
     "http_status": 200,
     "watching_status": "watching",
-    "last_change_seen": "New internship link(s) detected (2026-12-14)",
+    "last_change_seen": "New internship link(s) detected (2026-12-16)",
     "alert_count": 9
   }
 ]
