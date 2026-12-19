@@ -152,9 +152,9 @@
     ],
     "notes": "Investment and wealth platform with top-tier UI design culture. Has an active campus ambassador and summer engineering internship program.",
     "status": "verified",
-    "watching_status": "watching",
-    "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-18)",
+    "watching_status": "unverified",
+    "http_status": 405,
+    "last_change_seen": "Unreachable (405)",
     "alert_count": 0
   },
   {
@@ -200,7 +200,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 202,
-    "last_change_seen": "Page changed, no new intern links (2026-12-18)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-19)",
     "alert_count": 0
   },
   {
@@ -335,8 +335,8 @@
     ],
     "notes": "Fintech payment subsidiary of Guaranty Trust Holding Company (GTCO). Modern cloud-native payment infrastructure in Victoria Island, Lagos.",
     "status": "verified",
-    "watching_status": "watching",
-    "http_status": 200,
+    "watching_status": "manual check",
+    "http_status": 403,
     "last_change_seen": "Access restricted (403 Forbidden)",
     "alert_count": 0
   },
@@ -633,8 +633,8 @@
     ],
     "notes": "National payments and treasury software enterprise (SystemSpecs). Operates structured annual graduate trainee and student internship schemes.",
     "status": "verified",
-    "watching_status": "manual check",
-    "http_status": 403,
+    "watching_status": "watching",
+    "http_status": 200,
     "last_change_seen": "Access restricted (403 Forbidden)",
     "alert_count": 0
   },
@@ -863,7 +863,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-17)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-19)",
     "alert_count": 0
   },
   {
@@ -978,7 +978,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-18)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-19)",
     "alert_count": 0
   },
   {
@@ -1092,7 +1092,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-18)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-19)",
     "alert_count": 0
   },
   {
@@ -1137,7 +1137,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-18)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-19)",
     "alert_count": 0
   },
   {
@@ -1274,7 +1274,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-18)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-19)",
     "alert_count": 0
   },
   {
@@ -1385,8 +1385,8 @@
     "notes": "Public digital infrastructure and cloud services operator with tech operations in Lagos. Regularly accepts university SIWES students.",
     "status": "verified",
     "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable (404)",
+    "http_status": "network_error",
+    "last_change_seen": "Unreachable (network_error)",
     "alert_count": 0
   },
   {
@@ -1408,8 +1408,8 @@
     "notes": "Pioneer fiber-optic internet broadband company based in Victoria Island, Lagos. Hires student software engineering trainees.",
     "status": "unverified",
     "watching_status": "no site found",
-    "http_status": 404,
-    "last_change_seen": "Unreachable (404)"
+    "http_status": "network_error",
+    "last_change_seen": "Unreachable (network_error)"
   },
   {
     "id": "comp_54999d17b0742cd0",
@@ -1429,8 +1429,8 @@
     ],
     "notes": "Fast-growing FTTH fiber internet provider in Lekki and Ikeja, Lagos. Employs web developers and customer portal engineers.",
     "status": "verified",
-    "watching_status": "unverified",
-    "http_status": "network_error",
+    "watching_status": "watching",
+    "http_status": 200,
     "last_change_seen": "Unreachable (network_error)",
     "alert_count": 0
   },
@@ -1477,7 +1477,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-18)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-19)",
     "alert_count": 0
   },
   {
@@ -1614,7 +1614,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-18)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-19)",
     "alert_count": 0
   },
   {
@@ -1683,7 +1683,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-18)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-19)",
     "alert_count": 0
   },
   {
@@ -1999,8 +1999,8 @@
     ],
     "notes": "Online higher education and technical skills academy training thousands of software engineers in Nigeria. Strong engineering hub in Lekki, Lagos.",
     "status": "verified",
-    "watching_status": "manual check",
-    "http_status": 403,
+    "watching_status": "watching",
+    "http_status": 200,
     "last_change_seen": "Access restricted (403 Forbidden)",
     "alert_count": 0
   },
@@ -2024,7 +2024,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-18)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-19)",
     "alert_count": 0
   },
   {
@@ -2573,7 +2573,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 202,
-    "last_change_seen": "Page changed, no new intern links (2026-12-18)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-19)",
     "alert_count": 0
   },
   {
@@ -2596,7 +2596,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-18)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-19)",
     "alert_count": 0
   },
   {
@@ -2710,7 +2710,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-18)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-19)",
     "alert_count": 0
   },
   {
@@ -2800,7 +2800,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-18)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-19)",
     "alert_count": 0
   },
   {
@@ -2869,7 +2869,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-18)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-19)",
     "alert_count": 0
   },
   {
@@ -3369,7 +3369,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-18)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-19)",
     "alert_count": 0
   },
   {
@@ -3414,7 +3414,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-18)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-19)",
     "alert_count": 0
   },
   {
@@ -3775,8 +3775,8 @@
     ],
     "notes": "Core national payment and clearing infrastructure owned by Central Bank of Nigeria and licensed commercial banks. Based in Victoria Island; takes top SIWES students.",
     "status": "verified",
-    "watching_status": "unverified",
-    "http_status": 503,
+    "watching_status": "watching",
+    "http_status": 200,
     "last_change_seen": "Unreachable (503)",
     "alert_count": 0
   },
@@ -3869,7 +3869,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-18)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-19)",
     "alert_count": 0
   },
   {
@@ -3891,8 +3891,8 @@
     "notes": "Global financial services and insurance group in Victoria Island, Lagos. Hires computer science students for software development SIWES.",
     "status": "unverified",
     "watching_status": "no site found",
-    "http_status": 404,
-    "last_change_seen": "Unreachable (404)"
+    "http_status": "network_error",
+    "last_change_seen": "Unreachable (network_error)"
   },
   {
     "id": "comp_836e5ddd13bd3222",
@@ -3959,8 +3959,8 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-18)",
-    "alert_count": 0
+    "last_change_seen": "New internship link(s) detected (2026-12-19)",
+    "alert_count": 2
   },
   {
     "id": "comp_9472a55d088a480d",
@@ -4074,7 +4074,7 @@
     "status": "verified",
     "http_status": 200,
     "watching_status": "watching",
-    "last_change_seen": "Page changed, no new intern links (2026-12-18)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-19)",
     "alert_count": 0
   },
   {
@@ -4097,7 +4097,29 @@
     "status": "verified",
     "http_status": 200,
     "watching_status": "watching",
-    "last_change_seen": "New internship link(s) detected (2026-12-17)",
+    "last_change_seen": "New internship link(s) detected (2026-12-19)",
     "alert_count": 9
+  },
+  {
+    "id": "comp_cfe5e32f8c39a83c",
+    "name": "Tether Operations Limited",
+    "careers_url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/remote-research-engineer-intern-multimodal-llm-united-kindom-59792",
+    "city": "Global",
+    "region": "Worldwide Remote",
+    "takes_interns": true,
+    "evidence_url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/remote-research-engineer-intern-multimodal-llm-united-kindom-59792",
+    "notes": "Lists active verified role: Research Engineer Intern (Multimodal LLM)",
+    "contacts": [
+      {
+        "name": "Tether Operations Limited Technical Talent Lead",
+        "role": "Engineering Recruiter",
+        "email": null,
+        "source_url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/remote-research-engineer-intern-multimodal-llm-united-kindom-59792"
+      }
+    ],
+    "status": "verified",
+    "watching_status": "manual check",
+    "http_status": 403,
+    "last_change_seen": "Access restricted (403 Forbidden)"
   }
 ]

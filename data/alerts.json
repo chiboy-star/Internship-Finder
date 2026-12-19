@@ -79,5 +79,23 @@
     "job_url": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/web-developer-intern-voluntary-internship-up-to-3-months-berlin-118339",
     "detected_at": "2026-12-14T23:54:26.259Z",
     "status": "new"
+  },
+  {
+    "id": "alert_0550c3aa657779da",
+    "company": "Chapel Hill Denham",
+    "careers_url": "https://chapelhilldenham.com/careers",
+    "matching_text": "Internships",
+    "job_url": "https://chapelhilldenham.com/careers/internships/",
+    "detected_at": "2026-12-19T11:15:04.439Z",
+    "status": "new"
+  },
+  {
+    "id": "alert_fc5bc144cca089c0",
+    "company": "Chapel Hill Denham",
+    "careers_url": "https://chapelhilldenham.com/careers",
+    "matching_text": "Learn More",
+    "job_url": "https://chapelhilldenham.com/careers-at-chapel-hill-denham/internships/",
+    "detected_at": "2026-12-19T11:15:04.439Z",
+    "status": "new"
   }
 ]

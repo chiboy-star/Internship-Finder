@@ -1,7 +1,9 @@
 {
   "baseline_sent": true,
-  "last_notified_at": "2026-12-14T23:54:35.718Z",
-  "sent_listing_ids": [],
+  "last_notified_at": "2026-12-19T11:15:13.902Z",
+  "sent_listing_ids": [
+    "2dba0bcf28a32f48"
+  ],
   "sent_check_ids": [
     "9a78b995bc2d92b4",
     "2d981449aad6a623",
@@ -17,6 +19,8 @@
     "alert_cb17dea6bde11da8",
     "alert_a7c0f0bcb00f5400",
     "alert_236acad0af24d92f",
-    "alert_71b38234991ade46"
+    "alert_71b38234991ade46",
+    "alert_0550c3aa657779da",
+    "alert_fc5bc144cca089c0"
   ]
 }
