@@ -1,26 +1,25 @@
 {
-  "last_run": "2026-12-19T11:13:40.121Z",
+  "last_run": "2026-12-20T11:22:53.954Z",
   "gemini_status": "enabled (model gemini-3.5-flash-lite)",
-  "total_listings_fetched": 10461,
+  "total_listings_fetched": 10442,
   "stage_a_passed": 109,
-  "stage_c_passed": 1,
-  "total_rejected": 10459,
+  "stage_c_passed": 0,
+  "total_rejected": 10440,
   "rejected_counts": {
-    "DUPLICATE_LISTING": 1365,
-    "NOT_AN_INTERNSHIP": 1358,
-    "NON_INTERN_OR_FULLTIME_ROLE": 3028,
-    "NOT_INTERNSHIP": 128,
-    "ADVANCED_DEGREE_REQUIRED": 156,
-    "ONSITE_OUTSIDE_NIGERIA": 4282,
+    "DUPLICATE_LISTING": 1377,
+    "NON_INTERN_OR_FULLTIME_ROLE": 3006,
+    "NOT_AN_INTERNSHIP": 1348,
+    "NOT_INTERNSHIP": 129,
+    "ADVANCED_DEGREE_REQUIRED": 155,
+    "ONSITE_OUTSIDE_NIGERIA": 4283,
     "WRONG_SEASON_OR_YEAR": 13,
     "GENERIC_CAREERS_PAGE": 31,
-    "REGION_LOCKED": 72,
-    "NOT_SOFTWARE_ENGINEERING": 25,
-    "NOT_OPEN_TO_NIGERIA": 1
+    "REGION_LOCKED": 73,
+    "NOT_SOFTWARE_ENGINEERING": 25
   },
   "sources": {
     "greenhouse": {
-      "count": 2986,
+      "count": 2984,
       "error": null,
       "status": "success"
     },
@@ -50,12 +49,12 @@
       "status": "success"
     },
     "github-community": {
-      "count": 5152,
+      "count": 5154,
       "error": null,
       "status": "success"
     },
     "remotive": {
-      "count": 13,
+      "count": 14,
       "error": null,
       "status": "success"
     },
@@ -70,7 +69,7 @@
       "status": "success"
     },
     "weworkremotely": {
-      "count": 652,
+      "count": 632,
       "error": null,
       "status": "success"
     },
@@ -116,7 +115,7 @@
       "slug": "elastic",
       "status": "ok",
       "retried": false,
-      "jobs": 324
+      "jobs": 323
     },
     {
       "ats": "greenhouse",
@@ -132,7 +131,7 @@
       "slug": "cloudflare",
       "status": "ok",
       "retried": false,
-      "jobs": 561
+      "jobs": 560
     },
     {
       "ats": "greenhouse",
@@ -318,11 +317,11 @@
   "funnel": {
     "greenhouse": {
       "source": "greenhouse",
-      "fetched": 2986,
+      "fetched": 2984,
       "duplicate": 405,
-      "stage_a_reject": 2571,
-      "stage_a_passed": 10,
-      "stage_c_reject": 10,
+      "stage_a_reject": 2568,
+      "stage_a_passed": 11,
+      "stage_c_reject": 11,
       "check_eligibility": 0,
       "verified": 0
     },
@@ -378,9 +377,9 @@
     },
     "github-community": {
       "source": "github-community",
-      "fetched": 5152,
-      "duplicate": 693,
-      "stage_a_reject": 4374,
+      "fetched": 5154,
+      "duplicate": 692,
+      "stage_a_reject": 4377,
       "stage_a_passed": 85,
       "stage_c_reject": 85,
       "check_eligibility": 0,
@@ -388,9 +387,9 @@
     },
     "remotive": {
       "source": "remotive",
-      "fetched": 13,
+      "fetched": 14,
       "duplicate": 0,
-      "stage_a_reject": 13,
+      "stage_a_reject": 14,
       "stage_a_passed": 0,
       "stage_c_reject": 0,
       "check_eligibility": 0,
@@ -399,12 +398,12 @@
     "arbeitnow": {
       "source": "arbeitnow",
       "fetched": 900,
-      "duplicate": 40,
-      "stage_a_reject": 859,
-      "stage_a_passed": 1,
+      "duplicate": 52,
+      "stage_a_reject": 848,
+      "stage_a_passed": 0,
       "stage_c_reject": 0,
       "check_eligibility": 0,
-      "verified": 1
+      "verified": 0
     },
     "hackernews": {
       "source": "hackernews",
@@ -412,20 +411,20 @@
       "duplicate": 14,
       "stage_a_reject": 59,
       "stage_a_passed": 2,
-      "stage_c_reject": 2,
-      "check_eligibility": 0,
+      "stage_c_reject": 1,
+      "check_eligibility": 1,
       "verified": 0
     },
     "weworkremotely": {
       "source": "weworkremotely",
-      "fetched": 652,
-      "duplicate": 54,
-      "stage_a_reject": 592,
+      "fetched": 632,
+      "duplicate": 55,
+      "stage_a_reject": 571,
       "stage_a_passed": 6,
       "stage_c_reject": 5,
       "check_eligibility": 1,
       "verified": 0
     }
   },
-  "check_eligibility_count": 1
+  "check_eligibility_count": 2
 }
