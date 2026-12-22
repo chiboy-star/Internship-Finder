@@ -589,7 +589,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-18)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-22)",
     "alert_count": 0
   },
   {
@@ -863,7 +863,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-21)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-22)",
     "alert_count": 0
   },
   {
@@ -1137,7 +1137,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-21)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-22)",
     "alert_count": 0
   },
   {
@@ -1274,7 +1274,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-21)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-22)",
     "alert_count": 0
   },
   {
@@ -1385,8 +1385,8 @@
     "notes": "Public digital infrastructure and cloud services operator with tech operations in Lagos. Regularly accepts university SIWES students.",
     "status": "verified",
     "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable (404)",
+    "http_status": "network_error",
+    "last_change_seen": "Unreachable (network_error)",
     "alert_count": 0
   },
   {
@@ -1477,7 +1477,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-21)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-22)",
     "alert_count": 0
   },
   {
@@ -1521,8 +1521,8 @@
     ],
     "notes": "Pan-African pan-continental connectivity and cloud solutions provider with Lagos data office. Recruits software and cloud apprentices.",
     "status": "verified",
-    "watching_status": "watching",
-    "http_status": 200,
+    "watching_status": "unverified",
+    "http_status": "network_error",
     "last_change_seen": "Unreachable (network_error)",
     "alert_count": 0
   },
@@ -1545,8 +1545,8 @@
     "notes": "Licensed enterprise connectivity and managed IT service provider based in Ikoyi, Lagos. Welcomes university software engineering interns.",
     "status": "unverified",
     "watching_status": "no site found",
-    "http_status": "network_error",
-    "last_change_seen": "Unreachable (network_error)"
+    "http_status": 404,
+    "last_change_seen": "Unreachable (404)"
   },
   {
     "id": "comp_33a212e75a7f7c16",
@@ -1614,7 +1614,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-21)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-22)",
     "alert_count": 0
   },
   {
@@ -1658,9 +1658,9 @@
     ],
     "notes": "Home concierge and subscription lifestyle platform in Lagos founded by Andela alumni. Renowned engineering craftsmanship in React, React Native, and Node.js.",
     "status": "verified",
-    "watching_status": "watching",
-    "http_status": 200,
-    "last_change_seen": "Baseline captured (2026-12-06)",
+    "watching_status": "unverified",
+    "http_status": "network_error",
+    "last_change_seen": "Unreachable (network_error)",
     "alert_count": 0
   },
   {
@@ -2001,7 +2001,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Access restricted (403 Forbidden)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-22)",
     "alert_count": 0
   },
   {
@@ -2024,7 +2024,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-21)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-22)",
     "alert_count": 0
   },
   {
@@ -2253,7 +2253,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-18)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-22)",
     "alert_count": 0
   },
   {
@@ -2596,7 +2596,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-21)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-22)",
     "alert_count": 0
   },
   {
@@ -2710,7 +2710,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-21)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-22)",
     "alert_count": 0
   },
   {
@@ -3051,8 +3051,8 @@
     "notes": "Venture capital and technology development firm with deep enterprise and angel investments across Lagos. Facilitates student startup placements.",
     "status": "unverified",
     "watching_status": "no site found",
-    "http_status": "network_error",
-    "last_change_seen": "Unreachable (network_error)"
+    "http_status": 404,
+    "last_change_seen": "Unreachable (404)"
   },
   {
     "id": "comp_c0429084167f2269",
@@ -3074,7 +3074,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-18)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-22)",
     "alert_count": 0
   },
   {
@@ -3119,7 +3119,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-21)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-22)",
     "alert_count": 0
   },
   {
@@ -3233,7 +3233,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-17)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-22)",
     "alert_count": 0
   },
   {
@@ -3369,7 +3369,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-21)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-22)",
     "alert_count": 0
   },
   {
@@ -3414,7 +3414,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-21)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-22)",
     "alert_count": 0
   },
   {
@@ -3891,8 +3891,8 @@
     "notes": "Global financial services and insurance group in Victoria Island, Lagos. Hires computer science students for software development SIWES.",
     "status": "unverified",
     "watching_status": "no site found",
-    "http_status": 404,
-    "last_change_seen": "Unreachable (404)"
+    "http_status": "network_error",
+    "last_change_seen": "Unreachable (network_error)"
   },
   {
     "id": "comp_836e5ddd13bd3222",
@@ -4074,7 +4074,7 @@
     "status": "verified",
     "http_status": 200,
     "watching_status": "watching",
-    "last_change_seen": "Page changed, no new intern links (2026-12-21)",
+    "last_change_seen": "Page changed, no new intern links (2026-12-22)",
     "alert_count": 0
   },
   {
@@ -4095,9 +4095,9 @@
       }
     ],
     "status": "verified",
-    "http_status": 200,
-    "watching_status": "watching",
-    "last_change_seen": "New internship link(s) detected (2026-12-21)",
+    "http_status": 410,
+    "watching_status": "unverified",
+    "last_change_seen": "Unreachable (410)",
     "alert_count": 9
   },
   {
