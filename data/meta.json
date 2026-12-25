@@ -1,25 +1,25 @@
 {
-  "last_run": "2026-12-24T12:56:54.085Z",
+  "last_run": "2026-12-25T12:49:02.892Z",
   "gemini_status": "enabled (model gemini-3.5-flash-lite)",
-  "total_listings_fetched": 10265,
-  "stage_a_passed": 106,
+  "total_listings_fetched": 10245,
+  "stage_a_passed": 104,
   "stage_c_passed": 0,
-  "total_rejected": 10263,
+  "total_rejected": 10244,
   "rejected_counts": {
-    "DUPLICATE_LISTING": 1325,
-    "NON_INTERN_OR_FULLTIME_ROLE": 2917,
-    "NOT_AN_INTERNSHIP": 1307,
-    "NOT_INTERNSHIP": 131,
-    "ADVANCED_DEGREE_REQUIRED": 163,
-    "ONSITE_OUTSIDE_NIGERIA": 4280,
-    "WRONG_SEASON_OR_YEAR": 12,
+    "DUPLICATE_LISTING": 1319,
+    "NON_INTERN_OR_FULLTIME_ROLE": 2921,
+    "NOT_AN_INTERNSHIP": 1284,
+    "NOT_INTERNSHIP": 133,
+    "ADVANCED_DEGREE_REQUIRED": 161,
+    "ONSITE_OUTSIDE_NIGERIA": 4287,
+    "WRONG_SEASON_OR_YEAR": 13,
     "GENERIC_CAREERS_PAGE": 31,
-    "REGION_LOCKED": 67,
-    "NOT_SOFTWARE_ENGINEERING": 30
+    "REGION_LOCKED": 66,
+    "NOT_SOFTWARE_ENGINEERING": 29
   },
   "sources": {
     "greenhouse": {
-      "count": 2918,
+      "count": 2914,
       "error": null,
       "status": "success"
     },
@@ -49,7 +49,7 @@
       "status": "success"
     },
     "github-community": {
-      "count": 5142,
+      "count": 5147,
       "error": null,
       "status": "success"
     },
@@ -69,7 +69,7 @@
       "status": "success"
     },
     "weworkremotely": {
-      "count": 550,
+      "count": 529,
       "error": null,
       "status": "success"
     },
@@ -99,7 +99,7 @@
       "slug": "gitlab",
       "status": "ok",
       "retried": false,
-      "jobs": 244
+      "jobs": 246
     },
     {
       "ats": "greenhouse",
@@ -131,7 +131,7 @@
       "slug": "cloudflare",
       "status": "ok",
       "retried": false,
-      "jobs": 544
+      "jobs": 542
     },
     {
       "ats": "greenhouse",
@@ -139,7 +139,7 @@
       "slug": "stripe",
       "status": "ok",
       "retried": false,
-      "jobs": 726
+      "jobs": 721
     },
     {
       "ats": "greenhouse",
@@ -179,7 +179,7 @@
       "slug": "deliveroo",
       "status": "ok",
       "retried": false,
-      "jobs": 181
+      "jobs": 182
     },
     {
       "ats": "greenhouse",
@@ -317,11 +317,11 @@
   "funnel": {
     "greenhouse": {
       "source": "greenhouse",
-      "fetched": 2918,
-      "duplicate": 384,
-      "stage_a_reject": 2524,
-      "stage_a_passed": 10,
-      "stage_c_reject": 10,
+      "fetched": 2914,
+      "duplicate": 382,
+      "stage_a_reject": 2521,
+      "stage_a_passed": 11,
+      "stage_c_reject": 11,
       "check_eligibility": 0,
       "verified": 0
     },
@@ -377,11 +377,11 @@
     },
     "github-community": {
       "source": "github-community",
-      "fetched": 5142,
-      "duplicate": 677,
-      "stage_a_reject": 4380,
-      "stage_a_passed": 85,
-      "stage_c_reject": 85,
+      "fetched": 5147,
+      "duplicate": 676,
+      "stage_a_reject": 4387,
+      "stage_a_passed": 84,
+      "stage_c_reject": 84,
       "check_eligibility": 0,
       "verified": 0
     },
@@ -398,10 +398,10 @@
     "arbeitnow": {
       "source": "arbeitnow",
       "fetched": 900,
-      "duplicate": 46,
-      "stage_a_reject": 853,
-      "stage_a_passed": 1,
-      "stage_c_reject": 1,
+      "duplicate": 44,
+      "stage_a_reject": 856,
+      "stage_a_passed": 0,
+      "stage_c_reject": 0,
       "check_eligibility": 0,
       "verified": 0
     },
@@ -417,14 +417,14 @@
     },
     "weworkremotely": {
       "source": "weworkremotely",
-      "fetched": 550,
-      "duplicate": 47,
-      "stage_a_reject": 499,
-      "stage_a_passed": 4,
+      "fetched": 529,
+      "duplicate": 46,
+      "stage_a_reject": 480,
+      "stage_a_passed": 3,
       "stage_c_reject": 3,
-      "check_eligibility": 1,
+      "check_eligibility": 0,
       "verified": 0
     }
   },
-  "check_eligibility_count": 2
+  "check_eligibility_count": 1
 }
