@@ -1,21 +1,22 @@
 {
-  "last_run": "2026-12-25T12:49:02.892Z",
+  "last_run": "2026-12-26T12:06:39.813Z",
   "gemini_status": "enabled (model gemini-3.5-flash-lite)",
-  "total_listings_fetched": 10245,
-  "stage_a_passed": 104,
-  "stage_c_passed": 0,
-  "total_rejected": 10244,
+  "total_listings_fetched": 10659,
+  "stage_a_passed": 121,
+  "stage_c_passed": 2,
+  "total_rejected": 10656,
   "rejected_counts": {
-    "DUPLICATE_LISTING": 1319,
-    "NON_INTERN_OR_FULLTIME_ROLE": 2921,
-    "NOT_AN_INTERNSHIP": 1284,
-    "NOT_INTERNSHIP": 133,
-    "ADVANCED_DEGREE_REQUIRED": 161,
-    "ONSITE_OUTSIDE_NIGERIA": 4287,
-    "WRONG_SEASON_OR_YEAR": 13,
+    "DUPLICATE_LISTING": 1360,
+    "NON_INTERN_OR_FULLTIME_ROLE": 2902,
+    "NOT_AN_INTERNSHIP": 1280,
+    "NOT_INTERNSHIP": 137,
+    "ADVANCED_DEGREE_REQUIRED": 163,
+    "ONSITE_OUTSIDE_NIGERIA": 4659,
+    "WRONG_SEASON_OR_YEAR": 14,
     "GENERIC_CAREERS_PAGE": 31,
-    "REGION_LOCKED": 66,
-    "NOT_SOFTWARE_ENGINEERING": 29
+    "REGION_LOCKED": 75,
+    "NOT_SOFTWARE_ENGINEERING": 34,
+    "LOW_CONFIDENCE": 1
   },
   "sources": {
     "greenhouse": {
@@ -49,12 +50,12 @@
       "status": "success"
     },
     "github-community": {
-      "count": 5147,
+      "count": 5576,
       "error": null,
       "status": "success"
     },
     "remotive": {
-      "count": 12,
+      "count": 11,
       "error": null,
       "status": "success"
     },
@@ -69,7 +70,7 @@
       "status": "success"
     },
     "weworkremotely": {
-      "count": 529,
+      "count": 515,
       "error": null,
       "status": "success"
     },
@@ -377,19 +378,19 @@
     },
     "github-community": {
       "source": "github-community",
-      "fetched": 5147,
-      "duplicate": 676,
-      "stage_a_reject": 4387,
-      "stage_a_passed": 84,
-      "stage_c_reject": 84,
+      "fetched": 5576,
+      "duplicate": 716,
+      "stage_a_reject": 4762,
+      "stage_a_passed": 98,
+      "stage_c_reject": 98,
       "check_eligibility": 0,
       "verified": 0
     },
     "remotive": {
       "source": "remotive",
-      "fetched": 12,
+      "fetched": 11,
       "duplicate": 0,
-      "stage_a_reject": 12,
+      "stage_a_reject": 11,
       "stage_a_passed": 0,
       "stage_c_reject": 0,
       "check_eligibility": 0,
@@ -398,10 +399,10 @@
     "arbeitnow": {
       "source": "arbeitnow",
       "fetched": 900,
-      "duplicate": 44,
-      "stage_a_reject": 856,
-      "stage_a_passed": 0,
-      "stage_c_reject": 0,
+      "duplicate": 46,
+      "stage_a_reject": 853,
+      "stage_a_passed": 1,
+      "stage_c_reject": 1,
       "check_eligibility": 0,
       "verified": 0
     },
@@ -411,19 +412,19 @@
       "duplicate": 14,
       "stage_a_reject": 58,
       "stage_a_passed": 2,
-      "stage_c_reject": 1,
-      "check_eligibility": 1,
+      "stage_c_reject": 2,
+      "check_eligibility": 0,
       "verified": 0
     },
     "weworkremotely": {
       "source": "weworkremotely",
-      "fetched": 529,
-      "duplicate": 46,
-      "stage_a_reject": 480,
-      "stage_a_passed": 3,
-      "stage_c_reject": 3,
-      "check_eligibility": 0,
-      "verified": 0
+      "fetched": 515,
+      "duplicate": 45,
+      "stage_a_reject": 465,
+      "stage_a_passed": 5,
+      "stage_c_reject": 2,
+      "check_eligibility": 1,
+      "verified": 2
     }
   },
   "check_eligibility_count": 1

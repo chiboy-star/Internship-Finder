@@ -97,5 +97,32 @@
     "job_url": "https://chapelhilldenham.com/careers-at-chapel-hill-denham/internships/",
     "detected_at": "2026-12-19T11:15:04.439Z",
     "status": "new"
+  },
+  {
+    "id": "alert_780119b3ad377d24",
+    "company": "Ritual",
+    "careers_url": "https://weworkremotely.com/remote-jobs/ritual-software-engineer-intern",
+    "matching_text": "Full Stack Web Development Intern / Trainee - Remote New Business Web Solutions Full-Time Anywhere in the World",
+    "job_url": "https://weworkremotely.com/remote-jobs/business-web-solutions-full-stack-web-development-intern-trainee-remote",
+    "detected_at": "2026-12-26T12:08:57.045Z",
+    "status": "new"
+  },
+  {
+    "id": "alert_0be7899057195480",
+    "company": "Ritual",
+    "careers_url": "https://weworkremotely.com/remote-jobs/ritual-software-engineer-intern",
+    "matching_text": "Full Stack Development Intern - Remote New Business Web Solutions Full-Time Anywhere in the World",
+    "job_url": "https://weworkremotely.com/remote-jobs/business-web-solutions-full-stack-development-intern-remote",
+    "detected_at": "2026-12-26T12:08:57.045Z",
+    "status": "new"
+  },
+  {
+    "id": "alert_5ab9aa65dc0d543f",
+    "company": "Ritual",
+    "careers_url": "https://weworkremotely.com/remote-jobs/ritual-software-engineer-intern",
+    "matching_text": "Full Stack Development Intern / Trainee - Remote New Business Web Solutions Full-Time Anywhere in the World",
+    "job_url": "https://weworkremotely.com/remote-jobs/business-web-solutions-full-stack-development-intern-trainee-remote",
+    "detected_at": "2026-12-26T12:08:57.045Z",
+    "status": "new"
   }
 ]

@@ -1,6 +1,6 @@
 {
   "greenhouse:moniepoint": {
-    "fetched_at": "2026-12-25T12:49:03.252Z",
+    "fetched_at": "2026-12-26T12:06:40.104Z",
     "jobs": [
       {
         "source": "greenhouse",
@@ -485,7 +485,7 @@
     ]
   },
   "greenhouse:remote": {
-    "fetched_at": "2026-12-25T12:49:03.312Z",
+    "fetched_at": "2026-12-26T12:06:40.206Z",
     "jobs": [
       {
         "source": "greenhouse",
@@ -510,7 +510,7 @@
     ]
   },
   "greenhouse:gitlab": {
-    "fetched_at": "2026-12-25T12:49:03.306Z",
+    "fetched_at": "2026-12-26T12:06:40.258Z",
     "jobs": [
       {
         "source": "greenhouse",
@@ -2975,7 +2975,7 @@
     ]
   },
   "greenhouse:canonical": {
-    "fetched_at": "2026-12-25T12:49:03.353Z",
+    "fetched_at": "2026-12-26T12:06:40.202Z",
     "jobs": [
       {
         "source": "greenhouse",
@@ -6170,7 +6170,7 @@
     ]
   },
   "greenhouse:elastic": {
-    "fetched_at": "2026-12-25T12:49:03.456Z",
+    "fetched_at": "2026-12-26T12:06:40.376Z",
     "jobs": [
       {
         "source": "greenhouse",
@@ -9335,7 +9335,7 @@
     ]
   },
   "greenhouse:figma": {
-    "fetched_at": "2026-12-25T12:49:03.482Z",
+    "fetched_at": "2026-12-26T12:06:40.425Z",
     "jobs": [
       {
         "source": "greenhouse",
@@ -10860,7 +10860,7 @@
     ]
   },
   "greenhouse:mozilla": {
-    "fetched_at": "2026-12-25T12:49:03.595Z",
+    "fetched_at": "2026-12-26T12:06:40.605Z",
     "jobs": [
       {
         "source": "greenhouse",
@@ -12155,7 +12155,7 @@
     ]
   },
   "greenhouse:stripe": {
-    "fetched_at": "2026-12-25T12:49:03.568Z",
+    "fetched_at": "2026-12-26T12:06:40.531Z",
     "jobs": [
       {
         "source": "greenhouse",
@@ -19370,7 +19370,7 @@
     ]
   },
   "greenhouse:scaleai": {
-    "fetched_at": "2026-12-25T12:49:03.611Z",
+    "fetched_at": "2026-12-26T12:06:40.573Z",
     "jobs": [
       {
         "source": "greenhouse",
@@ -20825,7 +20825,7 @@
     ]
   },
   "greenhouse:gusto": {
-    "fetched_at": "2026-12-25T12:49:03.707Z",
+    "fetched_at": "2026-12-26T12:06:40.763Z",
     "jobs": [
       {
         "source": "greenhouse",
@@ -21700,7 +21700,7 @@
     ]
   },
   "greenhouse:jumia": {
-    "fetched_at": "2026-12-25T12:49:03.693Z",
+    "fetched_at": "2026-12-26T12:06:40.743Z",
     "jobs": [
       {
         "source": "greenhouse",
@@ -21955,7 +21955,7 @@
     ]
   },
   "ashby:supabase": {
-    "fetched_at": "2026-12-25T12:49:03.778Z",
+    "fetched_at": "2026-12-26T12:06:40.831Z",
     "jobs": [
       {
         "source": "ashby",
@@ -22740,7 +22740,7 @@
     ]
   },
   "ashby:posthog": {
-    "fetched_at": "2026-12-25T12:49:03.765Z",
+    "fetched_at": "2026-12-26T12:06:40.819Z",
     "jobs": [
       {
         "source": "ashby",
@@ -22805,7 +22805,7 @@
     ]
   },
   "ashby:linear": {
-    "fetched_at": "2026-12-25T12:49:03.786Z",
+    "fetched_at": "2026-12-26T12:06:40.857Z",
     "jobs": [
       {
         "source": "ashby",
@@ -23110,7 +23110,7 @@
     ]
   },
   "greenhouse:deliveroo": {
-    "fetched_at": "2026-12-25T12:49:03.738Z",
+    "fetched_at": "2026-12-26T12:06:40.812Z",
     "jobs": [
       {
         "source": "greenhouse",
@@ -24935,7 +24935,7 @@
     ]
   },
   "lever:palantir": {
-    "fetched_at": "2026-12-25T12:49:04.236Z",
+    "fetched_at": "2026-12-26T12:06:44.511Z",
     "jobs": [
       {
         "source": "lever",
@@ -28090,11 +28090,11 @@
     ]
   },
   "ashby:vercel": {
-    "fetched_at": "2026-12-25T12:49:03.838Z",
+    "fetched_at": "2026-12-26T12:06:40.863Z",
     "jobs": []
   },
   "ashby:replit": {
-    "fetched_at": "2026-12-25T12:49:03.804Z",
+    "fetched_at": "2026-12-26T12:06:40.851Z",
     "jobs": [
       {
         "source": "ashby",
@@ -28409,7 +28409,7 @@
     ]
   },
   "ashby:ramp": {
-    "fetched_at": "2026-12-25T12:49:03.837Z",
+    "fetched_at": "2026-12-26T12:06:40.891Z",
     "jobs": [
       {
         "source": "ashby",
@@ -30194,7 +30194,7 @@
     ]
   },
   "ashby:zapier": {
-    "fetched_at": "2026-12-25T12:49:03.851Z",
+    "fetched_at": "2026-12-26T12:06:40.918Z",
     "jobs": [
       {
         "source": "ashby",
@@ -30219,15 +30219,15 @@
     ]
   },
   "ashby:andela": {
-    "fetched_at": "2026-12-25T12:49:03.868Z",
+    "fetched_at": "2026-12-26T12:06:40.897Z",
     "jobs": []
   },
   "workable:paystack": {
-    "fetched_at": "2026-12-25T12:49:03.976Z",
+    "fetched_at": "2026-12-26T12:06:40.989Z",
     "jobs": []
   },
   "ashby:docker": {
-    "fetched_at": "2026-12-25T12:49:03.890Z",
+    "fetched_at": "2026-12-26T12:06:40.927Z",
     "jobs": [
       {
         "source": "ashby",
@@ -30512,11 +30512,11 @@
     ]
   },
   "smartrecruiters:Atlassian": {
-    "fetched_at": "2026-12-25T12:49:04.154Z",
+    "fetched_at": "2026-12-26T12:06:41.386Z",
     "jobs": []
   },
   "teamtailor:bamboo": {
-    "fetched_at": "2026-12-25T12:49:04.511Z",
+    "fetched_at": "2026-12-26T12:06:41.442Z",
     "jobs": [
       {
         "source": "teamtailor",
@@ -30531,7 +30531,7 @@
     ]
   },
   "greenhouse:cloudflare": {
-    "fetched_at": "2026-12-25T12:49:03.687Z",
+    "fetched_at": "2026-12-26T12:06:40.733Z",
     "jobs": [
       {
         "source": "greenhouse",

@@ -1,1 +1,120 @@
-[]
+[
+  {
+    "id": "3ce36827c416ac77",
+    "source": "weworkremotely",
+    "external_id": "wwr_4cce277261c660b5",
+    "content_hash": "c9216adb3136814a",
+    "company": "Business Web Solutions",
+    "title": "Full Stack Web Development Intern / Trainee - Remote",
+    "location": "Anywhere in the World",
+    "location_tag": "Anywhere in the World",
+    "city_country": "Global",
+    "work_mode": "remote",
+    "nigeria_eligibility": "open",
+    "eligibility": "open_to_nigeria",
+    "lagos_onsite": false,
+    "is_internship": true,
+    "is_software_engineering": true,
+    "duration": "12 weeks",
+    "duration_weeks": 12,
+    "intern_type": "Software Engineering Intern",
+    "skills": [
+      "Frontend",
+      "Backend",
+      "Full Stack"
+    ],
+    "required_skills": [
+      "Frontend",
+      "Backend",
+      "Full Stack"
+    ],
+    "requirements": "Headquarters: URL: https://businesswebsolutions.us This is a remote position. Job Overview We are offering an opportunity for aspiring developers to join our program as a Full Stack Web Development Intern / Trainee (Remote). This internship-cum-training role focuses on building practical full stack development skills through real project involvement. The internship duration ranges from 1 to 6 months, providing flexibility while allowing interns to learn modern web technologies under professional guidance. We are forming a globally trained intern base to support our long-term growth. Responsibilities Assist in building, improving, and maintaining websites with both front-end and back-end components. Work with the development team to ensure websites are user-friendly, responsive, and optimiz",
+    "deadline": null,
+    "start_window": "Flexible",
+    "apply_url": "https://weworkremotely.com/remote-jobs/business-web-solutions-full-stack-web-development-intern-trainee-remote",
+    "source_url": "https://weworkremotely.com/remote-jobs/business-web-solutions-full-stack-web-development-intern-trainee-remote",
+    "first_seen": "2026-12-26T12:08:26.998Z",
+    "last_seen": "2026-12-26T12:08:26.998Z",
+    "status": "open",
+    "paid": "unknown",
+    "stipend_text": null,
+    "seniority_required": "Intern / Trainee",
+    "experience_value": 90,
+    "attainability": 85,
+    "confidence": 0.9,
+    "evidence": {
+      "work_mode_quote": null,
+      "nigeria_eligibility_quote": "Requirements Open to candidates worldwide."
+    },
+    "final_score": 78,
+    "match_score": 78,
+    "match_reason": "Perfect match for full stack web development skills (React, etc.) and open worldwide.",
+    "score_breakdown": {
+      "experience_value": 32,
+      "attainability": 30,
+      "paid_score": 7,
+      "timing_fit": 10
+    },
+    "flags": [],
+    "description_snippet": "Headquarters: URL: https://businesswebsolutions.us This is a remote position. Job Overview We are offering an opportunity for aspiring developers to join our program as a Full Stack Web Development Intern / Trainee (Remote). This internship-cum-training role focuses on building practical full stack development skills through real project involvement. The internship duration ranges from 1 to 6 months, providing flexibility while allowing interns to learn modern web technologies under professional guidance. We are forming a globally trained intern base to support our long-term growth. Responsibi",
+    "is_unverified": false
+  },
+  {
+    "id": "ef4a80b9a3722c2e",
+    "source": "weworkremotely",
+    "external_id": "wwr_4c25a286d5d40ad0",
+    "content_hash": "65c1945e42f1aebe",
+    "company": "Business Web Solutions",
+    "title": "Full Stack Development Intern / Trainee - Remote",
+    "location": "Anywhere in the World",
+    "location_tag": "Anywhere in the World",
+    "city_country": "Global",
+    "work_mode": "remote",
+    "nigeria_eligibility": "open",
+    "eligibility": "open_to_nigeria",
+    "lagos_onsite": false,
+    "is_internship": true,
+    "is_software_engineering": true,
+    "duration": "12 weeks",
+    "duration_weeks": 12,
+    "intern_type": "Software Engineering Intern",
+    "skills": [
+      "Full Stack",
+      "Web Development"
+    ],
+    "required_skills": [
+      "Full Stack",
+      "Web Development"
+    ],
+    "requirements": "Headquarters: URL: https://businesswebsolutions.us This is a remote position. Job Overview We are currently inviting applications for the role of Full Stack Development Intern / Trainee (Remote) as part of our ongoing internship and training program. This opportunity is designed for individuals who want to gain hands-on experience in full stack web development by working on real-world projects. The internship duration ranges from 1 to 6 months, depending on individual availability, and focuses on practical learning under the guidance of experienced developers. We are building a globally trained intern pool to support our future expansion plans. Responsibilities Assist in the development and enhancement of websites covering both front-end and back-end components. Work closely with the devel",
+    "deadline": null,
+    "start_window": "Flexible",
+    "apply_url": "https://weworkremotely.com/remote-jobs/business-web-solutions-full-stack-development-intern-trainee-remote",
+    "source_url": "https://weworkremotely.com/remote-jobs/business-web-solutions-full-stack-development-intern-trainee-remote",
+    "first_seen": "2026-12-26T12:08:26.999Z",
+    "last_seen": "2026-12-26T12:08:26.999Z",
+    "status": "open",
+    "paid": "unknown",
+    "stipend_text": null,
+    "seniority_required": "Intern / Trainee",
+    "experience_value": 90,
+    "attainability": 85,
+    "confidence": 0.9,
+    "evidence": {
+      "work_mode_quote": null,
+      "nigeria_eligibility_quote": "Requirements Open to candidates worldwide."
+    },
+    "final_score": 78,
+    "match_score": 78,
+    "match_reason": "Great match for full stack stack and explicitly open globally.",
+    "score_breakdown": {
+      "experience_value": 32,
+      "attainability": 30,
+      "paid_score": 7,
+      "timing_fit": 10
+    },
+    "flags": [],
+    "description_snippet": "Headquarters: URL: https://businesswebsolutions.us This is a remote position. Job Overview We are currently inviting applications for the role of Full Stack Development Intern / Trainee (Remote) as part of our ongoing internship and training program. This opportunity is designed for individuals who want to gain hands-on experience in full stack web development by working on real-world projects. The internship duration ranges from 1 to 6 months, depending on individual availability, and focuses on practical learning under the guidance of experienced developers. We are building a globally traine",
+    "is_unverified": false
+  }
+]
