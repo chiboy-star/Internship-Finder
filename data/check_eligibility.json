@@ -1,65 +1,65 @@
 [
   {
-    "id": "08cd3178c8e25db8",
-    "source": "weworkremotely",
-    "external_id": "wwr_276df4ce7c8afa48",
-    "content_hash": "4a21514c10d1b291",
-    "company": "Business Web Solutions",
-    "title": "Full Stack Development Intern - Remote",
-    "location": "Anywhere in the World",
-    "location_tag": "Anywhere in the World",
-    "city_country": "Global",
+    "id": "2d981449aad6a623",
+    "source": "hackernews",
+    "external_id": "hn_50719309",
+    "content_hash": "69b87b7006162a83",
+    "company": "SwingVision",
+    "title": "Berkeley, CA",
+    "location": "Remote",
+    "location_tag": "Remote",
+    "city_country": "Berkeley, CA, USA",
     "work_mode": "remote",
     "nigeria_eligibility": "unclear",
     "eligibility": "unclear",
     "lagos_onsite": false,
     "is_internship": true,
     "is_software_engineering": true,
-    "duration": "12 weeks",
-    "duration_weeks": 12,
+    "duration": null,
+    "duration_weeks": null,
     "intern_type": "Software Engineering Intern",
     "skills": [
-      "Web Development",
-      "Frontend",
-      "Backend"
+      "Machine Learning",
+      "Computer Vision",
+      "Python"
     ],
     "required_skills": [
-      "Web Development",
-      "Frontend",
-      "Backend"
+      "Machine Learning",
+      "Computer Vision",
+      "Python"
     ],
-    "requirements": "Headquarters: URL: https://businesswebsolutions.us This is a remote position. Internship Overview Are you eager to gain hands-on experience in web development? We are looking for Full Stack Development Interns to join our team for a flexible internship duration of 1 to 6 months. This role provides an opportunity to work on live projects, learn modern development frameworks, and enhance your technical skills under the mentorship of experienced developers. You’ll collaborate with a diverse team of professionals and contribute to real-world solutions that impact businesses globally. As we continue scaling, we aim to create more opportunities for local talent, providing a collaborative and dynamic work environment. Key Responsibilities Assist in developing and redesigning websites with a focus",
+    "requirements": "SwingVision | Berkeley, CA | Full time + Internships SwingVision uses computer vision to turn a single phone camera into an automated stats, highlights, and line-calling system for tennis, pickleball, and padel. Models run on-device in real time, and the app won an Apple Design Award for Innovation. We're growing the ML and product teams. - Head of Machine Learning: https://jobs.deel.com/swingvision/job-details/c2cc0f23-3e59-... - Machine Learning Engineer: https://jobs.deel.com/swingvision/job-details/cc271cef-58f7-... - Head of Product: https://jobs.deel.com/swingvision/job-details/cb631dcb-1a80-... - Machine Learning Intern: https://jobs.deel.com/swingvision/job-details/0597eeac-eded-... - Data Labeling Intern: https://app.deel.com/job-boards/swingvision/job-details/a9a7...",
     "deadline": null,
-    "start_window": "Flexible",
-    "apply_url": "https://weworkremotely.com/remote-jobs/business-web-solutions-full-stack-development-intern-remote",
-    "source_url": "https://weworkremotely.com/remote-jobs/business-web-solutions-full-stack-development-intern-remote",
-    "first_seen": "2026-12-26T12:08:26.998Z",
-    "last_seen": "2026-12-26T12:08:26.998Z",
+    "start_window": "2027",
+    "apply_url": "https://jobs.deel.com/swingvision/job-details/c2cc0f23-3e59-4c03-849e-d53e7567a3fd/overview",
+    "source_url": "https://news.ycombinator.com/item?id=50719309",
+    "first_seen": "2026-12-27T12:21:56.471Z",
+    "last_seen": "2026-12-27T12:21:56.471Z",
     "status": "open",
     "paid": "unknown",
     "stipend_text": null,
     "seniority_required": "Intern",
-    "experience_value": 90,
-    "attainability": 85,
-    "confidence": 0.9,
+    "experience_value": 85,
+    "attainability": 40,
+    "confidence": 0.8,
     "evidence": {
       "work_mode_quote": null,
       "nigeria_eligibility_quote": null
     },
     "eligibility_note": "no eligibility statement found",
-    "final_score": 78,
-    "match_score": 78,
-    "match_reason": "Aligns well with candidate's frontend/fullstack background and global remote policy.",
+    "final_score": 56,
+    "match_score": 56,
+    "match_reason": "ML Intern role involving on-device computer vision models, matches engineering profile but geographic scope for remote is unspecified.",
     "score_breakdown": {
-      "experience_value": 32,
-      "attainability": 30,
+      "experience_value": 30,
+      "attainability": 14,
       "paid_score": 7,
-      "timing_fit": 10
+      "timing_fit": 5
     },
     "flags": [
       "check_eligibility"
     ],
-    "description_snippet": "Headquarters: URL: https://businesswebsolutions.us This is a remote position. Internship Overview Are you eager to gain hands-on experience in web development? We are looking for Full Stack Development Interns to join our team for a flexible internship duration of 1 to 6 months. This role provides an opportunity to work on live projects, learn modern development frameworks, and enhance your technical skills under the mentorship of experienced developers. You’ll collaborate with a diverse team of professionals and contribute to real-world solutions that impact businesses globally. As we continu",
+    "description_snippet": "SwingVision | Berkeley, CA | Full time + Internships SwingVision uses computer vision to turn a single phone camera into an automated stats, highlights, and line-calling system for tennis, pickleball, and padel. Models run on-device in real time, and the app won an Apple Design Award for Innovation. We're growing the ML and product teams. - Head of Machine Learning: https://jobs.deel.com/swingvision/job-details/c2cc0f23-3e59-... - Machine Learning Engineer: https://jobs.deel.com/swingvision/job-details/cc271cef-58f7-... - Head of Product: https://jobs.deel.com/swingvision/job-details/cb631dcb-",
     "is_unverified": false
   }
 ]
