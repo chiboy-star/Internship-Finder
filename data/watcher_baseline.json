@@ -1,10 +1,22 @@
 {
-  "captured_at": "2026-12-26T12:09:02.272Z",
+  "captured_at": "2026-12-30T13:26:11.139Z",
   "links": [
     {
-      "company": "Business Web Solutions",
-      "text": "Full Stack Web Development Intern / Trainee - Remote",
-      "url": "https://weworkremotely.com/listings/business-web-solutions-full-stack-web-development-intern-trainee-remote",
+      "company": "IndieKidz GmbH",
+      "text": "company portal",
+      "url": "https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/unpaid-internship-ai-stable-diffusion-generative-ai-image-generation-berlin-291649/apply",
+      "link_type": "form"
+    },
+    {
+      "company": "IndieKidz GmbH",
+      "text": "Mandatory/Voluntary Internship(Unpaid): Full-Stack Developer(Agentic) for AI SaaS",
+      "url": "https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/mandatory-voluntary-internshipunpaid-agentic-backend-full-stack-developer-for-ai-saas-berlin-19037",
+      "link_type": "detail page"
+    },
+    {
+      "company": "IndieKidz GmbH",
+      "text": "Content & Community Marketing Intern: Mandatory Internship",
+      "url": "https://www.arbeitnow.com/jobs/companies/baesh-social-ug/content-community-marketing-intern-mandatory-internship-berlin-388572",
       "link_type": "detail page"
     }
   ]
