@@ -1,14 +1,14 @@
 [
   {
-    "id": "05131ead20d2e58a",
-    "source": "arbeitnow",
-    "external_id": "arbeitnow_unpaid-internship-ai-stable-diffusion-generative-ai-image-generation-berlin-291649",
-    "content_hash": "cde5514d4489ea1e",
-    "company": "IndieKidz GmbH",
-    "title": "Unpaid Internship- AI-Stable diffusion & Generative AI Image generation",
-    "location": "Worldwide Remote",
-    "location_tag": "Worldwide Remote",
-    "city_country": "Worldwide",
+    "id": "2d981449aad6a623",
+    "source": "hackernews",
+    "external_id": "hn_50719309",
+    "content_hash": "69b87b7006162a83",
+    "company": "SwingVision",
+    "title": "Berkeley, CA",
+    "location": "Remote",
+    "location_tag": "Remote",
+    "city_country": "Berkeley, CA, USA",
     "work_mode": "remote",
     "nigeria_eligibility": "unclear",
     "eligibility": "unclear",
@@ -19,45 +19,45 @@
     "duration_weeks": null,
     "intern_type": "Software Engineering Intern",
     "skills": [
-      "Python",
-      "Git"
+      "Machine Learning",
+      "Computer Vision"
     ],
     "required_skills": [
-      "Python",
-      "Git"
+      "Machine Learning",
+      "Computer Vision"
     ],
-    "requirements": " About Us  We are building  Occibo  (occibo.com), an AI-powered SaaS app that helps children’s book creators go from raw manuscript to print-ready output fast.  We are looking for a  student intern (Unpaid mandatory Internship)  who wants hands on work in  image generation, LoRA training, multimodal systems, and fast experimentation.   What You Will Work On     Image generation experiments  for children’s book illustration workflows, style consistency, character consistency, page by page art direction.     Dataset building and curation , reference collection, captioning, prompt sets, quality checks, bias and safety checks.     LoRA training and evaluation , style LoRAs, character LoRAs, control of pose, composition, and repeatable outputs.     Prompting systems and automated prompt generat",
+    "requirements": "SwingVision | Berkeley, CA | Full time + Internships SwingVision uses computer vision to turn a single phone camera into an automated stats, highlights, and line-calling system for tennis, pickleball, and padel. Models run on-device in real time, and the app won an Apple Design Award for Innovation. We're growing the ML and product teams. - Head of Machine Learning: https://jobs.deel.com/swingvision/job-details/c2cc0f23-3e59-... - Machine Learning Engineer: https://jobs.deel.com/swingvision/job-details/cc271cef-58f7-... - Head of Product: https://jobs.deel.com/swingvision/job-details/cb631dcb-1a80-... - Machine Learning Intern: https://jobs.deel.com/swingvision/job-details/0597eeac-eded-... - Data Labeling Intern: https://app.deel.com/job-boards/swingvision/job-details/a9a7...",
     "deadline": null,
-    "start_window": "Flexible",
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/unpaid-internship-ai-stable-diffusion-generative-ai-image-generation-berlin-291649",
-    "source_url": "https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/unpaid-internship-ai-stable-diffusion-generative-ai-image-generation-berlin-291649",
-    "first_seen": "2026-12-30T13:25:42.847Z",
-    "last_seen": "2026-12-30T13:25:42.847Z",
+    "start_window": "unknown",
+    "apply_url": "https://jobs.deel.com/swingvision/job-details/c2cc0f23-3e59-4c03-849e-d53e7567a3fd/overview",
+    "source_url": "https://news.ycombinator.com/item?id=50719309",
+    "first_seen": "2026-12-31T13:40:37.980Z",
+    "last_seen": "2026-12-31T13:40:37.980Z",
     "status": "open",
-    "paid": false,
-    "stipend_text": "Unpaid mandatory Internship",
-    "seniority_required": "Student Intern",
-    "experience_value": 75,
-    "attainability": 85,
-    "confidence": 0.9,
+    "paid": "unknown",
+    "stipend_text": null,
+    "seniority_required": "Intern",
+    "experience_value": 70,
+    "attainability": 50,
+    "confidence": 0.85,
     "evidence": {
       "work_mode_quote": null,
       "nigeria_eligibility_quote": null
     },
     "eligibility_note": "no eligibility statement found",
-    "final_score": 61,
-    "match_score": 61,
-    "match_reason": "Matches student profile and worldwide remote eligibility, though unpaid.",
+    "final_score": 54,
+    "match_score": 54,
+    "match_reason": "Machine learning internship matching engineering profile, though location boundary is unspecified in snippet.",
     "score_breakdown": {
-      "experience_value": 26,
-      "attainability": 30,
-      "paid_score": 0,
+      "experience_value": 25,
+      "attainability": 18,
+      "paid_score": 7,
       "timing_fit": 5
     },
     "flags": [
       "check_eligibility"
     ],
-    "description_snippet": " About Us  We are building  Occibo  (occibo.com), an AI-powered SaaS app that helps children’s book creators go from raw manuscript to print-ready output fast.  We are looking for a  student intern (Unpaid mandatory Internship)  who wants hands on work in  image generation, LoRA training, multimodal systems, and fast experimentation.   What You Will Work On     Image generation experiments  for children’s book illustration workflows, style consistency, character consistency, page by page art direction.     Dataset building and curation , reference collection, captioning, prompt sets, quality c",
+    "description_snippet": "SwingVision | Berkeley, CA | Full time + Internships SwingVision uses computer vision to turn a single phone camera into an automated stats, highlights, and line-calling system for tennis, pickleball, and padel. Models run on-device in real time, and the app won an Apple Design Award for Innovation. We're growing the ML and product teams. - Head of Machine Learning: https://jobs.deel.com/swingvision/job-details/c2cc0f23-3e59-... - Machine Learning Engineer: https://jobs.deel.com/swingvision/job-details/cc271cef-58f7-... - Head of Product: https://jobs.deel.com/swingvision/job-details/cb631dcb-",
     "is_unverified": false
   }
 ]

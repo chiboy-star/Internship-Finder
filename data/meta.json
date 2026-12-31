@@ -1,25 +1,25 @@
 {
-  "last_run": "2026-12-30T13:23:46.283Z",
+  "last_run": "2026-12-31T13:39:26.563Z",
   "gemini_status": "enabled (model gemini-3.5-flash-lite)",
-  "total_listings_fetched": 10797,
-  "stage_a_passed": 124,
+  "total_listings_fetched": 10732,
+  "stage_a_passed": 126,
   "stage_c_passed": 0,
-  "total_rejected": 10796,
+  "total_rejected": 10731,
   "rejected_counts": {
-    "DUPLICATE_LISTING": 1354,
-    "NON_INTERN_OR_FULLTIME_ROLE": 2811,
-    "NOT_AN_INTERNSHIP": 1302,
-    "NOT_INTERNSHIP": 121,
-    "ADVANCED_DEGREE_REQUIRED": 165,
-    "ONSITE_OUTSIDE_NIGERIA": 4883,
+    "DUPLICATE_LISTING": 1324,
+    "NON_INTERN_OR_FULLTIME_ROLE": 2802,
+    "NOT_AN_INTERNSHIP": 1274,
+    "NOT_INTERNSHIP": 119,
+    "ADVANCED_DEGREE_REQUIRED": 163,
+    "ONSITE_OUTSIDE_NIGERIA": 4888,
     "WRONG_SEASON_OR_YEAR": 13,
     "GENERIC_CAREERS_PAGE": 30,
-    "REGION_LOCKED": 85,
-    "NOT_SOFTWARE_ENGINEERING": 32
+    "REGION_LOCKED": 82,
+    "NOT_SOFTWARE_ENGINEERING": 36
   },
   "sources": {
     "greenhouse": {
-      "count": 2889,
+      "count": 2869,
       "error": null,
       "status": "success"
     },
@@ -49,12 +49,12 @@
       "status": "success"
     },
     "github-community": {
-      "count": 5826,
+      "count": 5811,
       "error": null,
       "status": "success"
     },
     "remotive": {
-      "count": 10,
+      "count": 9,
       "error": null,
       "status": "success"
     },
@@ -69,7 +69,7 @@
       "status": "success"
     },
     "weworkremotely": {
-      "count": 434,
+      "count": 405,
       "error": null,
       "status": "success"
     },
@@ -91,7 +91,7 @@
       "slug": "moniepoint",
       "status": "ok",
       "retried": false,
-      "jobs": 52
+      "jobs": 50
     },
     {
       "ats": "greenhouse",
@@ -99,7 +99,7 @@
       "slug": "gitlab",
       "status": "ok",
       "retried": false,
-      "jobs": 244
+      "jobs": 243
     },
     {
       "ats": "greenhouse",
@@ -115,7 +115,7 @@
       "slug": "elastic",
       "status": "ok",
       "retried": false,
-      "jobs": 297
+      "jobs": 294
     },
     {
       "ats": "greenhouse",
@@ -131,7 +131,7 @@
       "slug": "cloudflare",
       "status": "ok",
       "retried": false,
-      "jobs": 534
+      "jobs": 531
     },
     {
       "ats": "greenhouse",
@@ -139,7 +139,7 @@
       "slug": "stripe",
       "status": "ok",
       "retried": false,
-      "jobs": 720
+      "jobs": 717
     },
     {
       "ats": "greenhouse",
@@ -155,7 +155,7 @@
       "slug": "mozilla",
       "status": "ok",
       "retried": false,
-      "jobs": 129
+      "jobs": 119
     },
     {
       "ats": "greenhouse",
@@ -163,7 +163,7 @@
       "slug": "scaleai",
       "status": "ok",
       "retried": false,
-      "jobs": 151
+      "jobs": 152
     },
     {
       "ats": "greenhouse",
@@ -171,7 +171,7 @@
       "slug": "gusto",
       "status": "ok",
       "retried": false,
-      "jobs": 86
+      "jobs": 85
     },
     {
       "ats": "greenhouse",
@@ -179,7 +179,7 @@
       "slug": "deliveroo",
       "status": "ok",
       "retried": false,
-      "jobs": 178
+      "jobs": 180
     },
     {
       "ats": "greenhouse",
@@ -211,7 +211,7 @@
       "slug": "posthog",
       "status": "ok",
       "retried": false,
-      "jobs": 6
+      "jobs": 7
     },
     {
       "ats": "ashby",
@@ -227,7 +227,7 @@
       "slug": "ramp",
       "status": "ok",
       "retried": false,
-      "jobs": 176
+      "jobs": 175
     },
     {
       "ats": "ashby",
@@ -317,11 +317,11 @@
   "funnel": {
     "greenhouse": {
       "source": "greenhouse",
-      "fetched": 2889,
-      "duplicate": 365,
-      "stage_a_reject": 2515,
-      "stage_a_passed": 9,
-      "stage_c_reject": 9,
+      "fetched": 2869,
+      "duplicate": 356,
+      "stage_a_reject": 2503,
+      "stage_a_passed": 10,
+      "stage_c_reject": 10,
       "check_eligibility": 0,
       "verified": 0
     },
@@ -377,9 +377,9 @@
     },
     "github-community": {
       "source": "github-community",
-      "fetched": 5826,
-      "duplicate": 737,
-      "stage_a_reject": 4983,
+      "fetched": 5811,
+      "duplicate": 717,
+      "stage_a_reject": 4988,
       "stage_a_passed": 106,
       "stage_c_reject": 106,
       "check_eligibility": 0,
@@ -387,9 +387,9 @@
     },
     "remotive": {
       "source": "remotive",
-      "fetched": 10,
+      "fetched": 9,
       "duplicate": 0,
-      "stage_a_reject": 10,
+      "stage_a_reject": 9,
       "stage_a_passed": 0,
       "stage_c_reject": 0,
       "check_eligibility": 0,
@@ -398,11 +398,11 @@
     "arbeitnow": {
       "source": "arbeitnow",
       "fetched": 900,
-      "duplicate": 43,
-      "stage_a_reject": 855,
-      "stage_a_passed": 2,
-      "stage_c_reject": 1,
-      "check_eligibility": 1,
+      "duplicate": 44,
+      "stage_a_reject": 853,
+      "stage_a_passed": 3,
+      "stage_c_reject": 3,
+      "check_eligibility": 0,
       "verified": 0
     },
     "hackernews": {
@@ -411,15 +411,15 @@
       "duplicate": 14,
       "stage_a_reject": 57,
       "stage_a_passed": 2,
-      "stage_c_reject": 2,
-      "check_eligibility": 0,
+      "stage_c_reject": 1,
+      "check_eligibility": 1,
       "verified": 0
     },
     "weworkremotely": {
       "source": "weworkremotely",
-      "fetched": 434,
-      "duplicate": 38,
-      "stage_a_reject": 394,
+      "fetched": 405,
+      "duplicate": 36,
+      "stage_a_reject": 367,
       "stage_a_passed": 2,
       "stage_c_reject": 2,
       "check_eligibility": 0,

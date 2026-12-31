@@ -124,5 +124,14 @@
     "job_url": "https://weworkremotely.com/remote-jobs/business-web-solutions-full-stack-development-intern-trainee-remote",
     "detected_at": "2026-12-26T12:08:57.045Z",
     "status": "new"
+  },
+  {
+    "id": "alert_7cf80a11e1ae85a8",
+    "company": "IndieKidz GmbH",
+    "careers_url": "https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/unpaid-internship-ai-stable-diffusion-generative-ai-image-generation-berlin-291649",
+    "matching_text": "AI Implementation Associate – Internship (all genders)",
+    "job_url": "https://www.arbeitnow.com/jobs/companies/lio/ai-implementation-associate-internship-all-genders-munich-337925",
+    "detected_at": "2026-12-31T13:41:07.460Z",
+    "status": "new"
   }
 ]
