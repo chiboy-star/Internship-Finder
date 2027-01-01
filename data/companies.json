@@ -679,9 +679,9 @@
     ],
     "notes": "Omnichannel payment network operating thousands of POS agent terminals across Nigeria. Tech teams in Ikeja, Lagos.",
     "status": "verified",
-    "watching_status": "unverified",
-    "http_status": 404,
-    "last_change_seen": "Unreachable (404)",
+    "watching_status": "watching",
+    "http_status": 200,
+    "last_change_seen": "Page changed, no new intern links (2027-01-01)",
     "alert_count": 0
   },
   {
@@ -1023,7 +1023,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-17)",
+    "last_change_seen": "Page changed, no new intern links (2027-01-01)",
     "alert_count": 0
   },
   {
@@ -1137,7 +1137,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-31)",
+    "last_change_seen": "Page changed, no new intern links (2027-01-01)",
     "alert_count": 0
   },
   {
@@ -1226,8 +1226,8 @@
     ],
     "notes": "Nigeria's largest telecommunications enterprise with headquarters in Ikoyi, Lagos. Runs formal graduate and student SIWES programs across digital, MoMo fintech, and cloud engineering.",
     "status": "verified",
-    "watching_status": "unverified",
-    "http_status": "network_error",
+    "watching_status": "watching",
+    "http_status": 200,
     "last_change_seen": "Unreachable (network_error)",
     "alert_count": 0
   },
@@ -1274,7 +1274,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-31)",
+    "last_change_seen": "Page changed, no new intern links (2027-01-01)",
     "alert_count": 0
   },
   {
@@ -1408,8 +1408,8 @@
     "notes": "Pioneer fiber-optic internet broadband company based in Victoria Island, Lagos. Hires student software engineering trainees.",
     "status": "unverified",
     "watching_status": "no site found",
-    "http_status": "network_error",
-    "last_change_seen": "Unreachable (network_error)"
+    "http_status": 404,
+    "last_change_seen": "Unreachable (404)"
   },
   {
     "id": "comp_54999d17b0742cd0",
@@ -1477,7 +1477,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-31)",
+    "last_change_seen": "Page changed, no new intern links (2027-01-01)",
     "alert_count": 0
   },
   {
@@ -1614,7 +1614,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-31)",
+    "last_change_seen": "Page changed, no new intern links (2027-01-01)",
     "alert_count": 0
   },
   {
@@ -1729,7 +1729,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-30)",
+    "last_change_seen": "Page changed, no new intern links (2027-01-01)",
     "alert_count": 0
   },
   {
@@ -2024,7 +2024,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-31)",
+    "last_change_seen": "Page changed, no new intern links (2027-01-01)",
     "alert_count": 0
   },
   {
@@ -2596,7 +2596,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-31)",
+    "last_change_seen": "Page changed, no new intern links (2027-01-01)",
     "alert_count": 0
   },
   {
@@ -2710,7 +2710,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-31)",
+    "last_change_seen": "Page changed, no new intern links (2027-01-01)",
     "alert_count": 0
   },
   {
@@ -2890,9 +2890,9 @@
     ],
     "notes": "Startup workspace and community hub in Yaba and Ojodu, Lagos hosting hundreds of Nigerian tech founders and developer collectives.",
     "status": "verified",
-    "watching_status": "watching",
-    "http_status": 200,
-    "last_change_seen": "Baseline captured (2026-12-06)",
+    "watching_status": "unverified",
+    "http_status": 404,
+    "last_change_seen": "Unreachable (404)",
     "alert_count": 0
   },
   {
@@ -3119,7 +3119,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-30)",
+    "last_change_seen": "Page changed, no new intern links (2027-01-01)",
     "alert_count": 0
   },
   {
@@ -3210,7 +3210,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-24)",
+    "last_change_seen": "Page changed, no new intern links (2027-01-01)",
     "alert_count": 0
   },
   {
@@ -3369,7 +3369,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-30)",
+    "last_change_seen": "Page changed, no new intern links (2027-01-01)",
     "alert_count": 0
   },
   {
@@ -3548,9 +3548,9 @@
     ],
     "notes": "Nigeria's first 100% digital micro-insurance provider based in Victoria Island, Lagos. Hires frontend developers and mobile app engineers.",
     "status": "verified",
-    "watching_status": "watching",
-    "http_status": 200,
-    "last_change_seen": "Baseline captured (2026-12-06)",
+    "watching_status": "unverified",
+    "http_status": "network_error",
+    "last_change_seen": "Unreachable (network_error)",
     "alert_count": 0
   },
   {
@@ -4051,7 +4051,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-31)",
+    "last_change_seen": "Page changed, no new intern links (2027-01-01)",
     "alert_count": 3
   },
   {
@@ -4074,7 +4074,7 @@
     "status": "verified",
     "http_status": 200,
     "watching_status": "watching",
-    "last_change_seen": "Page changed, no new intern links (2026-12-31)",
+    "last_change_seen": "Page changed, no new intern links (2027-01-01)",
     "alert_count": 0
   },
   {
@@ -4142,7 +4142,7 @@
     "status": "verified",
     "watching_status": "watching",
     "http_status": 200,
-    "last_change_seen": "Page changed, no new intern links (2026-12-31)",
+    "last_change_seen": "Page changed, no new intern links (2027-01-01)",
     "alert_count": 0
   },
   {
@@ -4165,7 +4165,7 @@
     "status": "verified",
     "http_status": 200,
     "watching_status": "watching",
-    "last_change_seen": "New internship link(s) detected (2026-12-31)",
-    "alert_count": 1
+    "last_change_seen": "New internship link(s) detected (2027-01-01)",
+    "alert_count": 2
   }
 ]

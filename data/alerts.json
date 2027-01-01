@@ -133,5 +133,14 @@
     "job_url": "https://www.arbeitnow.com/jobs/companies/lio/ai-implementation-associate-internship-all-genders-munich-337925",
     "detected_at": "2026-12-31T13:41:07.460Z",
     "status": "new"
+  },
+  {
+    "id": "alert_267a8659d8e191f7",
+    "company": "IndieKidz GmbH",
+    "careers_url": "https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/unpaid-internship-ai-stable-diffusion-generative-ai-image-generation-berlin-291649",
+    "matching_text": "Graphic Design Intern (Unpaid)- SaaS, Branding & Marketing - fully remote",
+    "job_url": "https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/graphic-design-intern-unpaid-saas-branding-marketing-fully-remote-berlin-278497",
+    "detected_at": "2027-01-01T14:11:19.138Z",
+    "status": "new"
   }
 ]
