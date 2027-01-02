@@ -8,7 +8,7 @@
     "title": "Berkeley, CA",
     "location": "Remote",
     "location_tag": "Remote",
-    "city_country": "Berkeley, CA / Remote",
+    "city_country": "Berkeley, CA, USA",
     "work_mode": "remote",
     "nigeria_eligibility": "unclear",
     "eligibility": "unclear",
@@ -19,39 +19,35 @@
     "duration_weeks": null,
     "intern_type": "Software Engineering Intern",
     "skills": [
-      "Machine Learning",
-      "Python",
-      "Computer Vision"
+      "Machine Learning"
     ],
     "required_skills": [
-      "Machine Learning",
-      "Python",
-      "Computer Vision"
+      "Machine Learning"
     ],
     "requirements": "SwingVision | Berkeley, CA | Full time + Internships SwingVision uses computer vision to turn a single phone camera into an automated stats, highlights, and line-calling system for tennis, pickleball, and padel. Models run on-device in real time, and the app won an Apple Design Award for Innovation. We're growing the ML and product teams. - Head of Machine Learning: https://jobs.deel.com/swingvision/job-details/c2cc0f23-3e59-... - Machine Learning Engineer: https://jobs.deel.com/swingvision/job-details/cc271cef-58f7-... - Head of Product: https://jobs.deel.com/swingvision/job-details/cb631dcb-1a80-... - Machine Learning Intern: https://jobs.deel.com/swingvision/job-details/0597eeac-eded-... - Data Labeling Intern: https://app.deel.com/job-boards/swingvision/job-details/a9a7...",
     "deadline": null,
-    "start_window": "2027-06-01",
+    "start_window": "N/A",
     "apply_url": "https://jobs.deel.com/swingvision/job-details/c2cc0f23-3e59-4c03-849e-d53e7567a3fd/overview",
     "source_url": "https://news.ycombinator.com/item?id=50719309",
-    "first_seen": "2027-01-01T14:10:56.385Z",
-    "last_seen": "2027-01-01T14:10:56.385Z",
+    "first_seen": "2027-01-02T12:48:41.784Z",
+    "last_seen": "2027-01-02T12:48:41.784Z",
     "status": "open",
     "paid": "unknown",
     "stipend_text": null,
     "seniority_required": "Intern",
-    "experience_value": 70,
+    "experience_value": 50,
     "attainability": 40,
-    "confidence": 0.9,
+    "confidence": 0.8,
     "evidence": {
       "work_mode_quote": null,
       "nigeria_eligibility_quote": null
     },
     "eligibility_note": "no eligibility statement found",
-    "final_score": 51,
-    "match_score": 51,
-    "match_reason": "ML engineering internship requiring specific computer vision skills.",
+    "final_score": 44,
+    "match_score": 44,
+    "match_reason": "Machine Learning Intern role listed with general remote tag but based in Berkeley CA.",
     "score_breakdown": {
-      "experience_value": 25,
+      "experience_value": 18,
       "attainability": 14,
       "paid_score": 7,
       "timing_fit": 5
